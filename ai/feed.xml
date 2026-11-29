@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 11月30日｜AI 补全越顺手，感谢信越不像自己写的</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep094.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇：微软的三位研究者拆开了七千多份 AI 编程助手交上来的代码改动，检验“AI 总是改得太多”这个印象，答案比想象中复杂；美国普渡大学的团队让四百零一个人在 AI 帮助下写感谢的文字，发现用起来最顺手的那种帮法，最让人觉得“这不太像我写的”；还有德国马普人类发展研究所等机构的三位学者，用大模型读了将近五万条英语谚语，看看老祖宗的话到底在劝我们做什么。先说第一篇。作者是微软的 Aakash Goel、Benjamin Steenhoek 和 Yu Hu，论文11月25日放上 arXiv，是预印本，没经过同行评审，但研究假设在动手前做了预先登记，偏离计划的地方也在附录里列了出来。问题是这样
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep094.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇：微软的三位研究者拆开了七千多份 AI 编程助手交上来的代码改动，检验“AI 总是改得太多”这个印象，答案比想象中复杂；美国普渡大学的团队让四百零一个人在 AI 帮助下写感谢的文字，发现用起来最顺手的那种帮法，最让人觉得“这不太像我写的”；还有德国马普人类发展研究所等机构的三位学者，用大模型读了将近五万条英语谚语，看看老祖宗的话到底在劝我们做什么。先说第一篇。作者是微软的 Aakash Goel、Benjamin Steenhoek 和 Yu Hu，论文11月25日放上 arXiv，是预印本，没经过同行评审，但研究假设在动手前做了预先登记，偏离计划的地方也在附录里列了出来。问题是这样</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep094.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep094.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇：微软的三位研究者拆开了七千多份 AI 编程助手交上来的代码改动，检验“AI 总是改得太多”这个印象，答案比想象中复杂；美国普渡大学的团队让四百零一个人在 AI 帮助下写感谢的文字，发现用起来最顺手的那种帮法，最让人觉得“这不太像我写的”；还有德国马普人类发展研究所等机构的三位学者，用大模型读了将近五万条英语谚语，看看老祖宗的话到底在劝我们做什么。先说第一篇。作者是微软的 Aakash Goel、Benjamin Steenhoek 和 Yu Hu，论文11月25日放上 arXiv，是预印本，没经过同行评审，但研究假设在动手前做了预先登记，偏离计划的地方也在附录里列了出来。问题是这样</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep094.mp3" length="5621036" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep094</guid>
+    <pubDate>Sun, 29 Nov 2026 22:05:36 -0000</pubDate>
+    <itunes:duration>00:11:43</itunes:duration>
+    <itunes:episode>94</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 11月29日｜Character.AI 要拍卖两千多万账户的聊天记录，四十二州出手阻拦</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep093.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，破产的 Character.AI 打算拍卖两千一百多万个美国账户的聊天记录，四十二位州总检察长正在法庭上阻拦。今天讲四件事。第一件，是隐私。Character.AI 十月申请破产，计划12月1日拍卖几乎全部资产，包括两千一百多万个美国账户的聊天记录，其中两百一十多万个登记为未成年人，连同 IP 地址等元数据一起卖。11月24日，加州总检察长 Rob Bonta 宣布，加入了四十二位总检察长组成的两党联盟，要求破产法院驳回。他们说，很多用户对着「治疗师」「医生」角色倾诉过自残、进食障碍这类私密话题，而公司以前承诺不卖个人信息。据 The Verge 报道，买方不必遵守
