@@ -1364,7 +1364,22 @@
    "old_title": "交易入门 11月30日｜加息几乎定局盯周五就业数据，比特币跌破挖矿成本",
    "season": 3,
    "script": "scripts/auto-trade-20261130071514.md"
+  },
+  {
+   "n": 96,
+   "title": "AI 早报 11月30日｜12月起 ChatGPT 和 Codex 共用额度，Instant 不占用",
+   "file": "ep096.mp3",
+   "bytes": 1763372,
+   "seconds": 220.392,
+   "ts": 1795991511,
+   "guid": "ai-ep096",
+   "summary": "一句话总结：今天最重要的是，从12月起，ChatGPT 和 Codex 要共用同一份套餐额度，按 token 计算，而 Instant 聊天不占额度。今天讲四件事。第一件，是大公司产品的变化。OpenAI 帮助中心最近更新了一篇说明：从12月开始，Plus、Pro 和 Business 套餐里，ChatGPT 和 Codex 共用同一份额度，理由是要把 Work 的智能体能力并进 ChatGPT 主界面。用量按 token 算，也就是模型处理和生成文字的基本单位，模型越高级、任务越复杂，用得越多。Instant 聊天不占额度。合并后的剩余额度和重置时间，可以在设置里的用量页面看到。OpenAI",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "12月起 ChatGPT 和 Codex 共用额度，Instant 不占用",
+   "old_title": "AI 早报 11月30日｜12月起 ChatGPT 和 Codex 共用额度，Instant 不占用",
+   "season": 1,
+   "script": "scripts/auto-ai-20261130072953.md"
   }
  ],
- "max_n": 95
+ "max_n": 96
 }
