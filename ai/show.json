@@ -1409,7 +1409,22 @@
    "old_title": "交易入门 12月1日｜比特币过完2022年以来最差的一个月",
    "season": 3,
    "script": "scripts/auto-trade-20261201071140.md"
+  },
+  {
+   "n": 99,
+   "title": "AI 早报 12月1日｜Anthropic 推迟下一代模型至少六周，呼吁立法给 AI 限速",
+   "file": "ep099.mp3",
+   "bytes": 2026220,
+   "seconds": 253.248,
+   "ts": 1796077966,
+   "guid": "ai-ep099",
+   "summary": "一句话总结：今天最重要的是，Anthropic 的 CEO 发长文，呼吁立法给前沿 AI 设「限速」，还宣布把下一代模型的预训练推迟至少六周。今天讲四件事。第一件，是规则。11月30日，Anthropic 的 CEO Dario Amodei 发表文章《我们必须给前沿定步调》的第二篇，列出前沿 AI 立法的几条原则：风险评估、强制测试和审计、派驻在公司内部的独立评估员、防止完全递归自我改进的「限速」，以及给前沿发展定步调。递归自我改进，就是让 AI 去改进下一代 AI。他建议设一个等待期，起步大约六十到九十天：能力明显更强的新模型，在这段时间里不能拿去提升后续模型。Anthropic 自己先做",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "Anthropic 推迟下一代模型至少六周，呼吁立法给 AI 限速",
+   "old_title": "AI 早报 12月1日｜Anthropic 推迟下一代模型至少六周，呼吁立法给 AI 限速",
+   "season": 1,
+   "script": "scripts/auto-ai-20261201073038.md"
   }
  ],
- "max_n": 98
+ "max_n": 99
 }
