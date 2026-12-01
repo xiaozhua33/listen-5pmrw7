@@ -1454,7 +1454,22 @@
    "old_title": "交易入门 12月2日｜比特币靠杠杆反弹，俄罗斯交易所开始交易比特币",
    "season": 3,
    "script": "scripts/auto-trade-20261202071311.md"
+  },
+  {
+   "n": 102,
+   "title": "AI 早报 12月2日｜Anthropic 说未发布的 Claude 找到后量子加密的理论弱点",
+   "file": "ep102.mp3",
+   "bytes": 1843052,
+   "seconds": 230.352,
+   "ts": 1796163979,
+   "guid": "ai-ep102",
+   "summary": "一句话总结：今天最重要的是，Anthropic 说，它还没发布的 Claude 模型，在后量子加密的数学基础上找到了理论弱点，不过对现在的系统没有实际威胁。今天讲四件事。第一件，是安全风险。11月30日晚上，Anthropic 公开了一组理论论文，说是用未发布的 Claude 模型找到的。研究对象是格密码，也就是 ML-KEM 和 ML-DSA 这两个后量子标准背后的数学。后量子标准，是为了防将来的量子计算机破解而设计的加密方案。其中一篇提出一种量子算法，攻击这类数学问题比已知方法快，但只在远大于实际使用的密钥长度上成立。Anthropic 说，按现实中的密钥长度，这个方法反而慢得多；它也测试",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "Anthropic 说未发布的 Claude 找到后量子加密的理论弱点",
+   "old_title": "AI 早报 12月2日｜Anthropic 说未发布的 Claude 找到后量子加密的理论弱点",
+   "season": 1,
+   "script": "scripts/auto-ai-20261202072340.md"
   }
  ],
- "max_n": 101
+ "max_n": 102
 }

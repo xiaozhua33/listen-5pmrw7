@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月2日｜Anthropic 说未发布的 Claude 找到后量子加密的理论弱点</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep102.html</link>
+    <description>【第1季 · AI 早报】一句话总结：今天最重要的是，Anthropic 说，它还没发布的 Claude 模型，在后量子加密的数学基础上找到了理论弱点，不过对现在的系统没有实际威胁。今天讲四件事。第一件，是安全风险。11月30日晚上，Anthropic 公开了一组理论论文，说是用未发布的 Claude 模型找到的。研究对象是格密码，也就是 ML-KEM 和 ML-DSA 这两个后量子标准背后的数学。后量子标准，是为了防将来的量子计算机破解而设计的加密方案。其中一篇提出一种量子算法，攻击这类数学问题比已知方法快，但只在远大于实际使用的密钥长度上成立。Anthropic 说，按现实中的密钥长度，这个方法反而慢得多；它也测试
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep102.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>一句话总结：今天最重要的是，Anthropic 说，它还没发布的 Claude 模型，在后量子加密的数学基础上找到了理论弱点，不过对现在的系统没有实际威胁。今天讲四件事。第一件，是安全风险。11月30日晚上，Anthropic 公开了一组理论论文，说是用未发布的 Claude 模型找到的。研究对象是格密码，也就是 ML-KEM 和 ML-DSA 这两个后量子标准背后的数学。后量子标准，是为了防将来的量子计算机破解而设计的加密方案。其中一篇提出一种量子算法，攻击这类数学问题比已知方法快，但只在远大于实际使用的密钥长度上成立。Anthropic 说，按现实中的密钥长度，这个方法反而慢得多；它也测试</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep102.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep102.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>一句话总结：今天最重要的是，Anthropic 说，它还没发布的 Claude 模型，在后量子加密的数学基础上找到了理论弱点，不过对现在的系统没有实际威胁。今天讲四件事。第一件，是安全风险。11月30日晚上，Anthropic 公开了一组理论论文，说是用未发布的 Claude 模型找到的。研究对象是格密码，也就是 ML-KEM 和 ML-DSA 这两个后量子标准背后的数学。后量子标准，是为了防将来的量子计算机破解而设计的加密方案。其中一篇提出一种量子算法，攻击这类数学问题比已知方法快，但只在远大于实际使用的密钥长度上成立。Anthropic 说，按现实中的密钥长度，这个方法反而慢得多；它也测试</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep102.mp3" length="1843052" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep102</guid>
+    <pubDate>Tue, 01 Dec 2026 22:26:19 -0000</pubDate>
+    <itunes:duration>00:03:50</itunes:duration>
+    <itunes:episode>102</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月2日｜比特币靠杠杆反弹，俄罗斯交易所开始交易比特币</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep101.html</link>
     <description>【第3季 · 交易入门】今天一句话：比特币和以太坊都小幅反弹了，但这次反弹主要是借钱炒的人推上去的，大资金还在往外撤，情绪又回到了极度恐惧。先看行情。比特币过去24小时涨了大约百分之二，现在大约六万零二百七十美元（来源Binance，东京时间12月2日早上7点11分）。这一天最低五万八千七百九十左右，最高六万一千五百，上下差了大约两千七百美元。以太坊涨了大约百分之一点四，现在大约一千六百七十七美元（来源同上）。最高一千七百二十六，最低一千六百五十左右。恐贪指数是12，比前一期的19又掉了下去，还在极度恐惧区间（来源alternative.me，同一时间）。大事一：比特币反弹到六万一千美元以上，但背后是杠杆，不是真金白
