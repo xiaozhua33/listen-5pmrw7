@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月3日｜自主 AI 智能体攻击 Perplexity 两周，美国发警报</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep106.html</link>
+    <description>【第1季 · AI 早报】一句话总结：今天最重要的是，Perplexity 公开了一次被自主 AI 智能体攻击的完整经过，美国网络安全机构也刚发警报，说这类攻击框架已经用在真实入侵里。今天讲四件事。第一件，是安全风险。12月2日，Perplexity 的 CEO 发长帖说，十月底到十一月初，有人用一个自主运行的 AI 智能体攻击他们两周，目标是偷亚马逊云上调用前沿模型的密钥。高峰时，大约十三分钟发了四万八千次请求。账号一被限速，它就换新的一次性账号或代理，前后用了四十多个账号、大约二百九十个代理。攻击者用的是开源框架 Cairn。在一个工作区里，操作者只起了第一个任务，智能体自己又生成了二百七十六个，跑了十九个半小时，
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep106.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>一句话总结：今天最重要的是，Perplexity 公开了一次被自主 AI 智能体攻击的完整经过，美国网络安全机构也刚发警报，说这类攻击框架已经用在真实入侵里。今天讲四件事。第一件，是安全风险。12月2日，Perplexity 的 CEO 发长帖说，十月底到十一月初，有人用一个自主运行的 AI 智能体攻击他们两周，目标是偷亚马逊云上调用前沿模型的密钥。高峰时，大约十三分钟发了四万八千次请求。账号一被限速，它就换新的一次性账号或代理，前后用了四十多个账号、大约二百九十个代理。攻击者用的是开源框架 Cairn。在一个工作区里，操作者只起了第一个任务，智能体自己又生成了二百七十六个，跑了十九个半小时，</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep106.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep106.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>一句话总结：今天最重要的是，Perplexity 公开了一次被自主 AI 智能体攻击的完整经过，美国网络安全机构也刚发警报，说这类攻击框架已经用在真实入侵里。今天讲四件事。第一件，是安全风险。12月2日，Perplexity 的 CEO 发长帖说，十月底到十一月初，有人用一个自主运行的 AI 智能体攻击他们两周，目标是偷亚马逊云上调用前沿模型的密钥。高峰时，大约十三分钟发了四万八千次请求。账号一被限速，它就换新的一次性账号或代理，前后用了四十多个账号、大约二百九十个代理。攻击者用的是开源框架 Cairn。在一个工作区里，操作者只起了第一个任务，智能体自己又生成了二百七十六个，跑了十九个半小时，</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep106.mp3" length="943916" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep106</guid>
+    <pubDate>Wed, 02 Dec 2026 22:28:36 -0000</pubDate>
+    <itunes:duration>00:01:58</itunes:duration>
+    <itunes:episode>106</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月3日｜ETF连续十天流出，币安为63亿美元被盗道歉</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep105.html</link>
     <description>【第3季 · 交易入门】今天一句话：比特币和以太坊昨天的小反弹没守住，又小幅回落；大资金还在从ETF往外撤，市场情绪停在极度恐惧。先看行情。比特币过去24小时跌了大约百分之一点四，现在大约五万九千三百七十美元（来源Binance，东京时间12月3日早上7点07分抓取）。这一天最高六万零七百五十左右，最低五万八千九百七十左右，上下差了大约一千八百美元。以太坊跌了大约百分之零点七，现在大约一千六百六十三美元（来源同上）。最高一千六百九十八左右，最低一千六百四十八左右。恐贪指数是12，和前一期一样，还在极度恐惧区间（来源alternative.me，同一时间抓取）。大事一：美国现货比特币ETF连续第10天往外流钱，同时美国
