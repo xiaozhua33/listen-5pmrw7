@@ -1559,7 +1559,22 @@
    "old_title": "交易入门 12月4日｜美国加密算法警告引发比特币大跌",
    "season": 3,
    "script": "scripts/auto-trade-20261204070836.md"
+  },
+  {
+   "n": 109,
+   "title": "AI 早报 12月4日｜OpenAI 把常驻助手 dots 开放给全球 Plus 用户",
+   "file": "ep109.mp3",
+   "bytes": 1945580,
+   "seconds": 243.168,
+   "ts": 1796336827,
+   "guid": "ai-ep109",
+   "summary": "一句话总结：今天最重要的是，OpenAI 把带云电脑的常驻助手 dots 开放给全球 ChatGPT Plus 用户，主动型助手开始走向普通付费用户。今天讲四件事。第一件，大公司新产品。12月2日，OpenAI 宣布，dots 向全球 Plus 用户开放，欧洲经济区、英国和瑞士也加入，企业版默认开启。dots 有自己的云电脑，会记住你的做事方式，在你开口前主动找事做，比如发现账单突然涨价，或者买过的东西降价，就先问你要不要申请退差价。这次新增几样：经你同意，它能用你存在 1Password 或 ChatGPT 密码管理器里的登录信息登录网站；在美国还能用 ChatGPT Wallet 下单，每",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "OpenAI 把常驻助手 dots 开放给全球 Plus 用户",
+   "old_title": "AI 早报 12月4日｜OpenAI 把常驻助手 dots 开放给全球 Plus 用户",
+   "season": 1,
+   "script": "scripts/auto-ai-20261204072455.md"
   }
  ],
- "max_n": 108
+ "max_n": 109
 }
