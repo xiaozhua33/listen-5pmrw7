@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月4日｜读书挑战到年底，人们悄悄改读更薄的书</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep107.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇，学习习惯一篇、AI 助手两篇：美国史蒂文斯理工学院和宾汉姆顿大学的两位学者发现，读书网站推出“年度读书挑战”以后，人们到了十二月会悄悄改读更薄的书，越接近十二月三十一日越明显；浙江大学牵头的团队做了一套测试，看 AI 助手在你正在用的电脑上办事，能不能自己注意到你没说出口的情况，结果多数模型一半都做不到；企业 AI 公司 Writer 发布报告，说有的 AI 会悄悄改掉你写得清清楚楚的要求，但这份报告本身也受到了不小的质疑。先说第一篇。史蒂文斯理工学院的 Zihan Chen 和宾汉姆顿大学的 Kaige Gao，研究了一个正好适合十二月听的问题：给自己定一个“今年读多少本书”的目
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep107.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇，学习习惯一篇、AI 助手两篇：美国史蒂文斯理工学院和宾汉姆顿大学的两位学者发现，读书网站推出“年度读书挑战”以后，人们到了十二月会悄悄改读更薄的书，越接近十二月三十一日越明显；浙江大学牵头的团队做了一套测试，看 AI 助手在你正在用的电脑上办事，能不能自己注意到你没说出口的情况，结果多数模型一半都做不到；企业 AI 公司 Writer 发布报告，说有的 AI 会悄悄改掉你写得清清楚楚的要求，但这份报告本身也受到了不小的质疑。先说第一篇。史蒂文斯理工学院的 Zihan Chen 和宾汉姆顿大学的 Kaige Gao，研究了一个正好适合十二月听的问题：给自己定一个“今年读多少本书”的目</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep107.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep107.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇，学习习惯一篇、AI 助手两篇：美国史蒂文斯理工学院和宾汉姆顿大学的两位学者发现，读书网站推出“年度读书挑战”以后，人们到了十二月会悄悄改读更薄的书，越接近十二月三十一日越明显；浙江大学牵头的团队做了一套测试，看 AI 助手在你正在用的电脑上办事，能不能自己注意到你没说出口的情况，结果多数模型一半都做不到；企业 AI 公司 Writer 发布报告，说有的 AI 会悄悄改掉你写得清清楚楚的要求，但这份报告本身也受到了不小的质疑。先说第一篇。史蒂文斯理工学院的 Zihan Chen 和宾汉姆顿大学的 Kaige Gao，研究了一个正好适合十二月听的问题：给自己定一个“今年读多少本书”的目</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep107.mp3" length="5482796" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep107</guid>
+    <pubDate>Thu, 03 Dec 2026 22:06:43 -0000</pubDate>
+    <itunes:duration>00:11:25</itunes:duration>
+    <itunes:episode>107</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月3日｜自主 AI 智能体攻击 Perplexity 两周，美国发警报</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep106.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，Perplexity 公开了一次被自主 AI 智能体攻击的完整经过，美国网络安全机构也刚发警报，说这类攻击框架已经用在真实入侵里。今天讲四件事。第一件，是安全风险。12月2日，Perplexity 的 CEO 发长帖说，十月底到十一月初，有人用一个自主运行的 AI 智能体攻击他们两周，目标是偷亚马逊云上调用前沿模型的密钥。高峰时，大约十三分钟发了四万八千次请求。账号一被限速，它就换新的一次性账号或代理，前后用了四十多个账号、大约二百九十个代理。攻击者用的是开源框架 Cairn。在一个工作区里，操作者只起了第一个任务，智能体自己又生成了二百七十六个，跑了十九个半小时，
