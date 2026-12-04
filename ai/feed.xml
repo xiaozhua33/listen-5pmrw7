@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月5日｜Anthropic 用蜜罐令牌拦下约九成三的智能体越界</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep112.html</link>
+    <description>【第1季 · AI 早报】一句话总结：今天最重要的是，Anthropic 公开了一种很便宜的拦智能体办法，在它不该去的地方埋假密钥，模型一读到就立刻停下，测试里大约能拦住九成三的越界。今天讲四件事。第一件，智能体安全的新做法。12月3日，Anthropic 前沿红队发文介绍蜜罐令牌。传统的蜜罐令牌是故意放在系统里的假密码，攻击者拿去用了才报警。Anthropic 把它和拒绝字符串结合，拒绝字符串就是一段模型服务一看到就中止回答的暗号。这样，智能体只要读到它，回答立刻中断，不用等它真去用。企业版用户可以通过推理钩子自己设置，钩子就是每次请求送进模型前先过一道检查。Anthropic 还开源了一个参考实现。测试用的是一千七
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep112.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>一句话总结：今天最重要的是，Anthropic 公开了一种很便宜的拦智能体办法，在它不该去的地方埋假密钥，模型一读到就立刻停下，测试里大约能拦住九成三的越界。今天讲四件事。第一件，智能体安全的新做法。12月3日，Anthropic 前沿红队发文介绍蜜罐令牌。传统的蜜罐令牌是故意放在系统里的假密码，攻击者拿去用了才报警。Anthropic 把它和拒绝字符串结合，拒绝字符串就是一段模型服务一看到就中止回答的暗号。这样，智能体只要读到它，回答立刻中断，不用等它真去用。企业版用户可以通过推理钩子自己设置，钩子就是每次请求送进模型前先过一道检查。Anthropic 还开源了一个参考实现。测试用的是一千七</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep112.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep112.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>一句话总结：今天最重要的是，Anthropic 公开了一种很便宜的拦智能体办法，在它不该去的地方埋假密钥，模型一读到就立刻停下，测试里大约能拦住九成三的越界。今天讲四件事。第一件，智能体安全的新做法。12月3日，Anthropic 前沿红队发文介绍蜜罐令牌。传统的蜜罐令牌是故意放在系统里的假密码，攻击者拿去用了才报警。Anthropic 把它和拒绝字符串结合，拒绝字符串就是一段模型服务一看到就中止回答的暗号。这样，智能体只要读到它，回答立刻中断，不用等它真去用。企业版用户可以通过推理钩子自己设置，钩子就是每次请求送进模型前先过一道检查。Anthropic 还开源了一个参考实现。测试用的是一千七</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep112.mp3" length="1873388" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep112</guid>
+    <pubDate>Fri, 04 Dec 2026 22:32:11 -0000</pubDate>
+    <itunes:duration>00:03:54</itunes:duration>
+    <itunes:episode>112</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月5日｜比特币两年来首次跌破五万，美国就业数据意外变差</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep111.html</link>
     <description>【第3季 · 交易入门】今天一句话：比特币跌破五万美元，是大约两年来第一次，以太坊也跟着大跌；市场情绪掉到了极少见的极度恐惧。先看行情。比特币过去24小时跌了大约百分之十，现在大约四万八千三百四十美元（来源Binance，东京时间12月5日早上7点14分抓取）。这一天最高五万四千三百五十左右，最低到过四万七千五百。以太坊跌了大约百分之八点二，现在大约一千五百零六美元（来源同上）。最高一千六百五十一左右，最低到过一千四百九十五。昨天以太坊还跌得比较少，今天也扛不住了。恐贪指数是6，前一期是13，比昨天又低了一大截，处在极度恐惧区间里很靠底的位置（来源alternative.me，同一时间抓取）。第一件大事：比特币跌破五
