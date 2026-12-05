@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月6日｜AI 改一遍简历，前五名就换掉一半以上</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep113.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇，都跟“分数和评估”有关：意大利比萨高等师范学校等机构的学者发现，让 AI 照着招聘启事改一遍简历，按相似度排出来的前五名就换掉一半以上，而且改出来的句子里有大量原简历根本没有的内容；以色列本古里安大学的一位学者查了十三万多条修车厂评价，发现保险公司合作修车厂的星级，看不出修得好不好；美国康奈尔科技校区的团队发现，给设计师看的评估数据里多几行“用户有没有被操纵”的指标，他们拒绝上线操纵性界面的比例就差不多翻了一倍。先说第一篇。作者是意大利比萨高等师范学校、比萨大学和意大利国家研究委员会的四位学者，第一作者是马尔齐奥·迪韦切。论文12月3日发在预印本网站上，还没有经过同行评审。问题很现
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep113.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇，都跟“分数和评估”有关：意大利比萨高等师范学校等机构的学者发现，让 AI 照着招聘启事改一遍简历，按相似度排出来的前五名就换掉一半以上，而且改出来的句子里有大量原简历根本没有的内容；以色列本古里安大学的一位学者查了十三万多条修车厂评价，发现保险公司合作修车厂的星级，看不出修得好不好；美国康奈尔科技校区的团队发现，给设计师看的评估数据里多几行“用户有没有被操纵”的指标，他们拒绝上线操纵性界面的比例就差不多翻了一倍。先说第一篇。作者是意大利比萨高等师范学校、比萨大学和意大利国家研究委员会的四位学者，第一作者是马尔齐奥·迪韦切。论文12月3日发在预印本网站上，还没有经过同行评审。问题很现</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep113.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep113.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇，都跟“分数和评估”有关：意大利比萨高等师范学校等机构的学者发现，让 AI 照着招聘启事改一遍简历，按相似度排出来的前五名就换掉一半以上，而且改出来的句子里有大量原简历根本没有的内容；以色列本古里安大学的一位学者查了十三万多条修车厂评价，发现保险公司合作修车厂的星级，看不出修得好不好；美国康奈尔科技校区的团队发现，给设计师看的评估数据里多几行“用户有没有被操纵”的指标，他们拒绝上线操纵性界面的比例就差不多翻了一倍。先说第一篇。作者是意大利比萨高等师范学校、比萨大学和意大利国家研究委员会的四位学者，第一作者是马尔齐奥·迪韦切。论文12月3日发在预印本网站上，还没有经过同行评审。问题很现</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep113.mp3" length="5900012" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep113</guid>
+    <pubDate>Sat, 05 Dec 2026 22:03:42 -0000</pubDate>
+    <itunes:duration>00:12:17</itunes:duration>
+    <itunes:episode>113</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月5日｜Anthropic 用蜜罐令牌拦下约九成三的智能体越界</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep112.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，Anthropic 公开了一种很便宜的拦智能体办法，在它不该去的地方埋假密钥，模型一读到就立刻停下，测试里大约能拦住九成三的越界。今天讲四件事。第一件，智能体安全的新做法。12月3日，Anthropic 前沿红队发文介绍蜜罐令牌。传统的蜜罐令牌是故意放在系统里的假密码，攻击者拿去用了才报警。Anthropic 把它和拒绝字符串结合，拒绝字符串就是一段模型服务一看到就中止回答的暗号。这样，智能体只要读到它，回答立刻中断，不用等它真去用。企业版用户可以通过推理钩子自己设置，钩子就是每次请求送进模型前先过一道检查。Anthropic 还开源了一个参考实现。测试用的是一千七
