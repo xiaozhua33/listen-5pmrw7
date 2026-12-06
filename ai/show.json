@@ -1709,7 +1709,22 @@
    "old_title": "AI 早报 12月7日｜OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密",
    "season": 1,
    "script": "scripts/auto-ai-20261207073253.md"
+  },
+  {
+   "n": 119,
+   "title": "AI 早报 12月7日｜OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密",
+   "file": "ep119.mp3",
+   "bytes": 1984556,
+   "seconds": 248.04,
+   "ts": 1796596554,
+   "guid": "ai-ep119",
+   "summary": "一句话总结：今天最重要的是，OpenAI 和 Anthropic 发联合声明，确认各自没发布的模型找到了互联网加密的数学弱点，两家都把自己系统换新加密的时间提前到二零二七年上半年。今天讲三件事。第一件，安全风险的新进展。12月5日，OpenAI 和 Anthropic 发联合声明。两家说，最近几个月测试未发布模型时，研究员各自发现，保护互联网的一部分加密算法有弱点。弱点在底层数学里，一直都存在，不影响美国标准机构定的后量子标准，后量子标准就是为防将来量子计算机破解而设计的新加密方案。两家说这不是对公众的眼前威胁，已经报告给美国政府，不公开方法，也不公开具体发现时间。原本要几年后才把自家系统迁到",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密",
+   "old_title": "AI 早报 12月7日｜OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密",
+   "season": 1,
+   "script": "scripts/auto-ai-20261207073333.md"
   }
  ],
- "max_n": 118
+ "max_n": 119
 }
