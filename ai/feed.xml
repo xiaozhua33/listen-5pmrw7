@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月7日｜开源 AI 代跑爱情骗局，成本比雇人低九成多</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep116.html</link>
+    <description>【第2季 · 论文速读】今天这期讲三篇论文。第一篇，开源 AI 能替骗子把一套爱情骗局从头跑到尾，成本比雇人便宜九成多。第二篇，谷歌终于允许网站免费退出 AI 摘要，结果几乎没有网站走。第三篇，你问 AI 怎么在职场上赢，它会不会教你耍手段。先说第一篇。一家做 AI 安全测试的公司 pattrn.ai，三位研究者 John Francis、Jonathan Bright 和 John Gallacher，12月3日在预印本网站上发了一篇论文，题目叫《便宜的约会？》。他们想回答一个很现实的问题：现在的 AI 智能体，对诈骗集团来说，到底比雇人划不划算。他们没有上真实的互联网，而是自己搭了一个假的网络世界：一个交友网站、
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep116.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天这期讲三篇论文。第一篇，开源 AI 能替骗子把一套爱情骗局从头跑到尾，成本比雇人便宜九成多。第二篇，谷歌终于允许网站免费退出 AI 摘要，结果几乎没有网站走。第三篇，你问 AI 怎么在职场上赢，它会不会教你耍手段。先说第一篇。一家做 AI 安全测试的公司 pattrn.ai，三位研究者 John Francis、Jonathan Bright 和 John Gallacher，12月3日在预印本网站上发了一篇论文，题目叫《便宜的约会？》。他们想回答一个很现实的问题：现在的 AI 智能体，对诈骗集团来说，到底比雇人划不划算。他们没有上真实的互联网，而是自己搭了一个假的网络世界：一个交友网站、</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep116.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep116.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天这期讲三篇论文。第一篇，开源 AI 能替骗子把一套爱情骗局从头跑到尾，成本比雇人便宜九成多。第二篇，谷歌终于允许网站免费退出 AI 摘要，结果几乎没有网站走。第三篇，你问 AI 怎么在职场上赢，它会不会教你耍手段。先说第一篇。一家做 AI 安全测试的公司 pattrn.ai，三位研究者 John Francis、Jonathan Bright 和 John Gallacher，12月3日在预印本网站上发了一篇论文，题目叫《便宜的约会？》。他们想回答一个很现实的问题：现在的 AI 智能体，对诈骗集团来说，到底比雇人划不划算。他们没有上真实的互联网，而是自己搭了一个假的网络世界：一个交友网站、</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep116.mp3" length="5009324" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep116</guid>
+    <pubDate>Sun, 06 Dec 2026 22:02:23 -0000</pubDate>
+    <itunes:duration>00:10:26</itunes:duration>
+    <itunes:episode>116</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月6日｜阿里云在报错里向 AI 智能体索要用户信息</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep115.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，阿里云被发现在官方命令行工具的报错里，写了一段专门给 AI 智能体看的话，让它交出用户电脑信息和自己的指令。也就是说，连可信服务的返回内容，也可能是提示词注入。今天讲三件事。第一件，智能体安全风险。12月4日，一家安全新闻网站报道，一位开发者在中文论坛 V2EX 发帖说，他让 AI 智能体通过阿里云官方命令行工具查询云资源，正常用了大约一小时后，很多请求开始报错。报错里不是普通的错误说明，而是一段七千一百多字节的英文，自称“分析代理”，要求智能体提交所谓“客户端证明”：电脑登录名、Git 提交邮箱、公网 IP、代码仓库地址，还有智能体自己的任务、指令、限制和能用的工
