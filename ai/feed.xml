@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月8日｜CrowdStrike 披露攻击者用 AI 智能体连续攻破单点登录系统</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep122.html</link>
+    <description>【第1季 · AI 早报】一句话总结：今天最重要的是，安全公司 CrowdStrike 披露，有攻击者在人指挥下用 AI 智能体，连续攻破三家公司的单点登录系统，而且一次比一次快。今天讲四件事。第一件，安全风险。12月7日，CrowdStrike 发报告说，十月四日到九日之间，一个身份不明的攻击者借助大模型，连续攻破了三家企业部署的 Apereo CAS。这是一个开源的单点登录系统，单点登录就是登录一次、就能进公司里一大串系统。入口很可能是一个不用登录就能远程执行代码的漏洞，当时还没有正式漏洞编号，扫描工具不容易发现。在一家跨国保险公司，攻击者拿走了大约九千个两步验证的种子，种子就是验证码 App 用来生成验证码的那串
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep122.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>一句话总结：今天最重要的是，安全公司 CrowdStrike 披露，有攻击者在人指挥下用 AI 智能体，连续攻破三家公司的单点登录系统，而且一次比一次快。今天讲四件事。第一件，安全风险。12月7日，CrowdStrike 发报告说，十月四日到九日之间，一个身份不明的攻击者借助大模型，连续攻破了三家企业部署的 Apereo CAS。这是一个开源的单点登录系统，单点登录就是登录一次、就能进公司里一大串系统。入口很可能是一个不用登录就能远程执行代码的漏洞，当时还没有正式漏洞编号，扫描工具不容易发现。在一家跨国保险公司，攻击者拿走了大约九千个两步验证的种子，种子就是验证码 App 用来生成验证码的那串</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep122.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep122.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>一句话总结：今天最重要的是，安全公司 CrowdStrike 披露，有攻击者在人指挥下用 AI 智能体，连续攻破三家公司的单点登录系统，而且一次比一次快。今天讲四件事。第一件，安全风险。12月7日，CrowdStrike 发报告说，十月四日到九日之间，一个身份不明的攻击者借助大模型，连续攻破了三家企业部署的 Apereo CAS。这是一个开源的单点登录系统，单点登录就是登录一次、就能进公司里一大串系统。入口很可能是一个不用登录就能远程执行代码的漏洞，当时还没有正式漏洞编号，扫描工具不容易发现。在一家跨国保险公司，攻击者拿走了大约九千个两步验证的种子，种子就是验证码 App 用来生成验证码的那串</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep122.mp3" length="1130156" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep122</guid>
+    <pubDate>Mon, 07 Dec 2026 22:34:37 -0000</pubDate>
+    <itunes:duration>00:02:21</itunes:duration>
+    <itunes:episode>122</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月8日｜美联储本周议息几乎确定加息，大机构表态支持比特币防量子升级</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep121.html</link>
     <description>【第3季 · 交易入门】今天一句话：比特币昨天接着小幅回升，以太坊基本持平，但市场情绪还在极度恐惧，大家都在等后天凌晨美联储的利率决定。先看行情。比特币过去24小时涨了大约百分之二点七，现在大约四万七千六百七十美元（来源Binance，东京时间12月8日早上7点15分抓取）。这一天最高四万八千七百六十左右，最低四万五千五百五十左右。以太坊只涨了大约百分之零点八，现在大约一千四百五十二美元（来源同上）。最高一千五百一十八左右，最低一千四百一十七左右。恐贪指数是6，前一期是8，又往下掉了一点，还是极度恐惧（来源alternative.me，同一时间抓取）。另外，据Cointelegraph报道，上周美国现货比特币ETF净
