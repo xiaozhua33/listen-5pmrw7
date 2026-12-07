@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月8日｜提示 AI 每四次错一次，少上当也多错过，准确率一点没变</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep120.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇论文。第一篇，AI 界面上那句「我可能会出错」，到底能不能让人少上当。第二篇，拿 AI 假扮问卷里的受访者，能不能替代真人。第三篇，明明很喜欢，为什么年轻人还是把爱好放下了。先说第一篇。纽约大学坦登工程学院的两位研究者，凯瑟琳·泽尔纳和奥德·诺夫，12月4日在预印本网站上发了一篇论文，题目就叫《这个 AI 可能会出错》。现在几乎所有聊天机器人底下都有一行小字，提醒你它会犯错。但这行字到底改变了什么，其实没什么证据。他们就做了个实验来测。实验是这样的。他们在美国的众包平台上招了三百零二个人，按规定剔除了三十六个答得太快或者撤回数据的，最后分析了二百六十六人。每人做大约十五分钟，固定拿四
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep120.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇论文。第一篇，AI 界面上那句「我可能会出错」，到底能不能让人少上当。第二篇，拿 AI 假扮问卷里的受访者，能不能替代真人。第三篇，明明很喜欢，为什么年轻人还是把爱好放下了。先说第一篇。纽约大学坦登工程学院的两位研究者，凯瑟琳·泽尔纳和奥德·诺夫，12月4日在预印本网站上发了一篇论文，题目就叫《这个 AI 可能会出错》。现在几乎所有聊天机器人底下都有一行小字，提醒你它会犯错。但这行字到底改变了什么，其实没什么证据。他们就做了个实验来测。实验是这样的。他们在美国的众包平台上招了三百零二个人，按规定剔除了三十六个答得太快或者撤回数据的，最后分析了二百六十六人。每人做大约十五分钟，固定拿四</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep120.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep120.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇论文。第一篇，AI 界面上那句「我可能会出错」，到底能不能让人少上当。第二篇，拿 AI 假扮问卷里的受访者，能不能替代真人。第三篇，明明很喜欢，为什么年轻人还是把爱好放下了。先说第一篇。纽约大学坦登工程学院的两位研究者，凯瑟琳·泽尔纳和奥德·诺夫，12月4日在预印本网站上发了一篇论文，题目就叫《这个 AI 可能会出错》。现在几乎所有聊天机器人底下都有一行小字，提醒你它会犯错。但这行字到底改变了什么，其实没什么证据。他们就做了个实验来测。实验是这样的。他们在美国的众包平台上招了三百零二个人，按规定剔除了三十六个答得太快或者撤回数据的，最后分析了二百六十六人。每人做大约十五分钟，固定拿四</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep120.mp3" length="6102572" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep120</guid>
+    <pubDate>Mon, 07 Dec 2026 22:08:28 -0000</pubDate>
+    <itunes:duration>00:12:43</itunes:duration>
+    <itunes:episode>120</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月7日｜OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep118.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，OpenAI 和 Anthropic 发联合声明，确认各自没发布的模型找到了互联网加密的数学弱点，两家都把自己系统换新加密的时间提前到二零二七年上半年。今天讲三件事。第一件，安全风险的新进展。12月5日，OpenAI 和 Anthropic 发联合声明。两家说，最近几个月测试未发布模型时，研究员各自发现，保护互联网的一部分加密算法有弱点。弱点在底层数学里，一直都存在，不影响美国标准机构定的后量子标准，后量子标准就是为防将来量子计算机破解而设计的新加密方案。两家说这不是对公众的眼前威胁，已经报告给美国政府，不公开方法，也不公开具体发现时间。原本要几年后才把自家系统迁到
