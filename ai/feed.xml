@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月9日｜谷歌 AI 摘要让人更信、更少点开来源，信息贫乏的地方也一样</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep123.html</link>
+    <description>【第2季 · 论文速读】今天是12月9日，论文速读。今天讲三篇，都和一个问题有关：AI 生成的东西，我们是怎么决定信不信的。第一篇，伊利诺伊大学和康奈尔的研究者查了谷歌搜索的 AI 摘要：它几乎每个问题都出，人们更信它，却更少点开来源。第二篇，雅典的一个心理学团队测试了 AI 生成的疫苗广告：真正左右可信度的是图片质量，「AI 生成」标签几乎没起作用。第三篇，伦敦城市圣乔治大学的 Baronchelli 团队追踪了两百五十多万条 AI 智能体之间的消息，看它们会不会自己发明「黑话」。先说第一篇。研究者是伊利诺伊大学厄巴纳香槟分校信息科学学院的 Marianne Aubin Le Quéré，和康奈尔科技校区的 Mor
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep123.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天是12月9日，论文速读。今天讲三篇，都和一个问题有关：AI 生成的东西，我们是怎么决定信不信的。第一篇，伊利诺伊大学和康奈尔的研究者查了谷歌搜索的 AI 摘要：它几乎每个问题都出，人们更信它，却更少点开来源。第二篇，雅典的一个心理学团队测试了 AI 生成的疫苗广告：真正左右可信度的是图片质量，「AI 生成」标签几乎没起作用。第三篇，伦敦城市圣乔治大学的 Baronchelli 团队追踪了两百五十多万条 AI 智能体之间的消息，看它们会不会自己发明「黑话」。先说第一篇。研究者是伊利诺伊大学厄巴纳香槟分校信息科学学院的 Marianne Aubin Le Quéré，和康奈尔科技校区的 Mor</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep123.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep123.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天是12月9日，论文速读。今天讲三篇，都和一个问题有关：AI 生成的东西，我们是怎么决定信不信的。第一篇，伊利诺伊大学和康奈尔的研究者查了谷歌搜索的 AI 摘要：它几乎每个问题都出，人们更信它，却更少点开来源。第二篇，雅典的一个心理学团队测试了 AI 生成的疫苗广告：真正左右可信度的是图片质量，「AI 生成」标签几乎没起作用。第三篇，伦敦城市圣乔治大学的 Baronchelli 团队追踪了两百五十多万条 AI 智能体之间的消息，看它们会不会自己发明「黑话」。先说第一篇。研究者是伊利诺伊大学厄巴纳香槟分校信息科学学院的 Marianne Aubin Le Quéré，和康奈尔科技校区的 Mor</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep123.mp3" length="6251372" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep123</guid>
+    <pubDate>Tue, 08 Dec 2026 22:04:28 -0000</pubDate>
+    <itunes:duration>00:13:01</itunes:duration>
+    <itunes:episode>123</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月8日｜CrowdStrike 披露攻击者用 AI 智能体连续攻破单点登录系统</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep122.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，安全公司 CrowdStrike 披露，有攻击者在人指挥下用 AI 智能体，连续攻破三家公司的单点登录系统，而且一次比一次快。今天讲四件事。第一件，安全风险。12月7日，CrowdStrike 发报告说，十月四日到九日之间，一个身份不明的攻击者借助大模型，连续攻破了三家企业部署的 Apereo CAS。这是一个开源的单点登录系统，单点登录就是登录一次、就能进公司里一大串系统。入口很可能是一个不用登录就能远程执行代码的漏洞，当时还没有正式漏洞编号，扫描工具不容易发现。在一家跨国保险公司，攻击者拿走了大约九千个两步验证的种子，种子就是验证码 App 用来生成验证码的那串
