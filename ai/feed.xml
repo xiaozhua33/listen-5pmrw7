@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月11日｜匿名审稿意见交给 AI 去猜，近五分之一被认出是谁写的</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep130.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇论文：匿名的审稿意见，交给 AI 去猜，能认出多少审稿人；有了聊天机器人以后，网上社区里少掉的是提问，还是回答；还有，劝年轻人去看心理医生，摆数字和讲亲身经历，哪个更管用。第一篇。美国杜克大学的 Anna Gerchanovsky 和 Michael Reiter 两位研究者，测出了学术界的“双盲审稿”到底有多盲：靠公开信息加上大模型，接近五分之一的匿名审稿意见能被认出是谁写的。先说问题。计算机领域投论文，审稿人一般是匿名的，作者不知道谁给自己打了低分。这层匿名，是审稿人敢说真话的前提。以前大家担心的多是“审稿人认出作者”，反过来“作者认出审稿人”，研究很少。做法是这样的。他们用了一
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep130.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇论文：匿名的审稿意见，交给 AI 去猜，能认出多少审稿人；有了聊天机器人以后，网上社区里少掉的是提问，还是回答；还有，劝年轻人去看心理医生，摆数字和讲亲身经历，哪个更管用。第一篇。美国杜克大学的 Anna Gerchanovsky 和 Michael Reiter 两位研究者，测出了学术界的“双盲审稿”到底有多盲：靠公开信息加上大模型，接近五分之一的匿名审稿意见能被认出是谁写的。先说问题。计算机领域投论文，审稿人一般是匿名的，作者不知道谁给自己打了低分。这层匿名，是审稿人敢说真话的前提。以前大家担心的多是“审稿人认出作者”，反过来“作者认出审稿人”，研究很少。做法是这样的。他们用了一</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep130.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep130.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇论文：匿名的审稿意见，交给 AI 去猜，能认出多少审稿人；有了聊天机器人以后，网上社区里少掉的是提问，还是回答；还有，劝年轻人去看心理医生，摆数字和讲亲身经历，哪个更管用。第一篇。美国杜克大学的 Anna Gerchanovsky 和 Michael Reiter 两位研究者，测出了学术界的“双盲审稿”到底有多盲：靠公开信息加上大模型，接近五分之一的匿名审稿意见能被认出是谁写的。先说问题。计算机领域投论文，审稿人一般是匿名的，作者不知道谁给自己打了低分。这层匿名，是审稿人敢说真话的前提。以前大家担心的多是“审稿人认出作者”，反过来“作者认出审稿人”，研究很少。做法是这样的。他们用了一</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep130.mp3" length="5106476" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep130</guid>
+    <pubDate>Thu, 10 Dec 2026 22:00:39 -0000</pubDate>
+    <itunes:duration>00:10:38</itunes:duration>
+    <itunes:episode>130</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月10日｜Gemini 智能体进入 Workspace，团队 mini 有自己的账号和邮箱</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep129.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，谷歌把 Gemini 智能体和叫做 minis 的专门智能体放进了 Google Workspace，团队用的 mini 还有自己的账号和邮箱。今天讲五件事。第一件，大公司新产品。12月9日，谷歌宣布 Gemini 智能体进入 Workspace 各个应用。你给它一个目标，它跨 Gmail、云端硬盘、文档、表格去做多步任务，还能通过 MCP 连到 Jira、Slack 这类外部系统。定时和长时间任务在云端跑，合上电脑也不停。团队还能用大白话把一套做法存成技能，同事在自己的权限下复用。重点是 minis，分两种。个人 mini 用你自己的身份，只能碰你授权的工具和文件
