@@ -1889,7 +1889,22 @@
    "old_title": "交易入门 12月11日｜美国通胀数据加美元走强，比特币跌回四万七",
    "season": 3,
    "script": "scripts/auto-trade-20261211071334.md"
+  },
+  {
+   "n": 132,
+   "title": "AI 早报 12月11日｜Claude Duet 结束预览，主动巡查邮件日历接活",
+   "file": "ep132.mp3",
+   "bytes": 1819820,
+   "seconds": 227.448,
+   "ts": 1796942069,
+   "guid": "ai-ep132",
+   "summary": "一句话总结：今天最重要的是，Anthropic 的主动型工作智能体 Claude Duet 结束研究预览，不用排队就能用，它会自己巡查邮件和日历，主动接活。今天讲五件事。第一件，大公司新产品。12月10日，Anthropic 宣布 Claude Duet 对 Pro、Max、Ultra 和 Team 用户开放，覆盖一百五十多个国家，欧盟、英国和瑞士暂时不行。它整天查看你连接的邮件、日历等工具，早上发简报，告诉你哪些急、哪些能等。它有自己的云端电脑和浏览器，没有连接器的网站就自己去操作；官方说市场里有一万五千多个连接器和插件。这一版请示你的次数比预览时少了，真要你决定时会附上推荐选项；你可以给它",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "Claude Duet 结束预览，主动巡查邮件日历接活",
+   "old_title": "AI 早报 12月11日｜Claude Duet 结束预览，主动巡查邮件日历接活",
+   "season": 1,
+   "script": "scripts/auto-ai-20261211073155.md"
   }
  ],
- "max_n": 131
+ "max_n": 132
 }
