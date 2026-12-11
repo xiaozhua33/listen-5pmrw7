@@ -1934,7 +1934,22 @@
    "old_title": "交易入门 12月12日｜比特币逼近连跌十周纪录，Ledger确认旧版应用漏洞",
    "season": 3,
    "script": "scripts/auto-trade-20261212071619.md"
+  },
+  {
+   "n": 135,
+   "title": "AI 早报 12月12日｜OpenAI 发布 GPT-6.3 Astra，能直接听懂声音看懂视频",
+   "file": "ep135.mp3",
+   "bytes": 1840748,
+   "seconds": 230.064,
+   "ts": 1797028172,
+   "guid": "ai-ep135",
+   "summary": "一句话总结：今天最重要的是，OpenAI 发布新旗舰模型 GPT 六点三 Astra，第一次能直接听懂声音、看懂视频，还能围着一个目标连续干好几个小时。今天讲五件事。第一件，大公司新产品。12月11日，OpenAI 发布 GPT 六点三 Astra，在 ChatGPT、Codex 和 API 陆续上线。官方说，ChatGPT 的 Plus、Pro 和 Business 用户，用量是上一代六点二 Astra 的三倍；API 的速度提高百分之二十五。它能直接分析录音里的语气、背景声、两个人同时说话，也能跟着视频画面理解动作，不用先转成文字。还有一个持久模式：给它一个清楚的目标，它自己反复试、自己查",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "OpenAI 发布 GPT-6.3 Astra，能直接听懂声音看懂视频",
+   "old_title": "AI 早报 12月12日｜OpenAI 发布 GPT-6.3 Astra，能直接听懂声音看懂视频",
+   "season": 1,
+   "script": "scripts/auto-ai-20261212072653.md"
   }
  ],
- "max_n": 134
+ "max_n": 135
 }
