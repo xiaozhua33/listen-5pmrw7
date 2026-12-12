@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月13日｜PostHog 的 MCP 服务器被攻破，三百多把 AI 密钥被盗</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep138.html</link>
+    <description>【第1季 · AI 早报】一句话总结：今天最重要的是，产品分析公司 PostHog 公布，攻击者从它的 MCP 服务器漏洞钻进内部系统，偷走了三百二十九把 AI 服务的 API 密钥。今天讲四件事。第一件，风险。PostHog 12月11日发文说，12月6日到8日，攻击者先利用它 MCP 服务器的一个漏洞，向内部服务发请求，再借一个已经弃用的旧接口上的 SQL 注入漏洞，也就是把数据库命令混进输入里让系统执行，拿到了更高的账号权限。PostHog 认为，攻击者主要冲着 AI 服务的 API 密钥来，拿去用别人的账户跑模型，账单记在主人头上。被拿走的三百二十九把密钥，都是以明文躺在数据里的：有人把密钥贴进了提示词或查询，
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep138.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>一句话总结：今天最重要的是，产品分析公司 PostHog 公布，攻击者从它的 MCP 服务器漏洞钻进内部系统，偷走了三百二十九把 AI 服务的 API 密钥。今天讲四件事。第一件，风险。PostHog 12月11日发文说，12月6日到8日，攻击者先利用它 MCP 服务器的一个漏洞，向内部服务发请求，再借一个已经弃用的旧接口上的 SQL 注入漏洞，也就是把数据库命令混进输入里让系统执行，拿到了更高的账号权限。PostHog 认为，攻击者主要冲着 AI 服务的 API 密钥来，拿去用别人的账户跑模型，账单记在主人头上。被拿走的三百二十九把密钥，都是以明文躺在数据里的：有人把密钥贴进了提示词或查询，</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep138.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep138.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>一句话总结：今天最重要的是，产品分析公司 PostHog 公布，攻击者从它的 MCP 服务器漏洞钻进内部系统，偷走了三百二十九把 AI 服务的 API 密钥。今天讲四件事。第一件，风险。PostHog 12月11日发文说，12月6日到8日，攻击者先利用它 MCP 服务器的一个漏洞，向内部服务发请求，再借一个已经弃用的旧接口上的 SQL 注入漏洞，也就是把数据库命令混进输入里让系统执行，拿到了更高的账号权限。PostHog 认为，攻击者主要冲着 AI 服务的 API 密钥来，拿去用别人的账户跑模型，账单记在主人头上。被拿走的三百二十九把密钥，都是以明文躺在数据里的：有人把密钥贴进了提示词或查询，</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep138.mp3" length="1819244" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep138</guid>
+    <pubDate>Sat, 12 Dec 2026 22:33:24 -0000</pubDate>
+    <itunes:duration>00:03:47</itunes:duration>
+    <itunes:episode>138</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月13日｜比特币连跌纪录周日见分晓，矿工收入跌到历史最低</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep137.html</link>
     <description>【第3季 · 交易入门】今天一句话：比特币和以太坊周末小幅反弹，比特币回到四万八千美元附近，市场情绪还在极度恐惧，但比前一天稍微好了一点。先看行情。比特币过去24小时涨了大约百分之三，现在大约四万八千美元（来源Binance，东京时间12月13日早上7点14分抓取）。这一天最高大约四万八千二百九十，最低大约四万六千六百一十。以太坊涨了大约百分之二，现在大约一千四百六十八美元（来源同上）。最高大约一千四百七十九，最低大约一千四百四十。恐贪指数最新一期是7，前一期是5，还是极度恐惧（来源alternative.me，同一时间抓取）。第一件大事：比特币「连跌十周」的纪录，这个周日收盘见分晓。发生了什么：据CoinDesk报
