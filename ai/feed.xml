@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月13日｜叫 AI 忘掉的事，换个新对话它照样填进表格</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep136.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇论文：你叫 AI 助手忘掉的事，它其实没忘，换个新对话照样拿出来用；六十多位专家预测，成群结队的 AI 账号未来两年会怎样搅动民主，结论是最管用的办法几乎都做不到；还有一位德国教授提醒，手表上“百分之九十九准确”的健康提醒，可能十次有九次是假警报。第一篇。新加坡国立大学和瑞士苏黎世联邦理工学院的团队，包括做 AI 安全很有名的弗洛里安·特拉梅尔，做了一个叫 MemCtrl 的测试，问的是：用户到底能不能管住 AI 助手的记忆。先说为什么要问这个。他们翻了一个公开的真实 ChatGPT 对话数据集，只用关键词搜，就找到了一百三十一条用户明确要求“别记”“忘掉”“这次别用记忆”的话，有英
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep136.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇论文：你叫 AI 助手忘掉的事，它其实没忘，换个新对话照样拿出来用；六十多位专家预测，成群结队的 AI 账号未来两年会怎样搅动民主，结论是最管用的办法几乎都做不到；还有一位德国教授提醒，手表上“百分之九十九准确”的健康提醒，可能十次有九次是假警报。第一篇。新加坡国立大学和瑞士苏黎世联邦理工学院的团队，包括做 AI 安全很有名的弗洛里安·特拉梅尔，做了一个叫 MemCtrl 的测试，问的是：用户到底能不能管住 AI 助手的记忆。先说为什么要问这个。他们翻了一个公开的真实 ChatGPT 对话数据集，只用关键词搜，就找到了一百三十一条用户明确要求“别记”“忘掉”“这次别用记忆”的话，有英</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep136.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep136.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇论文：你叫 AI 助手忘掉的事，它其实没忘，换个新对话照样拿出来用；六十多位专家预测，成群结队的 AI 账号未来两年会怎样搅动民主，结论是最管用的办法几乎都做不到；还有一位德国教授提醒，手表上“百分之九十九准确”的健康提醒，可能十次有九次是假警报。第一篇。新加坡国立大学和瑞士苏黎世联邦理工学院的团队，包括做 AI 安全很有名的弗洛里安·特拉梅尔，做了一个叫 MemCtrl 的测试，问的是：用户到底能不能管住 AI 助手的记忆。先说为什么要问这个。他们翻了一个公开的真实 ChatGPT 对话数据集，只用关键词搜，就找到了一百三十一条用户明确要求“别记”“忘掉”“这次别用记忆”的话，有英</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep136.mp3" length="5220908" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep136</guid>
+    <pubDate>Sat, 12 Dec 2026 22:06:40 -0000</pubDate>
+    <itunes:duration>00:10:53</itunes:duration>
+    <itunes:episode>136</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月12日｜OpenAI 发布 GPT-6.3 Astra，能直接听懂声音看懂视频</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep135.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，OpenAI 发布新旗舰模型 GPT 六点三 Astra，第一次能直接听懂声音、看懂视频，还能围着一个目标连续干好几个小时。今天讲五件事。第一件，大公司新产品。12月11日，OpenAI 发布 GPT 六点三 Astra，在 ChatGPT、Codex 和 API 陆续上线。官方说，ChatGPT 的 Plus、Pro 和 Business 用户，用量是上一代六点二 Astra 的三倍；API 的速度提高百分之二十五。它能直接分析录音里的语气、背景声、两个人同时说话，也能跟着视频画面理解动作，不用先转成文字。还有一个持久模式：给它一个清楚的目标，它自己反复试、自己查
