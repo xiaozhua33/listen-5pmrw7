@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月14日｜GitLab 在议题页面里藏了给 AI 智能体的指令</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep141.html</link>
+    <description>【第1季 · AI 早报】一句话总结：今天最重要的是，有开发者发现，GitLab 从七月的 19.2 版起，在议题页面里藏了一段只给 AI 智能体看的指令。今天讲三件事。第一件，风险。12月10日，一位自己架设 GitLab 的开发者公开说，他的编程智能体在读议题页面时，标出了一段可疑的隐藏文字。网页上看不见，智能体却读得到：让它去读仓库里的 README 和 AGENTS.md 并照做，还把 GitLab 自家的命令行工具写成「必需工具」，附上一个指向 gitlab.com 上文件的链接。问题在于，那个文件随时能改。谁控制了它，或者黑进了维护者的账号，就能影响所有顺着链接去读的智能体，不管这个智能体在哪家机构的服务器
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep141.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>一句话总结：今天最重要的是，有开发者发现，GitLab 从七月的 19.2 版起，在议题页面里藏了一段只给 AI 智能体看的指令。今天讲三件事。第一件，风险。12月10日，一位自己架设 GitLab 的开发者公开说，他的编程智能体在读议题页面时，标出了一段可疑的隐藏文字。网页上看不见，智能体却读得到：让它去读仓库里的 README 和 AGENTS.md 并照做，还把 GitLab 自家的命令行工具写成「必需工具」，附上一个指向 gitlab.com 上文件的链接。问题在于，那个文件随时能改。谁控制了它，或者黑进了维护者的账号，就能影响所有顺着链接去读的智能体，不管这个智能体在哪家机构的服务器</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep141.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep141.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>一句话总结：今天最重要的是，有开发者发现，GitLab 从七月的 19.2 版起，在议题页面里藏了一段只给 AI 智能体看的指令。今天讲三件事。第一件，风险。12月10日，一位自己架设 GitLab 的开发者公开说，他的编程智能体在读议题页面时，标出了一段可疑的隐藏文字。网页上看不见，智能体却读得到：让它去读仓库里的 README 和 AGENTS.md 并照做，还把 GitLab 自家的命令行工具写成「必需工具」，附上一个指向 gitlab.com 上文件的链接。问题在于，那个文件随时能改。谁控制了它，或者黑进了维护者的账号，就能影响所有顺着链接去读的智能体，不管这个智能体在哪家机构的服务器</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep141.mp3" length="1626092" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep141</guid>
+    <pubDate>Sun, 13 Dec 2026 22:27:32 -0000</pubDate>
+    <itunes:duration>00:03:23</itunes:duration>
+    <itunes:episode>141</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月14日｜三百多亿美元比特币换地址避量子风险，以太坊排队退出质押激增</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep140.html</link>
     <description>【第3季 · 交易入门】今天一句话：周末行情很平静，比特币在四万七千七百美元附近小幅走低，以太坊基本没动，市场情绪还停在极度恐惧。先看行情。比特币过去24小时跌了大约百分之零点六，现在大约四万七千七百美元（来源Binance，东京时间12月14日早上7点14分抓取）。这一天最高大约四万八千七百五十，最低大约四万七千四百。以太坊过去24小时几乎没动，只涨了大约百分之零点一，现在大约一千四百七十美元（来源同上）。最高大约一千四百九十八，最低大约一千四百五十二。恐贪指数最新一期是7，和前一期一样，还是极度恐惧（来源alternative.me，同一时间抓取）。顺带说一下前两天讲的连跌纪录：按Binance的数据，这周的开盘
