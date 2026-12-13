@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月14日｜游戏 AI 队友自己说错过的话，会让它越来越守不住底线</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep139.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇论文：游戏里的 AI 队友，一旦自己先说错过话，后面就越来越难守住底线；大学生一个学期里，哪一周最累、累在哪儿；还有，让八个最强的 AI 编程智能体去从头训练一个大模型，它们离真正的前沿实验室还有多远。先说第一篇。韩国游戏公司 KRAFTON，也就是做《绝地求生》的那家公司，研究团队发了一篇论文，研究他们自己上线的 AI 队友。这个 AI 队友可以用语音和玩家一起打完一整局。按英伟达的技术博客介绍，它用的是一个大约二十亿参数的小模型，直接跑在玩家的显卡上，还会记住玩家的名字、爱用的枪、常跳的地点。问题是这样的：一般的 AI 安全测试，只看用户说了一句坏话，AI 这一句回得安不安全。可
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep139.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇论文：游戏里的 AI 队友，一旦自己先说错过话，后面就越来越难守住底线；大学生一个学期里，哪一周最累、累在哪儿；还有，让八个最强的 AI 编程智能体去从头训练一个大模型，它们离真正的前沿实验室还有多远。先说第一篇。韩国游戏公司 KRAFTON，也就是做《绝地求生》的那家公司，研究团队发了一篇论文，研究他们自己上线的 AI 队友。这个 AI 队友可以用语音和玩家一起打完一整局。按英伟达的技术博客介绍，它用的是一个大约二十亿参数的小模型，直接跑在玩家的显卡上，还会记住玩家的名字、爱用的枪、常跳的地点。问题是这样的：一般的 AI 安全测试，只看用户说了一句坏话，AI 这一句回得安不安全。可</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep139.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep139.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇论文：游戏里的 AI 队友，一旦自己先说错过话，后面就越来越难守住底线；大学生一个学期里，哪一周最累、累在哪儿；还有，让八个最强的 AI 编程智能体去从头训练一个大模型，它们离真正的前沿实验室还有多远。先说第一篇。韩国游戏公司 KRAFTON，也就是做《绝地求生》的那家公司，研究团队发了一篇论文，研究他们自己上线的 AI 队友。这个 AI 队友可以用语音和玩家一起打完一整局。按英伟达的技术博客介绍，它用的是一个大约二十亿参数的小模型，直接跑在玩家的显卡上，还会记住玩家的名字、爱用的枪、常跳的地点。问题是这样的：一般的 AI 安全测试，只看用户说了一句坏话，AI 这一句回得安不安全。可</itunes:summary>
+    <enclosure url="https://xiaozhua33.github.io/listen-5pmrw7/ai/episodes/ep139.mp3" length="5298284" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep139</guid>
+    <pubDate>Sun, 13 Dec 2026 22:03:39 -0000</pubDate>
+    <itunes:duration>00:11:02</itunes:duration>
+    <itunes:episode>139</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月13日｜PostHog 的 MCP 服务器被攻破，三百多把 AI 密钥被盗</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep138.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，产品分析公司 PostHog 公布，攻击者从它的 MCP 服务器漏洞钻进内部系统，偷走了三百二十九把 AI 服务的 API 密钥。今天讲四件事。第一件，风险。PostHog 12月11日发文说，12月6日到8日，攻击者先利用它 MCP 服务器的一个漏洞，向内部服务发请求，再借一个已经弃用的旧接口上的 SQL 注入漏洞，也就是把数据库命令混进输入里让系统执行，拿到了更高的账号权限。PostHog 认为，攻击者主要冲着 AI 服务的 API 密钥来，拿去用别人的账户跑模型，账单记在主人头上。被拿走的三百二十九把密钥，都是以明文躺在数据里的：有人把密钥贴进了提示词或查询，
