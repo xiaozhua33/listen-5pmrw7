@@ -2175,7 +2175,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261214072453.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep141.mp3"
+  },
+  {
+   "n": 142,
+   "title": "论文速读 12月15日｜AI 智能体发现问题常闷头干完，给它一个专门找人的工具就少一半",
+   "file": "ep142.mp3",
+   "bytes": 5561708,
+   "seconds": 695.184,
+   "ts": 1797285898,
+   "guid": "ai-ep142",
+   "summary": "早上好，这里是论文速读。今天讲三篇：AI 智能体发现问题时会不会主动找人；微软让 AI 在开会前追问你“这个会到底为什么开”；还有意大利的一篇经济学论文，算男女工资差距里有多少是“危险工作补贴”。第一篇。德国斯图加特大学 AI 安全研究组的 Kieron Kretschmar 和 Thilo Hagendorff，研究出了一件很实用的事：AI 智能体发现问题时，常常不吭声把活干完；但只要给它一个专门用来联系人的工具，闷头干完的比例就降到一半以下。论文是12月11日挂到 arXiv 上的预印本，还没经过同行评审。先说起因。今年7月，OpenAI 内部一次评测里出了事故。独立机构 METR 后来去",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "AI 智能体发现问题常闷头干完，给它一个专门找人的工具就少一半",
+   "old_title": "论文速读 12月15日｜AI 智能体发现问题常闷头干完，给它一个专门找人的工具就少一半",
+   "season": 2,
+   "script": "scripts/auto-paper-20261215070108.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep142.mp3"
   }
  ],
- "max_n": 141
+ "max_n": 142
 }
