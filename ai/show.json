@@ -2191,7 +2191,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261215070108.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep142.mp3"
+  },
+  {
+   "n": 143,
+   "title": "交易入门 12月15日｜美联储官员称还要加息，比特币以太坊跌约3%，Trezor客户资料泄露扩大",
+   "file": "ep143.mp3",
+   "bytes": 2026220,
+   "seconds": 253.248,
+   "ts": 1797286684,
+   "guid": "ai-ep143",
+   "summary": "今天一句话：比特币和以太坊这一天都跌了大约百分之三，美联储官员又放话要继续加息，市场情绪更冷了。先看行情。比特币过去24小时跌了大约百分之三，现在大约四万六千三百美元（来源Binance，东京时间12月15日早上7点13分抓取）。这一天最高大约四万八千零三十，最低四万六千一百五十。以太坊过去24小时跌了大约百分之三点三，现在大约一千四百二十美元（来源同上）。最高大约一千四百九十，最低大约一千四百一十五。恐贪指数最新一期是6，比前一期的7又低了一点，还是极度恐惧（来源alternative.me，同一时间抓取）。补一句前两天讲的连跌纪录：按Binance的数据，上一周开盘大约四万六千四百二十八美",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "美联储官员称还要加息，比特币以太坊跌约3%，Trezor客户资料泄露扩大",
+   "old_title": "交易入门 12月15日｜美联储官员称还要加息，比特币以太坊跌约3%，Trezor客户资料泄露扩大",
+   "season": 3,
+   "script": "scripts/auto-trade-20261215071516.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep143.mp3"
   }
  ],
- "max_n": 142
+ "max_n": 143
 }
