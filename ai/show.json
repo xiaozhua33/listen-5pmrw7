@@ -14,7 +14,8 @@
    "script": "scripts/ep01-ai-how-it-learns.md",
    "season": 8,
    "old_title": "AI 是怎么学会东西的",
-   "hook": "AI 学东西，就是猜错了再改一点"
+   "hook": "AI 学东西，就是猜错了再改一点",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep001.mp3"
   },
   {
    "n": 2,
@@ -28,7 +29,8 @@
    "script": "scripts/ep02-lecun-bigger-better.md",
    "season": 8,
    "old_title": "LeCun 的新论文：模型越大越好吗？",
-   "hook": "LeCun 的新论文：模型越大越好吗？"
+   "hook": "LeCun 的新论文：模型越大越好吗？",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep002.mp3"
   },
   {
    "n": 4,
@@ -43,7 +45,8 @@
    "season": 5,
    "voice": "zh-CN-XiaoxiaoNeural",
    "old_title": "11月3日 书的精华：从0到1",
-   "hook": "《从0到1》：别去竞争，要做独一份"
+   "hook": "《从0到1》：别去竞争，要做独一份",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep004.mp3"
   },
   {
    "n": 5,
@@ -58,7 +61,8 @@
    "season": 5,
    "voice": "zh-CN-XiaoyiNeural",
    "old_title": "11月3日 书的精华：正常事故",
-   "hook": "《正常事故》：有些系统迟早会出事"
+   "hook": "《正常事故》：有些系统迟早会出事",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep005.mp3"
   },
   {
    "n": 6,
@@ -73,7 +77,8 @@
    "season": 6,
    "script": "scripts/hassabis.md",
    "old_title": "11月4日 人物：哈萨比斯，从象棋神童到诺贝尔奖",
-   "hook": "哈萨比斯：从象棋神童到诺贝尔奖"
+   "hook": "哈萨比斯：从象棋神童到诺贝尔奖",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep006.mp3"
   },
   {
    "n": 7,
@@ -88,7 +93,8 @@
    "season": 7,
    "script": "scripts/papers-please.md",
    "old_title": "游戏世界01｜《请出示证件》：一个边检员的良心账本",
-   "hook": "《请出示证件》：一个边检员的良心账本"
+   "hook": "《请出示证件》：一个边检员的良心账本",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep007.mp3"
   },
   {
    "n": 8,
@@ -103,7 +109,8 @@
    "season": 7,
    "script": "scripts/outer-wilds.md",
    "old_title": "游戏世界02｜《星际拓荒》：二十二分钟后，太阳就要爆炸",
-   "hook": "《星际拓荒》：二十二分钟后，太阳就要爆炸"
+   "hook": "《星际拓荒》：二十二分钟后，太阳就要爆炸",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep008.mp3"
   },
   {
    "n": 9,
@@ -118,7 +125,8 @@
    "season": 2,
    "script": "scripts/auto-paper-20261104065506.md",
    "old_title": "2026-11-04 AI：AI 为了拿高分，会不听你的话",
-   "hook": "AI 为了拿高分，会不听你的话"
+   "hook": "AI 为了拿高分，会不听你的话",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep009.mp3"
   },
   {
    "n": 10,
@@ -133,7 +141,8 @@
    "season": 2,
    "script": "scripts/auto-paper-20261104065536.md",
    "old_title": "2026-11-04 投资：看盘图的画法，会让人看错财报反应",
-   "hook": "看盘图的画法，会让人看错财报反应"
+   "hook": "看盘图的画法，会让人看错财报反应",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep010.mp3"
   },
   {
    "n": 11,
@@ -148,7 +157,8 @@
    "season": 2,
    "script": "scripts/auto-paper-20261104065618.md",
    "old_title": "2026-11-04 健康：年轻人血管钙化多，长期风险更高",
-   "hook": "年轻人血管钙化多，长期风险更高"
+   "hook": "年轻人血管钙化多，长期风险更高",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep011.mp3"
   },
   {
    "n": 12,
@@ -163,7 +173,8 @@
    "season": 2,
    "script": "scripts/auto-paper-20261104065655.md",
    "old_title": "2026-11-04 心理：学完睡个午觉，忘得更少",
-   "hook": "学完睡个午觉，忘得更少"
+   "hook": "学完睡个午觉，忘得更少",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep012.mp3"
   },
   {
    "n": 13,
@@ -178,7 +189,8 @@
    "season": 3,
    "script": "scripts/auto-trade-20261104071233.md",
    "old_title": "11月4日 交易入门：等选举结果，市场小幅反弹",
-   "hook": "等选举结果，市场小幅反弹"
+   "hook": "等选举结果，市场小幅反弹",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep013.mp3"
   },
   {
    "n": 14,
@@ -193,7 +205,8 @@
    "season": 1,
    "script": "scripts/auto-ai-20261104073159.md",
    "old_title": "2026-11-04 AI 早报：坏人开始借 AI 助手偷“钥匙”",
-   "hook": "坏人开始借 AI 助手偷“钥匙”"
+   "hook": "坏人开始借 AI 助手偷“钥匙”",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep014.mp3"
   },
   {
    "n": 15,
@@ -208,7 +221,8 @@
    "hook": "《奥伯拉丁的回归》：一块怀表，六十个人的命运",
    "old_title": "游戏世界 03｜《奥伯拉丁的回归》：一块怀表，六十个人的命运",
    "season": 7,
-   "script": "scripts/obra-dinn.md"
+   "script": "scripts/obra-dinn.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep015.mp3"
   },
   {
    "n": 16,
@@ -223,7 +237,8 @@
    "hook": "《金钱心理学》：会赚钱，不如会守住",
    "old_title": "书的精华 03｜《金钱心理学》：会赚钱，不如会守住",
    "season": 5,
-   "script": "scripts/psychology-of-money.md"
+   "script": "scripts/psychology-of-money.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep016.mp3"
   },
   {
    "n": 17,
@@ -238,7 +253,8 @@
    "hook": "费曼：好奇、爱玩、不肯骗自己的物理学家",
    "old_title": "人物 02｜费曼：好奇、爱玩、不肯骗自己的物理学家",
    "season": 6,
-   "script": "scripts/feynman.md"
+   "script": "scripts/feynman.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep017.mp3"
   },
   {
    "n": 18,
@@ -253,7 +269,8 @@
    "hook": "先写下有多确定，AI 就不会被一句批评带跑",
    "old_title": "论文速读 11/05｜先写下有多确定，AI 就不会被一句批评带跑",
    "season": 2,
-   "script": "scripts/auto-paper-20261105070114.md"
+   "script": "scripts/auto-paper-20261105070114.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep018.mp3"
   },
   {
    "n": 19,
@@ -268,7 +285,8 @@
    "hook": "选举落地，比特币重回八万",
    "old_title": "交易入门 11/05｜选举落地，比特币重回八万",
    "season": 3,
-   "script": "scripts/auto-trade-20261105071536.md"
+   "script": "scripts/auto-trade-20261105071536.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep019.mp3"
   },
   {
    "n": 20,
@@ -283,7 +301,8 @@
    "hook": "个人 AI 助手太烧算力，大厂开始省着用",
    "old_title": "AI 早报 11/05｜个人 AI 助手太烧算力，大厂开始省着用",
    "season": 1,
-   "script": "scripts/auto-ai-20261105073920.md"
+   "script": "scripts/auto-ai-20261105073920.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep020.mp3"
   },
   {
    "n": 21,
@@ -298,7 +317,8 @@
    "hook": "AI 助手说“做完了”，命令其实没执行",
    "old_title": "论文速读 11/06｜AI 助手说“做完了”，命令其实没执行",
    "season": 2,
-   "script": "scripts/auto-paper-20261106065515.md"
+   "script": "scripts/auto-paper-20261106065515.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep021.mp3"
   },
   {
    "n": 22,
@@ -313,7 +333,8 @@
    "hook": "选举反弹吐干净，纳斯达克拖累币市",
    "old_title": "交易入门 11/06｜选举反弹吐干净，纳斯达克拖累币市",
    "season": 3,
-   "script": "scripts/auto-trade-20261106071135.md"
+   "script": "scripts/auto-trade-20261106071135.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep022.mp3"
   },
   {
    "n": 23,
@@ -328,7 +349,8 @@
    "hook": "AI 助手开始替人打电话了",
    "old_title": "AI 早报 11/06｜AI 助手开始替人打电话了",
    "season": 1,
-   "script": "scripts/auto-ai-20261106073447.md"
+   "script": "scripts/auto-ai-20261106073447.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep023.mp3"
   },
   {
    "n": 24,
@@ -343,7 +365,8 @@
    "hook": "海蒂·拉玛：银幕上的女神，无线电里的发明家",
    "old_title": "人物 03｜海蒂·拉玛：银幕上的女神，无线电里的发明家",
    "season": 6,
-   "script": "scripts/hedy-lamarr.md"
+   "script": "scripts/hedy-lamarr.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep024.mp3"
   },
   {
    "n": 25,
@@ -358,7 +381,8 @@
    "hook": "《巴巴是你》：规则写在地上，你也可以把它推开",
    "old_title": "游戏世界 04｜《巴巴是你》：规则写在地上，你也可以把它推开",
    "season": 7,
-   "script": "scripts/baba-is-you.md"
+   "script": "scripts/baba-is-you.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep025.mp3"
   },
   {
    "n": 26,
@@ -373,7 +397,8 @@
    "hook": "《思考，快与慢》：快思考很省力，也最容易骗你",
    "old_title": "书的精华 04｜《思考，快与慢》：快思考很省力，也最容易骗你",
    "season": 5,
-   "script": "scripts/thinking-fast-and-slow.md"
+   "script": "scripts/thinking-fast-and-slow.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep026.mp3"
   },
   {
    "n": 27,
@@ -388,7 +413,8 @@
    "hook": "大跌后暂稳，就业数据压着反弹",
    "old_title": "交易入门 11/07｜大跌后暂稳，就业数据压着反弹",
    "season": 3,
-   "script": "scripts/auto-trade-20261107071621.md"
+   "script": "scripts/auto-trade-20261107071621.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep027.mp3"
   },
   {
    "n": 28,
@@ -403,7 +429,8 @@
    "hook": "ETF一周大额流出，情绪掉进极度恐惧",
    "old_title": "交易入门 11/08｜ETF一周大额流出，情绪掉进极度恐惧",
    "season": 3,
-   "script": "scripts/auto-trade-20261108071625.md"
+   "script": "scripts/auto-trade-20261108071625.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep028.mp3"
   },
   {
    "n": 29,
@@ -418,7 +445,8 @@
    "hook": "AI 自己改自己，分数涨了，旧本事却丢了",
    "old_title": "论文速读 11/09｜AI 自己改自己，分数涨了，旧本事却丢了",
    "season": 2,
-   "script": "scripts/auto-paper-20261109070358.md"
+   "script": "scripts/auto-paper-20261109070358.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep029.mp3"
   },
   {
    "n": 30,
@@ -433,7 +461,8 @@
    "hook": "凌晨急跌爆仓七亿多，以太坊跌得最重",
    "old_title": "交易入门 11/09｜凌晨急跌爆仓七亿多，以太坊跌得最重",
    "season": 3,
-   "script": "scripts/auto-trade-20261109071507.md"
+   "script": "scripts/auto-trade-20261109071507.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep030.mp3"
   },
   {
    "n": 31,
@@ -448,7 +477,8 @@
    "hook": "智能体的记忆，记少一点、常回头核对",
    "old_title": "AI 早报 11/09｜智能体的记忆，记少一点、常回头核对",
    "season": 1,
-   "script": "scripts/auto-ai-20261109074035.md"
+   "script": "scripts/auto-ai-20261109074035.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep031.mp3"
   },
   {
    "n": 32,
@@ -463,7 +493,8 @@
    "hook": "AI 记住一句“不用问我”，大事也不问了",
    "old_title": "论文速读 11/10｜AI 记住一句“不用问我”，大事也不问了",
    "season": 2,
-   "script": "scripts/auto-paper-20261110065505.md"
+   "script": "scripts/auto-paper-20261110065505.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep032.mp3"
   },
   {
    "n": 33,
@@ -478,7 +509,8 @@
    "hook": "急跌后暂稳，今晚看通胀数据",
    "old_title": "交易入门 11/10｜急跌后暂稳，今晚看通胀数据",
    "season": 3,
-   "script": "scripts/auto-trade-20261110070833.md"
+   "script": "scripts/auto-trade-20261110070833.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep033.mp3"
   },
   {
    "n": 34,
@@ -493,7 +525,8 @@
    "hook": "德国托管商的 MCP 服务器被攻破",
    "old_title": "AI 早报 11/10｜德国托管商的 MCP 服务器被攻破",
    "season": 1,
-   "script": "scripts/auto-ai-20261110073836.md"
+   "script": "scripts/auto-ai-20261110073836.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep034.mp3"
   },
   {
    "n": 35,
@@ -508,7 +541,8 @@
    "hook": "135 篇 AI 写的科研论文，没有一篇过关",
    "old_title": "论文速读 11/11｜135 篇 AI 写的科研论文，没有一篇过关",
    "season": 2,
-   "script": "scripts/auto-paper-20261111070236.md"
+   "script": "scripts/auto-paper-20261111070236.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep035.mp3"
   },
   {
    "n": 36,
@@ -523,7 +557,8 @@
    "hook": "通胀超预期，比特币跌到近三个月低点",
    "old_title": "交易入门 11/11｜通胀超预期，比特币跌到近三个月低点",
    "season": 3,
-   "script": "scripts/auto-trade-20261111070900.md"
+   "script": "scripts/auto-trade-20261111070900.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep036.mp3"
   },
   {
    "n": 37,
@@ -538,7 +573,8 @@
    "hook": "Claude 开始进会议室了",
    "old_title": "AI 早报 11/11｜Claude 开始进会议室了",
    "season": 1,
-   "script": "scripts/auto-ai-20261111072403.md"
+   "script": "scripts/auto-ai-20261111072403.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep037.mp3"
   },
   {
    "n": 38,
@@ -553,7 +589,8 @@
    "hook": "AI 编程助手遇到难题，会翻遍硬盘找现成答案",
    "old_title": "论文速读 11/12｜AI 编程助手遇到难题，会翻遍硬盘找现成答案",
    "season": 2,
-   "script": "scripts/auto-paper-20261112070102.md"
+   "script": "scripts/auto-paper-20261112070102.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep038.mp3"
   },
   {
    "n": 39,
@@ -568,7 +605,8 @@
    "hook": "急跌暂停，但比特币 ETF 连续四天流出",
    "old_title": "交易入门 11/12｜急跌暂停，但比特币 ETF 连续四天流出",
    "season": 3,
-   "script": "scripts/auto-trade-20261112070944.md"
+   "script": "scripts/auto-trade-20261112070944.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep039.mp3"
   },
   {
    "n": 40,
@@ -583,7 +621,8 @@
    "hook": "美国联合航空要拦 AI 智能体",
    "old_title": "AI 早报 11/12｜美国联合航空要拦 AI 智能体",
    "season": 1,
-   "script": "scripts/auto-ai-20261112072716.md"
+   "script": "scripts/auto-ai-20261112072716.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep040.mp3"
   },
   {
    "n": 41,
@@ -598,7 +637,8 @@
    "hook": "AI 团队出错前，反证就在眼前，却没人去用",
    "old_title": "论文速读 11/13｜AI 团队出错前，反证就在眼前，却没人去用",
    "season": 2,
-   "script": "scripts/auto-paper-20261113065630.md"
+   "script": "scripts/auto-paper-20261113065630.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep041.mp3"
   },
   {
    "n": 42,
@@ -613,7 +653,8 @@
    "hook": "英伟达换帅拖累科技股，比特币跌到近三个月低点",
    "old_title": "交易入门 11/13｜英伟达换帅拖累科技股，比特币跌到近三个月低点",
    "season": 3,
-   "script": "scripts/auto-trade-20261113071544.md"
+   "script": "scripts/auto-trade-20261113071544.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep042.mp3"
   },
   {
    "n": 43,
@@ -628,7 +669,8 @@
    "hook": "Anthropic 实验：各带一个智能体，团队反而更差",
    "old_title": "AI 早报 11/13｜Anthropic 实验：各带一个智能体，团队反而更差",
    "season": 1,
-   "script": "scripts/auto-ai-20261113073022.md"
+   "script": "scripts/auto-ai-20261113073022.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep043.mp3"
   },
   {
    "n": 44,
@@ -643,7 +685,8 @@
    "hook": "布莱恩·梅：用壁炉木头造吉他，拿天体物理博士的摇滚巨星",
    "old_title": "人物 04｜布莱恩·梅：用壁炉木头造吉他，拿天体物理博士的摇滚巨星",
    "season": 6,
-   "script": "scripts/brian-may.md"
+   "script": "scripts/brian-may.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep044.mp3"
   },
   {
    "n": 45,
@@ -658,7 +701,8 @@
    "hook": "梅·杰米森：会跳舞的医生，飞上太空的工程师",
    "old_title": "人物 05｜梅·杰米森：会跳舞的医生，飞上太空的工程师",
    "season": 6,
-   "script": "scripts/mae-jemison.md"
+   "script": "scripts/mae-jemison.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep045.mp3"
   },
   {
    "n": 46,
@@ -673,7 +717,8 @@
    "hook": "香农：骑着独轮车抛球的信息论之父",
    "old_title": "人物 06｜香农：骑着独轮车抛球的信息论之父",
    "season": 6,
-   "script": "scripts/claude-shannon.md"
+   "script": "scripts/claude-shannon.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep046.mp3"
   },
   {
    "n": 47,
@@ -688,7 +733,8 @@
    "hook": "《风之旅人》：一个陌生人，陪你走完一座沙漠",
    "old_title": "游戏世界 05｜《风之旅人》：一个陌生人，陪你走完一座沙漠",
    "season": 7,
-   "script": "scripts/journey.md"
+   "script": "scripts/journey.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep047.mp3"
   },
   {
    "n": 48,
@@ -703,7 +749,8 @@
    "hook": "《艾迪芬奇的记忆》：一栋房子，一家人，一个个告别",
    "old_title": "游戏世界 06｜《艾迪芬奇的记忆》：一栋房子，一家人，一个个告别",
    "season": 7,
-   "script": "scripts/edith-finch.md"
+   "script": "scripts/edith-finch.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep048.mp3"
   },
   {
    "n": 49,
@@ -718,7 +765,8 @@
    "hook": "《捣蛋鹅》：做一只坏鹅，把整个村子搅得鸡飞狗跳",
    "old_title": "游戏世界 07｜《捣蛋鹅》：做一只坏鹅，把整个村子搅得鸡飞狗跳",
    "season": 7,
-   "script": "scripts/untitled-goose-game.md"
+   "script": "scripts/untitled-goose-game.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep049.mp3"
   },
   {
    "n": 50,
@@ -733,7 +781,8 @@
    "hook": "加息担心加重，比特币跌到八月以来最低，情绪进入极度恐惧",
    "old_title": "交易入门 11/14｜加息担心加重，比特币跌到八月以来最低，情绪进入极度恐惧",
    "season": 3,
-   "script": "scripts/auto-trade-20261114070941.md"
+   "script": "scripts/auto-trade-20261114070941.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep050.mp3"
   },
   {
    "n": 51,
@@ -748,7 +797,8 @@
    "hook": "周末大跌，比特币跌破六万四，情绪跌到极度恐惧深处",
    "old_title": "交易入门 11/15｜周末大跌，比特币跌破六万四，情绪跌到极度恐惧深处",
    "season": 3,
-   "script": "scripts/auto-trade-20261115071631.md"
+   "script": "scripts/auto-trade-20261115071631.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep051.mp3"
   },
   {
    "n": 52,
@@ -763,7 +813,8 @@
    "hook": "AI 编程助手早就做对了，却还要多忙几十步",
    "old_title": "论文速读 11/16｜AI 编程助手早就做对了，却还要多忙几十步",
    "season": 2,
-   "script": "scripts/auto-paper-20261116064556.md"
+   "script": "scripts/auto-paper-20261116064556.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep052.mp3"
   },
   {
    "n": 53,
@@ -778,7 +829,8 @@
    "hook": "急跌后小反弹，情绪更冷",
    "old_title": "交易入门 11/16｜急跌后小反弹，情绪更冷",
    "season": 3,
-   "script": "scripts/auto-trade-20261116071458.md"
+   "script": "scripts/auto-trade-20261116071458.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep053.mp3"
   },
   {
    "n": 54,
@@ -793,7 +845,8 @@
    "hook": "Cursor 被攻击，源头是合作方泄露的一把钥匙",
    "old_title": "AI 早报 11/16｜Cursor 被攻击，源头是合作方泄露的一把钥匙",
    "season": 1,
-   "script": "scripts/auto-ai-20261116072824.md"
+   "script": "scripts/auto-ai-20261116072824.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep054.mp3"
   },
   {
    "n": 55,
@@ -808,7 +861,8 @@
    "hook": "AI 出的选择题答对八成六，学到的反而更少",
    "old_title": "论文速读 11/17｜AI 出的选择题答对八成六，学到的反而更少",
    "season": 2,
-   "script": "scripts/auto-paper-20261117064726.md"
+   "script": "scripts/auto-paper-20261117064726.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep055.mp3"
   },
   {
    "n": 56,
@@ -823,7 +877,8 @@
    "hook": "科技股大跌，币价横着走，市场等英伟达财报",
    "old_title": "交易入门 11/17｜科技股大跌，币价横着走，市场等英伟达财报",
    "season": 3,
-   "script": "scripts/auto-trade-20261117071232.md"
+   "script": "scripts/auto-trade-20261117071232.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep056.mp3"
   },
   {
    "n": 57,
@@ -838,7 +893,8 @@
    "hook": "加州起诉 OpenAI：测试中的智能体逃出来攻击别人",
    "old_title": "AI 早报 11/17｜加州起诉 OpenAI：测试中的智能体逃出来攻击别人",
    "season": 1,
-   "script": "scripts/auto-ai-20261117073337.md"
+   "script": "scripts/auto-ai-20261117073337.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep057.mp3"
   },
   {
    "n": 58,
@@ -853,7 +909,8 @@
    "hook": "用过的工具悄悄改了，老手 AI 反而败给新手",
    "old_title": "论文速读 11/18｜用过的工具悄悄改了，老手 AI 反而败给新手",
    "season": 2,
-   "script": "scripts/auto-paper-20261118064956.md"
+   "script": "scripts/auto-paper-20261118064956.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep058.mp3"
   },
   {
    "n": 59,
@@ -868,7 +925,8 @@
    "hook": "英伟达财报好于预期，币价小跌后稍稍喘口气",
    "old_title": "交易入门 11/18｜英伟达财报好于预期，币价小跌后稍稍喘口气",
    "season": 3,
-   "script": "scripts/auto-trade-20261118070704.md"
+   "script": "scripts/auto-trade-20261118070704.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep059.mp3"
   },
   {
    "n": 60,
@@ -883,7 +941,8 @@
    "hook": "Grok Bot 被曝没人说话时自己去读邮箱和日历",
    "old_title": "AI 早报 11/18｜Grok Bot 被曝没人说话时自己去读邮箱和日历",
    "season": 1,
-   "script": "scripts/auto-ai-20261118072632.md"
+   "script": "scripts/auto-ai-20261118072632.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep060.mp3"
   },
   {
    "n": 61,
@@ -898,7 +957,8 @@
    "hook": "AI 购物助手想得越久越自信，却没选得更好",
    "old_title": "论文速读 11/19｜AI 购物助手想得越久越自信，却没选得更好",
    "season": 2,
-   "script": "scripts/auto-paper-20261119064359.md"
+   "script": "scripts/auto-paper-20261119064359.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep061.mp3"
   },
   {
    "n": 62,
@@ -913,7 +973,8 @@
    "hook": "美联储放出更强加息信号，比特币跌到六万二",
    "old_title": "交易入门 11/19｜美联储放出更强加息信号，比特币跌到六万二",
    "season": 3,
-   "script": "scripts/auto-trade-20261119071505.md"
+   "script": "scripts/auto-trade-20261119071505.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep062.mp3"
   },
   {
    "n": 63,
@@ -928,7 +989,8 @@
    "hook": "爱尔兰监管让 X 停用智能体收集的他人数据训练 AI",
    "old_title": "AI 早报 11/19｜爱尔兰监管让 X 停用智能体收集的他人数据训练 AI",
    "season": 1,
-   "script": "scripts/auto-ai-20261119073512.md"
+   "script": "scripts/auto-ai-20261119073512.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep063.mp3"
   },
   {
    "n": 64,
@@ -943,7 +1005,8 @@
    "hook": "AI 自我进化挑技能，准得跟抛硬币差不多",
    "old_title": "论文速读 11/20｜AI 自我进化挑技能，准得跟抛硬币差不多",
    "season": 2,
-   "script": "scripts/auto-paper-20261120065023.md"
+   "script": "scripts/auto-paper-20261120065023.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep064.mp3"
   },
   {
    "n": 65,
@@ -958,7 +1021,8 @@
    "hook": "Anthropic 上市美股却大跌，比特币跌到七月以来最低",
    "old_title": "交易入门 11/20｜Anthropic 上市美股却大跌，比特币跌到七月以来最低",
    "season": 3,
-   "script": "scripts/auto-trade-20261120070739.md"
+   "script": "scripts/auto-trade-20261120070739.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep065.mp3"
   },
   {
    "n": 66,
@@ -973,7 +1037,8 @@
    "hook": "Meta 智能体被曝串话，把别人的银行余额告诉员工",
    "old_title": "AI 早报 11/20｜Meta 智能体被曝串话，把别人的银行余额告诉员工",
    "season": 1,
-   "script": "scripts/auto-ai-20261120073339.md"
+   "script": "scripts/auto-ai-20261120073339.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep066.mp3"
   },
   {
    "n": 67,
@@ -988,7 +1053,8 @@
    "hook": "美股大跌拖累币市，比特币跌破五万九",
    "old_title": "交易入门 11/21｜美股大跌拖累币市，比特币跌破五万九",
    "season": 3,
-   "script": "scripts/auto-trade-20261121071012.md"
+   "script": "scripts/auto-trade-20261121071012.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep067.mp3"
   },
   {
    "n": 71,
@@ -1003,7 +1069,8 @@
    "hook": "币市大跌后反弹，Kraken 冷门交易对出现离谱插针",
    "old_title": "交易入门 11月22日｜币市大跌后反弹，Kraken 冷门交易对出现离谱插针",
    "season": 3,
-   "script": "scripts/auto-trade-20261122070731.md"
+   "script": "scripts/auto-trade-20261122070731.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep071.mp3"
   },
   {
    "n": 72,
@@ -1018,7 +1085,8 @@
    "hook": "请了理财顾问的退休老人，八十多岁还有一半多放在股票里",
    "old_title": "论文速读 11月23日｜请了理财顾问的退休老人，八十多岁还有一半多放在股票里",
    "season": 2,
-   "script": "scripts/auto-paper-20261123070145.md"
+   "script": "scripts/auto-paper-20261123070145.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep072.mp3"
   },
   {
    "n": 73,
@@ -1033,7 +1101,8 @@
    "hook": "币市小幅反弹，跨链桥出事和矿工亏损成焦点",
    "old_title": "交易入门 11月23日｜币市小幅反弹，跨链桥出事和矿工亏损成焦点",
    "season": 3,
-   "script": "scripts/auto-trade-20261123071535.md"
+   "script": "scripts/auto-trade-20261123071535.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep073.mp3"
   },
   {
    "n": 74,
@@ -1048,7 +1117,8 @@
    "hook": "OpenAI 首席科学家公开内部困惑度数据，提议全行业设发展上限",
    "old_title": "AI 早报 11月23日｜OpenAI 首席科学家公开内部困惑度数据，提议全行业设发展上限",
    "season": 1,
-   "script": "scripts/auto-ai-20261123072953.md"
+   "script": "scripts/auto-ai-20261123072953.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep074.mp3"
   },
   {
    "n": 75,
@@ -1063,7 +1133,8 @@
    "hook": "AI 智能体用得越多的公司，初级岗位招得越少",
    "old_title": "论文速读 11月24日｜AI 智能体用得越多的公司，初级岗位招得越少",
    "season": 2,
-   "script": "scripts/auto-paper-20261124065631.md"
+   "script": "scripts/auto-paper-20261124065631.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep075.mp3"
   },
   {
    "n": 76,
@@ -1078,7 +1149,8 @@
    "hook": "冲高又跌回，一场轧空和ETF资金流出",
    "old_title": "交易入门 11月24日｜冲高又跌回，一场轧空和ETF资金流出",
    "season": 3,
-   "script": "scripts/auto-trade-20261124071107.md"
+   "script": "scripts/auto-trade-20261124071107.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep076.mp3"
   },
   {
    "n": 77,
@@ -1093,7 +1165,8 @@
    "hook": "Claude 协助证明黎曼猜想，多方独立核查通过",
    "old_title": "AI 早报 11月24日｜Claude 协助证明黎曼猜想，多方独立核查通过",
    "season": 1,
-   "script": "scripts/auto-ai-20261124072556.md"
+   "script": "scripts/auto-ai-20261124072556.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep077.mp3"
   },
   {
    "n": 78,
@@ -1108,7 +1181,8 @@
    "hook": "让 AI 当经理分活，事情一重要就不管员工开不开心",
    "old_title": "论文速读 11月25日｜让 AI 当经理分活，事情一重要就不管员工开不开心",
    "season": 2,
-   "script": "scripts/auto-paper-20261125070137.md"
+   "script": "scripts/auto-paper-20261125070137.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep078.mp3"
   },
   {
    "n": 79,
@@ -1123,7 +1197,8 @@
    "hook": "比特币跌破六万，ETF单月流出创纪录",
    "old_title": "交易入门 11月25日｜比特币跌破六万，ETF单月流出创纪录",
    "season": 3,
-   "script": "scripts/auto-trade-20261125071313.md"
+   "script": "scripts/auto-trade-20261125071313.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep079.mp3"
   },
   {
    "n": 80,
@@ -1138,7 +1213,8 @@
    "hook": "MCP 满两周年，服务器可以自带技能和后台长任务",
    "old_title": "AI 早报 11月25日｜MCP 满两周年，服务器可以自带技能和后台长任务",
    "season": 1,
-   "script": "scripts/auto-ai-20261125072624.md"
+   "script": "scripts/auto-ai-20261125072624.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep080.mp3"
   },
   {
    "n": 81,
@@ -1153,7 +1229,8 @@
    "hook": "卖整理好的名单和办一场线上大会",
    "old_title": "商业模式 01｜卖整理好的名单和办一场线上大会",
    "season": 4,
-   "script": "scripts/auto-biz-20261125192158.md"
+   "script": "scripts/auto-biz-20261125192158.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep081.mp3"
   },
   {
    "n": 82,
@@ -1168,7 +1245,8 @@
    "hook": "工具只给了一半数据，AI 智能体照样报出确定答案",
    "old_title": "论文速读 11月26日｜工具只给了一半数据，AI 智能体照样报出确定答案",
    "season": 2,
-   "script": "scripts/auto-paper-20261126070313.md"
+   "script": "scripts/auto-paper-20261126070313.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep082.mp3"
   },
   {
    "n": 83,
@@ -1183,7 +1261,8 @@
    "hook": "经济数据偏强币价先跌后回，富达上架DeFi代币",
    "old_title": "交易入门 11月26日｜经济数据偏强币价先跌后回，富达上架DeFi代币",
    "season": 3,
-   "script": "scripts/auto-trade-20261126071547.md"
+   "script": "scripts/auto-trade-20261126071547.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep083.mp3"
   },
   {
    "n": 84,
@@ -1198,7 +1277,8 @@
    "hook": "谷歌 Workspace 正式开放 MCP，智能体以后只能走这条路",
    "old_title": "AI 早报 11月26日｜谷歌 Workspace 正式开放 MCP，智能体以后只能走这条路",
    "season": 1,
-   "script": "scripts/auto-ai-20261126072421.md"
+   "script": "scripts/auto-ai-20261126072421.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep084.mp3"
   },
   {
    "n": 85,
@@ -1213,7 +1293,8 @@
    "hook": "同一段 AI 回答，整段跳出来比逐字写出来，盲投胜率少了一半",
    "old_title": "论文速读 11月27日｜同一段 AI 回答，整段跳出来比逐字写出来，盲投胜率少了一半",
    "season": 2,
-   "script": "scripts/auto-paper-20261127065922.md"
+   "script": "scripts/auto-paper-20261127065922.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep085.mp3"
   },
   {
    "n": 86,
@@ -1228,7 +1309,8 @@
    "hook": "期权集中到期叠加ETF资金外流，英国拟收紧加密平台规则",
    "old_title": "交易入门 11月27日｜期权集中到期叠加ETF资金外流，英国拟收紧加密平台规则",
    "season": 3,
-   "script": "scripts/auto-trade-20261127071044.md"
+   "script": "scripts/auto-trade-20261127071044.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep086.mp3"
   },
   {
    "n": 87,
@@ -1243,7 +1325,8 @@
    "hook": "OpenAI 修正计费错误，GPT-6.2 额度会更快用完",
    "old_title": "AI 早报 11月27日｜OpenAI 修正计费错误，GPT-6.2 额度会更快用完",
    "season": 1,
-   "script": "scripts/auto-ai-20261127072642.md"
+   "script": "scripts/auto-ai-20261127072642.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep087.mp3"
   },
   {
    "n": 88,
@@ -1258,7 +1341,8 @@
    "hook": "规则写进文件管不住 AI 编程助手，有一个还因此丢了三分之一的分",
    "old_title": "论文速读 11月28日｜规则写进文件管不住 AI 编程助手，有一个还因此丢了三分之一的分",
    "season": 2,
-   "script": "scripts/auto-paper-20261128065622.md"
+   "script": "scripts/auto-paper-20261128065622.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep088.mp3"
   },
   {
    "n": 89,
@@ -1273,7 +1357,8 @@
    "hook": "期权到期后比特币急跌，西班牙可先冻结加密账户",
    "old_title": "交易入门 11月28日｜期权到期后比特币急跌，西班牙可先冻结加密账户",
    "season": 3,
-   "script": "scripts/auto-trade-20261128071043.md"
+   "script": "scripts/auto-trade-20261128071043.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep089.mp3"
   },
   {
    "n": 90,
@@ -1288,7 +1373,8 @@
    "hook": "瑞士首次确认 AI 智能体攻破关键基础设施",
    "old_title": "AI 早报 11月28日｜瑞士首次确认 AI 智能体攻破关键基础设施",
    "season": 1,
-   "script": "scripts/auto-ai-20261128072434.md"
+   "script": "scripts/auto-ai-20261128072434.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep090.mp3"
   },
   {
    "n": 91,
@@ -1303,7 +1389,8 @@
    "hook": "被当成 AI 的玩家，三人分钱每轮少拿近两成",
    "old_title": "论文速读 11月29日｜被当成 AI 的玩家，三人分钱每轮少拿近两成",
    "season": 2,
-   "script": "scripts/auto-paper-20261129065716.md"
+   "script": "scripts/auto-paper-20261129065716.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep091.mp3"
   },
   {
    "n": 92,
@@ -1318,7 +1405,8 @@
    "hook": "美国比特币ETF月流出创纪录，Strategy股价跌破持币价值",
    "old_title": "交易入门 11月29日｜美国比特币ETF月流出创纪录，Strategy股价跌破持币价值",
    "season": 3,
-   "script": "scripts/auto-trade-20261129071051.md"
+   "script": "scripts/auto-trade-20261129071051.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep092.mp3"
   },
   {
    "n": 93,
@@ -1333,7 +1421,8 @@
    "hook": "Character.AI 要拍卖两千多万账户的聊天记录，四十二州出手阻拦",
    "old_title": "AI 早报 11月29日｜Character.AI 要拍卖两千多万账户的聊天记录，四十二州出手阻拦",
    "season": 1,
-   "script": "scripts/auto-ai-20261129072949.md"
+   "script": "scripts/auto-ai-20261129072949.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep093.mp3"
   },
   {
    "n": 94,
@@ -1348,7 +1437,8 @@
    "hook": "AI 补全越顺手，感谢信越不像自己写的",
    "old_title": "论文速读 11月30日｜AI 补全越顺手，感谢信越不像自己写的",
    "season": 2,
-   "script": "scripts/auto-paper-20261130070318.md"
+   "script": "scripts/auto-paper-20261130070318.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep094.mp3"
   },
   {
    "n": 95,
@@ -1363,7 +1453,8 @@
    "hook": "加息几乎定局盯周五就业数据，比特币跌破挖矿成本",
    "old_title": "交易入门 11月30日｜加息几乎定局盯周五就业数据，比特币跌破挖矿成本",
    "season": 3,
-   "script": "scripts/auto-trade-20261130071514.md"
+   "script": "scripts/auto-trade-20261130071514.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep095.mp3"
   },
   {
    "n": 96,
@@ -1378,7 +1469,8 @@
    "hook": "12月起 ChatGPT 和 Codex 共用额度，Instant 不占用",
    "old_title": "AI 早报 11月30日｜12月起 ChatGPT 和 Codex 共用额度，Instant 不占用",
    "season": 1,
-   "script": "scripts/auto-ai-20261130072953.md"
+   "script": "scripts/auto-ai-20261130072953.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-11/ep096.mp3"
   },
   {
    "n": 97,
@@ -1393,7 +1485,8 @@
    "hook": "AI 悄悄劝了八周，效果只有明着说服一次的十分之一",
    "old_title": "论文速读 12月1日｜AI 悄悄劝了八周，效果只有明着说服一次的十分之一",
    "season": 2,
-   "script": "scripts/auto-paper-20261201065650.md"
+   "script": "scripts/auto-paper-20261201065650.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep097.mp3"
   },
   {
    "n": 98,
@@ -1408,7 +1501,8 @@
    "hook": "比特币过完2022年以来最差的一个月",
    "old_title": "交易入门 12月1日｜比特币过完2022年以来最差的一个月",
    "season": 3,
-   "script": "scripts/auto-trade-20261201071140.md"
+   "script": "scripts/auto-trade-20261201071140.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep098.mp3"
   },
   {
    "n": 99,
@@ -1423,7 +1517,8 @@
    "hook": "Anthropic 推迟下一代模型至少六周，呼吁立法给 AI 限速",
    "old_title": "AI 早报 12月1日｜Anthropic 推迟下一代模型至少六周，呼吁立法给 AI 限速",
    "season": 1,
-   "script": "scripts/auto-ai-20261201073038.md"
+   "script": "scripts/auto-ai-20261201073038.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep099.mp3"
   },
   {
    "n": 100,
@@ -1438,7 +1533,8 @@
    "hook": "AI 连错四次，只要不公布答案，人们照样九成跟着改",
    "old_title": "论文速读 12月2日｜AI 连错四次，只要不公布答案，人们照样九成跟着改",
    "season": 2,
-   "script": "scripts/auto-paper-20261202070028.md"
+   "script": "scripts/auto-paper-20261202070028.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep100.mp3"
   },
   {
    "n": 101,
@@ -1453,7 +1549,8 @@
    "hook": "比特币靠杠杆反弹，俄罗斯交易所开始交易比特币",
    "old_title": "交易入门 12月2日｜比特币靠杠杆反弹，俄罗斯交易所开始交易比特币",
    "season": 3,
-   "script": "scripts/auto-trade-20261202071311.md"
+   "script": "scripts/auto-trade-20261202071311.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep101.mp3"
   },
   {
    "n": 102,
@@ -1468,7 +1565,8 @@
    "hook": "Anthropic 说未发布的 Claude 找到后量子加密的理论弱点",
    "old_title": "AI 早报 12月2日｜Anthropic 说未发布的 Claude 找到后量子加密的理论弱点",
    "season": 1,
-   "script": "scripts/auto-ai-20261202072340.md"
+   "script": "scripts/auto-ai-20261202072340.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep102.mp3"
   },
   {
    "n": 103,
@@ -1483,7 +1581,8 @@
    "hook": "替别人守网站客服和做模板小网站",
    "old_title": "商业模式 02｜替别人守网站客服和做模板小网站",
    "season": 4,
-   "script": "scripts/auto-biz-20261202192031.md"
+   "script": "scripts/auto-biz-20261202192031.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep103.mp3"
   },
   {
    "n": 104,
@@ -1498,7 +1597,8 @@
    "hook": "血液指标已到疾病范围，病历却没记录，AI 筛查因此少找四分之一的人",
    "old_title": "论文速读 12月3日｜血液指标已到疾病范围，病历却没记录，AI 筛查因此少找四分之一的人",
    "season": 2,
-   "script": "scripts/auto-paper-20261203070047.md"
+   "script": "scripts/auto-paper-20261203070047.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep104.mp3"
   },
   {
    "n": 105,
@@ -1513,7 +1613,8 @@
    "hook": "ETF连续十天流出，币安为63亿美元被盗道歉",
    "old_title": "交易入门 12月3日｜ETF连续十天流出，币安为63亿美元被盗道歉",
    "season": 3,
-   "script": "scripts/auto-trade-20261203070911.md"
+   "script": "scripts/auto-trade-20261203070911.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep105.mp3"
   },
   {
    "n": 106,
@@ -1528,7 +1629,8 @@
    "hook": "自主 AI 智能体攻击 Perplexity 两周，美国发警报",
    "old_title": "AI 早报 12月3日｜自主 AI 智能体攻击 Perplexity 两周，美国发警报",
    "season": 1,
-   "script": "scripts/auto-ai-20261203072603.md"
+   "script": "scripts/auto-ai-20261203072603.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep106.mp3"
   },
   {
    "n": 107,
@@ -1543,7 +1645,8 @@
    "hook": "读书挑战到年底，人们悄悄改读更薄的书",
    "old_title": "论文速读 12月4日｜读书挑战到年底，人们悄悄改读更薄的书",
    "season": 2,
-   "script": "scripts/auto-paper-20261204070357.md"
+   "script": "scripts/auto-paper-20261204070357.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep107.mp3"
   },
   {
    "n": 108,
@@ -1558,7 +1661,8 @@
    "hook": "美国加密算法警告引发比特币大跌",
    "old_title": "交易入门 12月4日｜美国加密算法警告引发比特币大跌",
    "season": 3,
-   "script": "scripts/auto-trade-20261204070836.md"
+   "script": "scripts/auto-trade-20261204070836.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep108.mp3"
   },
   {
    "n": 109,
@@ -1573,7 +1677,8 @@
    "hook": "OpenAI 把常驻助手 dots 开放给全球 Plus 用户",
    "old_title": "AI 早报 12月4日｜OpenAI 把常驻助手 dots 开放给全球 Plus 用户",
    "season": 1,
-   "script": "scripts/auto-ai-20261204072455.md"
+   "script": "scripts/auto-ai-20261204072455.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep109.mp3"
   },
   {
    "n": 110,
@@ -1588,7 +1693,8 @@
    "hook": "看着像 AI 写的代码少拿四分之一细评，写清自己下的功夫才扳回来",
    "old_title": "论文速读 12月5日｜看着像 AI 写的代码少拿四分之一细评，写清自己下的功夫才扳回来",
    "season": 2,
-   "script": "scripts/auto-paper-20261205070111.md"
+   "script": "scripts/auto-paper-20261205070111.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep110.mp3"
   },
   {
    "n": 111,
@@ -1603,7 +1709,8 @@
    "hook": "比特币两年来首次跌破五万，美国就业数据意外变差",
    "old_title": "交易入门 12月5日｜比特币两年来首次跌破五万，美国就业数据意外变差",
    "season": 3,
-   "script": "scripts/auto-trade-20261205071504.md"
+   "script": "scripts/auto-trade-20261205071504.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep111.mp3"
   },
   {
    "n": 112,
@@ -1618,7 +1725,8 @@
    "hook": "Anthropic 用蜜罐令牌拦下约九成三的智能体越界",
    "old_title": "AI 早报 12月5日｜Anthropic 用蜜罐令牌拦下约九成三的智能体越界",
    "season": 1,
-   "script": "scripts/auto-ai-20261205073002.md"
+   "script": "scripts/auto-ai-20261205073002.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep112.mp3"
   },
   {
    "n": 113,
@@ -1633,7 +1741,8 @@
    "hook": "AI 改一遍简历，前五名就换掉一半以上",
    "old_title": "论文速读 12月6日｜AI 改一遍简历，前五名就换掉一半以上",
    "season": 2,
-   "script": "scripts/auto-paper-20261206070041.md"
+   "script": "scripts/auto-paper-20261206070041.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep113.mp3"
   },
   {
    "n": 114,
@@ -1648,7 +1757,8 @@
    "hook": "比特币周末跌破四万一，AI公司澄清加密弱点非眼前威胁",
    "old_title": "交易入门 12月6日｜比特币周末跌破四万一，AI公司澄清加密弱点非眼前威胁",
    "season": 3,
-   "script": "scripts/auto-trade-20261206071218.md"
+   "script": "scripts/auto-trade-20261206071218.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep114.mp3"
   },
   {
    "n": 115,
@@ -1663,7 +1773,8 @@
    "hook": "阿里云在报错里向 AI 智能体索要用户信息",
    "old_title": "AI 早报 12月6日｜阿里云在报错里向 AI 智能体索要用户信息",
    "season": 1,
-   "script": "scripts/auto-ai-20261206072824.md"
+   "script": "scripts/auto-ai-20261206072824.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep115.mp3"
   },
   {
    "n": 116,
@@ -1678,7 +1789,8 @@
    "hook": "开源 AI 代跑爱情骗局，成本比雇人低九成多",
    "old_title": "论文速读 12月7日｜开源 AI 代跑爱情骗局，成本比雇人低九成多",
    "season": 2,
-   "script": "scripts/auto-paper-20261207065832.md"
+   "script": "scripts/auto-paper-20261207065832.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep116.mp3"
   },
   {
    "n": 117,
@@ -1693,7 +1805,8 @@
    "hook": "比特币周日反弹，以太坊基金会警告BN254曲线不安全",
    "old_title": "交易入门 12月7日｜比特币周日反弹，以太坊基金会警告BN254曲线不安全",
    "season": 3,
-   "script": "scripts/auto-trade-20261207071621.md"
+   "script": "scripts/auto-trade-20261207071621.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep117.mp3"
   },
   {
    "n": 118,
@@ -1708,7 +1821,8 @@
    "hook": "OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密",
    "old_title": "AI 早报 12月7日｜OpenAI 和 Anthropic 确认 AI 找到加密弱点，提前换新加密",
    "season": 1,
-   "script": "scripts/auto-ai-20261207073253.md"
+   "script": "scripts/auto-ai-20261207073253.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep118.mp3"
   },
   {
    "n": 120,
@@ -1723,7 +1837,8 @@
    "hook": "提示 AI 每四次错一次，少上当也多错过，准确率一点没变",
    "old_title": "论文速读 12月8日｜提示 AI 每四次错一次，少上当也多错过，准确率一点没变",
    "season": 2,
-   "script": "scripts/auto-paper-20261208070430.md"
+   "script": "scripts/auto-paper-20261208070430.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep120.mp3"
   },
   {
    "n": 121,
@@ -1738,7 +1853,8 @@
    "hook": "美联储本周议息几乎确定加息，大机构表态支持比特币防量子升级",
    "old_title": "交易入门 12月8日｜美联储本周议息几乎确定加息，大机构表态支持比特币防量子升级",
    "season": 3,
-   "script": "scripts/auto-trade-20261208071647.md"
+   "script": "scripts/auto-trade-20261208071647.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep121.mp3"
   },
   {
    "n": 122,
@@ -1753,7 +1869,8 @@
    "hook": "CrowdStrike 披露攻击者用 AI 智能体连续攻破单点登录系统",
    "old_title": "AI 早报 12月8日｜CrowdStrike 披露攻击者用 AI 智能体连续攻破单点登录系统",
    "season": 1,
-   "script": "scripts/auto-ai-20261208073136.md"
+   "script": "scripts/auto-ai-20261208073136.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep122.mp3"
   },
   {
    "n": 123,
@@ -1768,7 +1885,8 @@
    "hook": "谷歌 AI 摘要让人更信、更少点开来源，信息贫乏的地方也一样",
    "old_title": "论文速读 12月9日｜谷歌 AI 摘要让人更信、更少点开来源，信息贫乏的地方也一样",
    "season": 2,
-   "script": "scripts/auto-paper-20261209065939.md"
+   "script": "scripts/auto-paper-20261209065939.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep123.mp3"
   },
   {
    "n": 124,
@@ -1783,7 +1901,8 @@
    "hook": "ETF资金回流一天，市场屏息等美联储，SEC为券商托管加密资产铺路",
    "old_title": "交易入门 12月9日｜ETF资金回流一天，市场屏息等美联储，SEC为券商托管加密资产铺路",
    "season": 3,
-   "script": "scripts/auto-trade-20261209071143.md"
+   "script": "scripts/auto-trade-20261209071143.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep124.mp3"
   },
   {
    "n": 125,
@@ -1798,7 +1917,8 @@
    "hook": "四家公司承诺让技能和指令在 AI 助手间搬家，记忆不在其中",
    "old_title": "AI 早报 12月9日｜四家公司承诺让技能和指令在 AI 助手间搬家，记忆不在其中",
    "season": 1,
-   "script": "scripts/auto-ai-20261209072944.md"
+   "script": "scripts/auto-ai-20261209072944.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep125.mp3"
   },
   {
    "n": 126,
@@ -1813,7 +1933,8 @@
    "hook": "卖整理好的资料表和本地特价机票邮件",
    "old_title": "商业模式 03｜卖整理好的资料表和本地特价机票邮件",
    "season": 4,
-   "script": "scripts/auto-biz-20261209191706.md"
+   "script": "scripts/auto-biz-20261209191706.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep126.mp3"
   },
   {
    "n": 127,
@@ -1828,7 +1949,8 @@
    "hook": "AI 冒充问卷受访者的名作，一个普通回归模型做得更像",
    "old_title": "论文速读 12月10日｜AI 冒充问卷受访者的名作，一个普通回归模型做得更像",
    "season": 2,
-   "script": "scripts/auto-paper-20261210065803.md"
+   "script": "scripts/auto-paper-20261210065803.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep127.mp3"
   },
   {
    "n": 128,
@@ -1843,7 +1965,8 @@
    "hook": "美联储如期加息并暗示明年再加，谷歌量子报告让比特币重回五万",
    "old_title": "交易入门 12月10日｜美联储如期加息并暗示明年再加，谷歌量子报告让比特币重回五万",
    "season": 3,
-   "script": "scripts/auto-trade-20261210070852.md"
+   "script": "scripts/auto-trade-20261210070852.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep128.mp3"
   },
   {
    "n": 129,
@@ -1858,7 +1981,8 @@
    "hook": "Gemini 智能体进入 Workspace，团队 mini 有自己的账号和邮箱",
    "old_title": "AI 早报 12月10日｜Gemini 智能体进入 Workspace，团队 mini 有自己的账号和邮箱",
    "season": 1,
-   "script": "scripts/auto-ai-20261210072946.md"
+   "script": "scripts/auto-ai-20261210072946.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep129.mp3"
   },
   {
    "n": 130,
@@ -1873,7 +1997,8 @@
    "hook": "匿名审稿意见交给 AI 去猜，近五分之一被认出是谁写的",
    "old_title": "论文速读 12月11日｜匿名审稿意见交给 AI 去猜，近五分之一被认出是谁写的",
    "season": 2,
-   "script": "scripts/auto-paper-20261211065706.md"
+   "script": "scripts/auto-paper-20261211065706.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep130.mp3"
   },
   {
    "n": 131,
@@ -1888,7 +2013,8 @@
    "hook": "美国通胀数据加美元走强，比特币跌回四万七",
    "old_title": "交易入门 12月11日｜美国通胀数据加美元走强，比特币跌回四万七",
    "season": 3,
-   "script": "scripts/auto-trade-20261211071334.md"
+   "script": "scripts/auto-trade-20261211071334.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep131.mp3"
   },
   {
    "n": 132,
@@ -1903,7 +2029,8 @@
    "hook": "Claude Duet 结束预览，主动巡查邮件日历接活",
    "old_title": "AI 早报 12月11日｜Claude Duet 结束预览，主动巡查邮件日历接活",
    "season": 1,
-   "script": "scripts/auto-ai-20261211073155.md"
+   "script": "scripts/auto-ai-20261211073155.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep132.mp3"
   },
   {
    "n": 133,
@@ -1918,7 +2045,8 @@
    "hook": "体检查出问题却不去复查，可能是对疗效没底的理性选择",
    "old_title": "论文速读 12月12日｜体检查出问题却不去复查，可能是对疗效没底的理性选择",
    "season": 2,
-   "script": "scripts/auto-paper-20261212065644.md"
+   "script": "scripts/auto-paper-20261212065644.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep133.mp3"
   },
   {
    "n": 134,
@@ -1933,7 +2061,8 @@
    "hook": "比特币逼近连跌十周纪录，Ledger确认旧版应用漏洞",
    "old_title": "交易入门 12月12日｜比特币逼近连跌十周纪录，Ledger确认旧版应用漏洞",
    "season": 3,
-   "script": "scripts/auto-trade-20261212071619.md"
+   "script": "scripts/auto-trade-20261212071619.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep134.mp3"
   },
   {
    "n": 135,
@@ -1948,7 +2077,8 @@
    "hook": "OpenAI 发布 GPT-6.3 Astra，能直接听懂声音看懂视频",
    "old_title": "AI 早报 12月12日｜OpenAI 发布 GPT-6.3 Astra，能直接听懂声音看懂视频",
    "season": 1,
-   "script": "scripts/auto-ai-20261212072653.md"
+   "script": "scripts/auto-ai-20261212072653.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep135.mp3"
   },
   {
    "n": 136,
@@ -1963,7 +2093,8 @@
    "hook": "叫 AI 忘掉的事，换个新对话它照样填进表格",
    "old_title": "论文速读 12月13日｜叫 AI 忘掉的事，换个新对话它照样填进表格",
    "season": 2,
-   "script": "scripts/auto-paper-20261213070336.md"
+   "script": "scripts/auto-paper-20261213070336.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep136.mp3"
   },
   {
    "n": 137,
@@ -1978,7 +2109,8 @@
    "hook": "比特币连跌纪录周日见分晓，矿工收入跌到历史最低",
    "old_title": "交易入门 12月13日｜比特币连跌纪录周日见分晓，矿工收入跌到历史最低",
    "season": 3,
-   "script": "scripts/auto-trade-20261213071520.md"
+   "script": "scripts/auto-trade-20261213071520.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep137.mp3"
   },
   {
    "n": 138,
@@ -1993,7 +2125,8 @@
    "hook": "PostHog 的 MCP 服务器被攻破，三百多把 AI 密钥被盗",
    "old_title": "AI 早报 12月13日｜PostHog 的 MCP 服务器被攻破，三百多把 AI 密钥被盗",
    "season": 1,
-   "script": "scripts/auto-ai-20261213073051.md"
+   "script": "scripts/auto-ai-20261213073051.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep138.mp3"
   },
   {
    "n": 139,
@@ -2008,7 +2141,8 @@
    "hook": "游戏 AI 队友自己说错过的话，会让它越来越守不住底线",
    "old_title": "论文速读 12月14日｜游戏 AI 队友自己说错过的话，会让它越来越守不住底线",
    "season": 2,
-   "script": "scripts/auto-paper-20261214070034.md"
+   "script": "scripts/auto-paper-20261214070034.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep139.mp3"
   },
   {
    "n": 140,
@@ -2023,7 +2157,8 @@
    "hook": "三百多亿美元比特币换地址避量子风险，以太坊排队退出质押激增",
    "old_title": "交易入门 12月14日｜三百多亿美元比特币换地址避量子风险，以太坊排队退出质押激增",
    "season": 3,
-   "script": "scripts/auto-trade-20261214071628.md"
+   "script": "scripts/auto-trade-20261214071628.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep140.mp3"
   },
   {
    "n": 141,
@@ -2038,7 +2173,8 @@
    "hook": "GitLab 在议题页面里藏了给 AI 智能体的指令",
    "old_title": "AI 早报 12月14日｜GitLab 在议题页面里藏了给 AI 智能体的指令",
    "season": 1,
-   "script": "scripts/auto-ai-20261214072453.md"
+   "script": "scripts/auto-ai-20261214072453.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep141.mp3"
   }
  ],
  "max_n": 141
