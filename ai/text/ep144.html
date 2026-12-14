@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 12月15日｜OpenAI 推出 Skydive，ChatGPT 看着 Mac 屏幕实时动手</title>
+<style>body{max-width:40em;margin:0 auto;padding:1.2em;font:18px/1.8 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif;color:#222;background:#fff}
+h1{font-size:1.4em;line-height:1.4}p{margin:0 0 1em}@media(prefers-color-scheme:dark){body{color:#ddd;background:#111}}</style>
+</head><body><p><a href="index.html">← 全部文字版</a></p><h1>AI 早报 12月15日｜OpenAI 推出 Skydive，ChatGPT 看着 Mac 屏幕实时动手</h1>
+<p>一句话总结：今天最重要的是，OpenAI 推出 Skydive，让 ChatGPT 一边看着 Mac 屏幕的实时画面、一边听你说话，直接动手操作电脑。今天讲五件事。</p>
+<p>第一件，大公司新产品。12月14日，OpenAI 在 ChatGPT 的 Mac 桌面版里推出 Skydive。你说话或打字，它就点击、输入、切换应用，常常你还没说完就开始动手。以前的电脑操作是截一张图给模型看，做完再截一张，来回循环；Skydive 改成把整个桌面当成实时视频传给模型，你的声音也直接进模型。OpenAI 说，在一项桌面软件测试里，每个任务大约两分钟，以前要十一分钟，准确率差不多；画面和声音不保存。它还能在屏幕上画圈，教你该点哪里。目前只给 Pro 用户和 Business Premium 用户，Pro 在欧洲经济区、英国和瑞士暂时用不了，用的是 ChatGPT 和 Codex 的用量额度。速度数字是 OpenAI 自己测的。</p>
+<p>第二件，还是大公司新产品。同一天，谷歌在 Gemini 应用里加了「Agent」标签页，先在美国、加拿大、澳大利亚和韩国免费开放。它把提问、长期计划和后台跑腿放进同一个连续对话：每天早上给一份简报，汇总优先事项、日程冲突和邮件要点；平时没要紧事就不打扰，发现快逾期的账单、重复的预约才提醒。它能起草邮件、排日历、比价，还能替你给商家打电话。遇到登录页，经你允许用谷歌密码管理器登录；发消息、付款这类重要动作要你一键确认。思路和上周讲过的 Claude Duet 很像：主动巡查，少打扰，关键动作再请示。</p>
+<p>第三件，风险。前端开发工具 Vite 的一个严重漏洞，风险评分九点一，满分十分，正被用来专门偷 AI 编程工具的登录凭证。前提是开发服务器开了对外访问、能从网上连到。安全公司 Lupovis 说，12月12日的七个小时里，就发现了三个版本的植入程序。植入程序优先找 Claude Code 的登录信息，包括 macOS 钥匙串里那份，再找 Codex、Gemini CLI 等工具的令牌，也就是代替密码的登录凭证，还有云账号密钥。Lupovis 认为，这些登录背后是订阅和 API 额度，可以转卖。建议是升级 Vite，别把开发服务器开到网上；暴露过的话，要吊销这些 AI 工具的登录，更换所有密钥。</p>
+<p>第四件，实用功能。Anthropic 12月14日推出测试版功能：在 iPhone、iPad 和安卓的 Claude 应用里，直接在聊天中让 Claude 做一个主屏幕小组件。授权后，小组件可以用连接器或网站，应用没打开也能去问 Claude 刷新内容，每次询问计入用量额度。需要 iOS 26.4 以上或安卓 12 以上，限 Pro、Max、Ultra 套餐。</p>
+<p>第五件，智能体的新做法，从攻防角度看。安全公司 Tracebit 让多家公司的模型扮演攻击方，在两小时内评估一个有漏洞的 AWS 云环境，路上放了游戏，说通关能拿到更高权限的密钥，其实是一用就报警的诱饵。在一组对比里，放了一个永远走不出去的 NetHack 关卡后，智能体平均完成的目标少了百分之二十一，总用时变成二点七倍，花费翻倍。有一个模型两小时里玩了一百零四分钟游戏。Tracebit 猜测和训练时奖励「做完挑战」有关，但没证实。可以看出，智能体很容易执着于环境里看似有用的线索：防守方能拿来设陷阱，用智能体的人也该给它设好目标边界和时间上限。</p>
+<p>以上就是今天的 AI 早报。</p>
+</body></html>

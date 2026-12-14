@@ -2207,7 +2207,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261215071516.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep143.mp3"
+  },
+  {
+   "n": 144,
+   "title": "AI 早报 12月15日｜OpenAI 推出 Skydive，ChatGPT 看着 Mac 屏幕实时动手",
+   "file": "ep144.mp3",
+   "bytes": 2203436,
+   "seconds": 275.4,
+   "ts": 1797287629,
+   "guid": "ai-ep144",
+   "summary": "一句话总结：今天最重要的是，OpenAI 推出 Skydive，让 ChatGPT 一边看着 Mac 屏幕的实时画面、一边听你说话，直接动手操作电脑。今天讲五件事。第一件，大公司新产品。12月14日，OpenAI 在 ChatGPT 的 Mac 桌面版里推出 Skydive。你说话或打字，它就点击、输入、切换应用，常常你还没说完就开始动手。以前的电脑操作是截一张图给模型看，做完再截一张，来回循环；Skydive 改成把整个桌面当成实时视频传给模型，你的声音也直接进模型。OpenAI 说，在一项桌面软件测试里，每个任务大约两分钟，以前要十一分钟，准确率差不多；画面和声音不保存。它还能在屏幕上画圈",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "OpenAI 推出 Skydive，ChatGPT 看着 Mac 屏幕实时动手",
+   "old_title": "AI 早报 12月15日｜OpenAI 推出 Skydive，ChatGPT 看着 Mac 屏幕实时动手",
+   "season": 1,
+   "script": "scripts/auto-ai-20261215073103.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep144.mp3"
   }
  ],
- "max_n": 143
+ "max_n": 144
 }
