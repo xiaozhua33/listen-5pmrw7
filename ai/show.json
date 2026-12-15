@@ -2239,7 +2239,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261216070200.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep145.mp3"
+  },
+  {
+   "n": 146,
+   "title": "交易入门 12月16日｜PPI表面降温里面没降，比特币一度跌到43675美元",
+   "file": "ep146.mp3",
+   "bytes": 1945772,
+   "seconds": 243.192,
+   "ts": 1797372678,
+   "guid": "ai-ep146",
+   "summary": "一句话结论。比特币和以太坊又跌了，比特币一度跌到43675美元。美国新公布的通胀数据和美联储官员的表态，让市场继续担心明年还要加息。恐贪指数降到5，还是极度恐惧。先说行情。比特币过去24小时跌了大约2.7%，现在大约45180美元。这一天最高大约46450，最低43675。以太坊跌了大约1.8%，现在大约1400美元，最高大约1427，最低大约1351。以上来自Binance，东京时间12月16日早上7点07分抓取。恐贪指数最新一期是5，前一期是6，还是极度恐惧，来自alternative.me。第一件大事，美国PPI表面降温，里面没怎么降。美国劳工统计局东京时间昨晚10点半公布，11月的PP",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "PPI表面降温里面没降，比特币一度跌到43675美元",
+   "old_title": "交易入门 12月16日｜PPI表面降温里面没降，比特币一度跌到43675美元",
+   "season": 3,
+   "script": "scripts/auto-trade-20261216070839.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep146.mp3"
   }
  ],
- "max_n": 145
+ "max_n": 146
 }
