@@ -2255,7 +2255,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261216070839.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep146.mp3"
+  },
+  {
+   "n": 147,
+   "title": "AI 早报 12月16日｜Anthropic 智能体已是员工八倍，一支团队一天请示六万多次",
+   "file": "ep147.mp3",
+   "bytes": 1732268,
+   "seconds": 216.504,
+   "ts": 1797373878,
+   "guid": "ai-ep147",
+   "summary": "一句话总结：今天最重要的是，Anthropic 公开了内部用智能体团队的数据，智能体数量已是员工的八倍左右，还出现了一支给自己造出官僚流程的智能体团队。今天讲五件事。第一件，智能体的新做法。Anthropic 12月15日发布报告。到10月，它最常用的内部智能体平台上，同时在跑的智能体大约四万三千个，员工大约五千三百人。十个以上组成团队干活的智能体，从3月的百分之一涨到10月的百分之七十二。公司公开频道里，超过百分之九十九的消息是发给智能体或由智能体发出的。报告也讲了反例：有一支团队开始要求每个简单命令都配脚本、版本号、计划备忘、预演和事后报告，一天里向另一个智能体请求批准六万一千四百三十五次",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "Anthropic 智能体已是员工八倍，一支团队一天请示六万多次",
+   "old_title": "AI 早报 12月16日｜Anthropic 智能体已是员工八倍，一支团队一天请示六万多次",
+   "season": 1,
+   "script": "scripts/auto-ai-20261216072801.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep147.mp3"
   }
  ],
- "max_n": 146
+ "max_n": 147
 }
