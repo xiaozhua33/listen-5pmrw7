@@ -2223,7 +2223,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261215073103.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep144.mp3"
+  },
+  {
+   "n": 145,
+   "title": "论文速读 12月16日｜AI 助手背后的模型被悄悄换掉，回答变了，用户却几乎没发现",
+   "file": "ep145.mp3",
+   "bytes": 5264492,
+   "seconds": 658.032,
+   "ts": 1797372342,
+   "guid": "ai-ep145",
+   "summary": "今天讲三篇论文：AI 助手背后的模型被悄悄换掉，用户到底会不会发现；对话太长被 AI 自动压缩以后，你立下的规矩去哪了；还有一篇来自瑞士的反驳文章，说“科学家越老越没突破”这个结论，可能是统计口径造成的错觉。第一篇。美国史蒂文斯理工学院的 Zihan Chen、Di Zhu，和麻省大学波士顿分校的 Lei Nico Zheng，研究出了一件有点反直觉的事：AI 助手背后的模型被悄悄换掉，回答明显变了，可用户的使用习惯几乎纹丝不动。论文是12月14日挂到 arXiv 上的预印本，还没经过同行评审。先说问题。我们用的 ChatGPT、Claude 这些名字，背后的模型经常被更新、替换，很多时候不打",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "AI 助手背后的模型被悄悄换掉，回答变了，用户却几乎没发现",
+   "old_title": "论文速读 12月16日｜AI 助手背后的模型被悄悄换掉，回答变了，用户却几乎没发现",
+   "season": 2,
+   "script": "scripts/auto-paper-20261216070200.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep145.mp3"
   }
  ],
- "max_n": 144
+ "max_n": 145
 }

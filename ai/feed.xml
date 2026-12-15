@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月16日｜AI 助手背后的模型被悄悄换掉，回答变了，用户却几乎没发现</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep145.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇论文：AI 助手背后的模型被悄悄换掉，用户到底会不会发现；对话太长被 AI 自动压缩以后，你立下的规矩去哪了；还有一篇来自瑞士的反驳文章，说“科学家越老越没突破”这个结论，可能是统计口径造成的错觉。第一篇。美国史蒂文斯理工学院的 Zihan Chen、Di Zhu，和麻省大学波士顿分校的 Lei Nico Zheng，研究出了一件有点反直觉的事：AI 助手背后的模型被悄悄换掉，回答明显变了，可用户的使用习惯几乎纹丝不动。论文是12月14日挂到 arXiv 上的预印本，还没经过同行评审。先说问题。我们用的 ChatGPT、Claude 这些名字，背后的模型经常被更新、替换，很多时候不打
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep145.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇论文：AI 助手背后的模型被悄悄换掉，用户到底会不会发现；对话太长被 AI 自动压缩以后，你立下的规矩去哪了；还有一篇来自瑞士的反驳文章，说“科学家越老越没突破”这个结论，可能是统计口径造成的错觉。第一篇。美国史蒂文斯理工学院的 Zihan Chen、Di Zhu，和麻省大学波士顿分校的 Lei Nico Zheng，研究出了一件有点反直觉的事：AI 助手背后的模型被悄悄换掉，回答明显变了，可用户的使用习惯几乎纹丝不动。论文是12月14日挂到 arXiv 上的预印本，还没经过同行评审。先说问题。我们用的 ChatGPT、Claude 这些名字，背后的模型经常被更新、替换，很多时候不打</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep145.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep145.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇论文：AI 助手背后的模型被悄悄换掉，用户到底会不会发现；对话太长被 AI 自动压缩以后，你立下的规矩去哪了；还有一篇来自瑞士的反驳文章，说“科学家越老越没突破”这个结论，可能是统计口径造成的错觉。第一篇。美国史蒂文斯理工学院的 Zihan Chen、Di Zhu，和麻省大学波士顿分校的 Lei Nico Zheng，研究出了一件有点反直觉的事：AI 助手背后的模型被悄悄换掉，回答明显变了，可用户的使用习惯几乎纹丝不动。论文是12月14日挂到 arXiv 上的预印本，还没经过同行评审。先说问题。我们用的 ChatGPT、Claude 这些名字，背后的模型经常被更新、替换，很多时候不打</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep145.mp3" length="5264492" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep145</guid>
+    <pubDate>Tue, 15 Dec 2026 22:05:42 -0000</pubDate>
+    <itunes:duration>00:10:58</itunes:duration>
+    <itunes:episode>145</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月15日｜OpenAI 推出 Skydive，ChatGPT 看着 Mac 屏幕实时动手</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep144.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，OpenAI 推出 Skydive，让 ChatGPT 一边看着 Mac 屏幕的实时画面、一边听你说话，直接动手操作电脑。今天讲五件事。第一件，大公司新产品。12月14日，OpenAI 在 ChatGPT 的 Mac 桌面版里推出 Skydive。你说话或打字，它就点击、输入、切换应用，常常你还没说完就开始动手。以前的电脑操作是截一张图给模型看，做完再截一张，来回循环；Skydive 改成把整个桌面当成实时视频传给模型，你的声音也直接进模型。OpenAI 说，在一项桌面软件测试里，每个任务大约两分钟，以前要十一分钟，准确率差不多；画面和声音不保存。它还能在屏幕上画圈
