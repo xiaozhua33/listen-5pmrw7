@@ -2319,7 +2319,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261217070749.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep150.mp3"
+  },
+  {
+   "n": 151,
+   "title": "AI 早报 12月17日｜美国四个州起诉多家 AI 公司，要求高风险新模型先停下",
+   "file": "ep151.mp3",
+   "bytes": 1947116,
+   "seconds": 243.36,
+   "ts": 1797460042,
+   "guid": "ai-ep151",
+   "summary": "一句话总结：今天最重要的是，美国四个州的总检察长起诉了多家 AI 公司，要求法院让高风险的新模型先停下，直到有独立机构证明它们足够安全。今天讲四件事。第一件，规则。12月16日，罗得岛、肯塔基、新墨西哥和新罕布什尔四个州的总检察长，在罗得岛的联邦地区法院提起诉讼。被告包括 OpenAI、Anthropic、谷歌、Meta、SpaceX 相关的公司，还有阿里巴巴、DeepSeek、月之暗面和 Z.ai。他们不要罚款，也不限制大家日常在用的商业 AI。他们要的是：高风险新模型先停止训练和发布；由法院批准、公司出钱的监督员进去查；安全事故和差点出事的情况要公开；至少拿出百分之十的算力做安全研究；还要",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "美国四个州起诉多家 AI 公司，要求高风险新模型先停下",
+   "old_title": "AI 早报 12月17日｜美国四个州起诉多家 AI 公司，要求高风险新模型先停下",
+   "season": 1,
+   "script": "scripts/auto-ai-20261217072415.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep151.mp3"
   }
  ],
- "max_n": 150
+ "max_n": 151
 }
