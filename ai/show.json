@@ -2303,7 +2303,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261217065704.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep149.mp3"
+  },
+  {
+   "n": 150,
+   "title": "交易入门 12月17日｜比特币跌到2024年2月以来最低，日本央行周五或加息",
+   "file": "ep150.mp3",
+   "bytes": 1686764,
+   "seconds": 210.816,
+   "ts": 1797459047,
+   "guid": "ai-ep150",
+   "summary": "一句话结论：今天市场还是偏弱。比特币和以太坊又跌了，比特币一度跌破4万3千美元，恐贪指数是6，还在极度恐惧。先说行情。比特币过去24小时跌了大约2.6%，现在大约44030美元，这一天最高大约45390，最低42507。以太坊跌了大约3.5%，现在大约1351美元，最高大约1415，最低大约1305。以上来自Binance，东京时间12月17日早上7点06分抓取。恐贪指数最新一期是6，前一期是5，还是极度恐惧。来自alternative.me。第一件大事：比特币跌到2024年2月以来最低，日本央行周五可能加息。发生了什么？据Cointelegraph报道，比特币周三一度跌到2024年2月以来的",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "比特币跌到2024年2月以来最低，日本央行周五或加息",
+   "old_title": "交易入门 12月17日｜比特币跌到2024年2月以来最低，日本央行周五或加息",
+   "season": 3,
+   "script": "scripts/auto-trade-20261217070749.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep150.mp3"
   }
  ],
- "max_n": 149
+ "max_n": 150
 }
