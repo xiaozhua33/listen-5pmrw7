@@ -2287,7 +2287,23 @@
    "season": 4,
    "script": "scripts/auto-biz-20261216191657.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep148.mp3"
+  },
+  {
+   "n": 149,
+   "title": "论文速读 12月17日｜AI 学习模式陪着做题分更高，收走 AI 后独立考试反而更差",
+   "file": "ep149.mp3",
+   "bytes": 6445100,
+   "seconds": 805.608,
+   "ts": 1797458436,
+   "guid": "ai-ep149",
+   "summary": "今天讲三篇论文：AI 的“学习模式”陪着学，做题分数更高，可一收走 AI，考得反而更差；跟 AI 语音聊你最热爱的话题，人会更投入、更觉得亲近，这跟“AI 精神病”有没有关系；还有，近五十万人的访谈里，天天用 AI 的人，到底想让 AI 管多少事。先说第一篇。美国威廉与玛丽学院的吕文翰、张逸轩，和卡内基梅隆大学的 Tingting Chung，研究出了一个挺扎心的结果：用 Gemini 的“引导式学习”模式上课，课堂练习做得更好，可是一合上电脑独立考试，成绩反而比对照组低一截。论文是12月14日挂到 arXiv 上的预印本，作者注明已被 AAAI 2027 年会附设的人工智能教育研讨会接收。先",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "AI 学习模式陪着做题分更高，收走 AI 后独立考试反而更差",
+   "old_title": "论文速读 12月17日｜AI 学习模式陪着做题分更高，收走 AI 后独立考试反而更差",
+   "season": 2,
+   "script": "scripts/auto-paper-20261217065704.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep149.mp3"
   }
  ],
- "max_n": 148
+ "max_n": 149
 }
