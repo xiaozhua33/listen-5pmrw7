@@ -2367,7 +2367,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261218070949.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep153.mp3"
+  },
+  {
+   "n": 154,
+   "title": "AI 早报 12月18日｜Claude 推出跨应用语音输入，OWASP 实测个人智能体拒付仿冒订单",
+   "file": "ep154.mp3",
+   "bytes": 1960556,
+   "seconds": 245.04,
+   "ts": 1797547056,
+   "guid": "ai-ep154",
+   "summary": "一句话总结：今天最重要的是，语音助手集体从「陪你聊」跨进「边聊边干活」，同时安全界首次把个人 AI 智能体的防护规则摆上台面。今天讲五件事。第一件，实用工具。12月17日，Anthropic 给 Claude 桌面端推出 Quick Write 测试版，支持 Windows、Mac 和 Linux，免费版和付费版都能用。你在几乎任何应用或网页输入框里，按住快捷键就能直接语音听写，或用第二个快捷键让 Claude 直接起草回复，选中还能改风格，终端和密码框除外。官方称只在按住快捷键时录音，不截屏，读未选中文字会先问，不存音频，默认不用于训练。同时手机端上线实时语音翻译测试版，语音模式从十五种语言",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "Claude 推出跨应用语音输入，OWASP 实测个人智能体拒付仿冒订单",
+   "old_title": "AI 早报 12月18日｜Claude 推出跨应用语音输入，OWASP 实测个人智能体拒付仿冒订单",
+   "season": 1,
+   "script": "scripts/auto-ai-20261218073427.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep154.mp3"
   }
  ],
- "max_n": 153
+ "max_n": 154
 }
