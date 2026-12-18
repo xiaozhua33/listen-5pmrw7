@@ -2415,7 +2415,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261219071738.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep156.mp3"
+  },
+  {
+   "n": 157,
+   "title": "AI 早报 12月19日｜OpenAI 揭研究员近半说不清智能体决策，谷歌发并行子智能体模型",
+   "file": "ep157.mp3",
+   "bytes": 1953452,
+   "seconds": 244.152,
+   "ts": 1797633265,
+   "guid": "ai-ep157",
+   "summary": "一句话总结：今天最重要的是，OpenAI 内部实测发现，连自家研究员也近一半时候说不清编程智能体替他们拍了什么板；同时谷歌和 OpenAI 各自推出更快的多智能体模型和实时视频语音模型。今天讲五件事。第一件，大公司新产品。12月18日，谷歌发布 Gemini Helium，主打高并发与并行子智能体。默认思考模式下，它达到上一代最高智能分，输出令牌（模型生成和计费的基本文字单位）减少超过百分之四十。内部实时编程测试里，估算成本降百分之二十到百分之三十，开发者撤销改动的次数少百分之四十。定价每百万输入令牌一点五美元、输出七点五美元，上下文窗口一百万令牌，已上线 Gemini 和 GitHub Co",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "OpenAI 揭研究员近半说不清智能体决策，谷歌发并行子智能体模型",
+   "old_title": "AI 早报 12月19日｜OpenAI 揭研究员近半说不清智能体决策，谷歌发并行子智能体模型",
+   "season": 1,
+   "script": "scripts/auto-ai-20261219073107.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep157.mp3"
   }
  ],
- "max_n": 156
+ "max_n": 157
 }
