@@ -2399,7 +2399,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261219070644.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep155.mp3"
+  },
+  {
+   "n": 156,
+   "title": "交易入门 12月19日｜日本央行加息至1.5%，Coinbase因供应商遭入侵解约",
+   "file": "ep156.mp3",
+   "bytes": 1900844,
+   "seconds": 237.576,
+   "ts": 1797632426,
+   "guid": "ai-ep156",
+   "summary": "一句话结论：日本央行如期加息后，比特币先跌后弹回45000美元上方，以太坊继续小涨，不过市场情绪依然处在极度恐惧。先说行情。比特币过去24小时涨了约0.3%，目前约45978美元，过去24小时最高约46222美元，最低约43818美元。以太坊过去24小时涨了约2.7%，目前约1529美元，最高约1540美元，最低约1415美元。以上数据来自Binance，东京时间12月19日早上7点15分抓取。恐贪指数最新一期是10，前一期是8，仍然处于极度恐惧，来自alternative.me。第一件大事：日本央行把利率提高到1.5%，比特币先跌破44000美元后又弹了回来。发生了什么？据路透社报道，12月",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "日本央行加息至1.5%，Coinbase因供应商遭入侵解约",
+   "old_title": "交易入门 12月19日｜日本央行加息至1.5%，Coinbase因供应商遭入侵解约",
+   "season": 3,
+   "script": "scripts/auto-trade-20261219071738.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep156.mp3"
   }
  ],
- "max_n": 155
+ "max_n": 156
 }
