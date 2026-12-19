@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月20日｜前沿模型下优化单个智能体，效果打平甚至胜过多智能体，还省钱最多三倍</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep158.html</link>
+    <description>【第2季 · 论文速读】今天这期论文速读，讲四篇十二月的新研究。第一篇，剑桥大学和谷歌云人工智能研究院严格对照测试后发现，在最新前沿模型上，优化好单个智能体就能打平甚至胜过多智能体系统，还省钱最多三倍。第二篇，伦敦国王学院联合英国皇家全科医师学会让一百五十六名执业医生做随机交叉试验，检验人工智能查临床指南到底能不能又快又安全。第三篇，谷歌深度思维、伦敦大学学院和芝加哥大学汇总五十九个国家和地区的青少年调查与二十个国家和地区的大学申请记录，发现全球学生正加速撤离计算机和创意艺术。第四篇，华盛顿大学和阿根廷圣安德烈斯大学等机构在《美国国家科学院院刊》发表研究，追踪一万两千多晚睡眠后发现，让人晚睡的未必是月光，而与月球引力
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep158.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天这期论文速读，讲四篇十二月的新研究。第一篇，剑桥大学和谷歌云人工智能研究院严格对照测试后发现，在最新前沿模型上，优化好单个智能体就能打平甚至胜过多智能体系统，还省钱最多三倍。第二篇，伦敦国王学院联合英国皇家全科医师学会让一百五十六名执业医生做随机交叉试验，检验人工智能查临床指南到底能不能又快又安全。第三篇，谷歌深度思维、伦敦大学学院和芝加哥大学汇总五十九个国家和地区的青少年调查与二十个国家和地区的大学申请记录，发现全球学生正加速撤离计算机和创意艺术。第四篇，华盛顿大学和阿根廷圣安德烈斯大学等机构在《美国国家科学院院刊》发表研究，追踪一万两千多晚睡眠后发现，让人晚睡的未必是月光，而与月球引力</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep158.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep158.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天这期论文速读，讲四篇十二月的新研究。第一篇，剑桥大学和谷歌云人工智能研究院严格对照测试后发现，在最新前沿模型上，优化好单个智能体就能打平甚至胜过多智能体系统，还省钱最多三倍。第二篇，伦敦国王学院联合英国皇家全科医师学会让一百五十六名执业医生做随机交叉试验，检验人工智能查临床指南到底能不能又快又安全。第三篇，谷歌深度思维、伦敦大学学院和芝加哥大学汇总五十九个国家和地区的青少年调查与二十个国家和地区的大学申请记录，发现全球学生正加速撤离计算机和创意艺术。第四篇，华盛顿大学和阿根廷圣安德烈斯大学等机构在《美国国家科学院院刊》发表研究，追踪一万两千多晚睡眠后发现，让人晚睡的未必是月光，而与月球引力</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep158.mp3" length="5482604" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep158</guid>
+    <pubDate>Sat, 19 Dec 2026 22:04:38 -0000</pubDate>
+    <itunes:duration>00:11:25</itunes:duration>
+    <itunes:episode>158</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月19日｜OpenAI 揭研究员近半说不清智能体决策，谷歌发并行子智能体模型</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep157.html</link>
     <description>【第1季 · AI 早报】一句话总结：今天最重要的是，OpenAI 内部实测发现，连自家研究员也近一半时候说不清编程智能体替他们拍了什么板；同时谷歌和 OpenAI 各自推出更快的多智能体模型和实时视频语音模型。今天讲五件事。第一件，大公司新产品。12月18日，谷歌发布 Gemini Helium，主打高并发与并行子智能体。默认思考模式下，它达到上一代最高智能分，输出令牌（模型生成和计费的基本文字单位）减少超过百分之四十。内部实时编程测试里，估算成本降百分之二十到百分之三十，开发者撤销改动的次数少百分之四十。定价每百万输入令牌一点五美元、输出七点五美元，上下文窗口一百万令牌，已上线 Gemini 和 GitHub Co
