@@ -2463,7 +2463,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261220071328.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep159.mp3"
+  },
+  {
+   "n": 160,
+   "title": "AI 早报 12月20日｜Anthropic 屏蔽大模型预训练研究引争议，Skydive 登陆 Windows 并向 Plus 限免",
+   "file": "ep160.mp3",
+   "bytes": 2035820,
+   "seconds": 254.448,
+   "ts": 1797719855,
+   "guid": "ai-ep160",
+   "summary": "今天最重要的一件事，是 Anthropic 宣布将在下一代 Opus 模型里屏蔽大模型预训练研究，引发安全护栏还是打压对手的激烈争议。下面是过去一天最值得关注的四件 AI 与智能体动向。第一件事，Anthropic 收紧 AI 研究限制遭多方质疑。联合创始人山姆·麦坎德利什宣布，从下一代 Opus 模型起，将屏蔽大模型预训练（也就是从零用海量数据训练大模型的第一阶段）相关研究。从 Claude Fable 五点二起，公司也调整了公开模型的训练方式，有意不让公开模型在 AI 研发上大幅超过 Claude Opus 五点五。官方称金融、推荐系统和反欺诈等非大模型开发不受影响，触发屏蔽时会明确提示，",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "Anthropic 屏蔽大模型预训练研究引争议，Skydive 登陆 Windows 并向 Plus 限免",
+   "old_title": "AI 早报 12月20日｜Anthropic 屏蔽大模型预训练研究引争议，Skydive 登陆 Windows 并向 Plus 限免",
+   "season": 1,
+   "script": "scripts/auto-ai-20261220073420.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep160.mp3"
   }
  ],
- "max_n": 159
+ "max_n": 160
 }
