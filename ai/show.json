@@ -2447,7 +2447,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261220070003.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep158.mp3"
+  },
+  {
+   "n": 159,
+   "title": "交易入门 12月20日｜比特币站上47000美元空头爆仓超3亿美元，Coinone聊天室遭冒充官方钓鱼紧急下线",
+   "file": "ep159.mp3",
+   "bytes": 2278316,
+   "seconds": 284.76,
+   "ts": 1797718583,
+   "guid": "ai-ep159",
+   "summary": "一句话结论：比特币反弹站上47000美元，以太坊同步小涨，现货ETF也结束连续流出，但市场情绪仍处在极度恐惧。先说行情。比特币过去24小时涨了约2.5%，目前约47104美元，24小时最高47478美元，最低约45556美元。以太坊过去24小时涨了约2.0%，目前约1558美元，24小时最高约1590美元，最低约1509美元。以上数据来自Binance，东京时间12月20日早上7点11分抓取。恐贪指数最新一期是12，前一期是10，仍然处于极度恐惧，来自alternative.me。第一件大事：比特币站上47000美元，空头大举爆仓，现货ETF也止血转为净流入。发生了什么？据CoinDesk 1",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "比特币站上47000美元空头爆仓超3亿美元，Coinone聊天室遭冒充官方钓鱼紧急下线",
+   "old_title": "交易入门 12月20日｜比特币站上47000美元空头爆仓超3亿美元，Coinone聊天室遭冒充官方钓鱼紧急下线",
+   "season": 3,
+   "script": "scripts/auto-trade-20261220071328.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep159.mp3"
   }
  ],
- "max_n": 158
+ "max_n": 159
 }
