@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月21日｜Claude Code 正式上线 MCP 技能，开源 AI 工具 Artex 被黑客滥用波及 290 家机构</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep163.html</link>
+    <description>【第1季 · AI 早报】今天最重要的一件事，是 Claude Code 正式上线了通过 MCP 服务器直接下发技能的功能，个人订阅用户默认开启；同时，开源 AI 攻击工具 Artex 被大规模滥用，也敲响了智能体安全警钟。下面是过去一天最值得关注的四件 AI 与智能体动向。第一件事，Claude Code 二点一点三五三版本正式开放了 MCP 技能功能。以前连上一个 MCP 服务器，助手只拿到工具，怎么配合着干活还得用户自己写提示词；现在服务器运营方可以直接把配套技能（也就是教助手按什么流程用工具的操作手册）一起下发，每个服务器最多显示一百个技能。个人 Pro、Max 和 Ultra 订阅用户通过登录命令使用已默认开
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep163.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最重要的一件事，是 Claude Code 正式上线了通过 MCP 服务器直接下发技能的功能，个人订阅用户默认开启；同时，开源 AI 攻击工具 Artex 被大规模滥用，也敲响了智能体安全警钟。下面是过去一天最值得关注的四件 AI 与智能体动向。第一件事，Claude Code 二点一点三五三版本正式开放了 MCP 技能功能。以前连上一个 MCP 服务器，助手只拿到工具，怎么配合着干活还得用户自己写提示词；现在服务器运营方可以直接把配套技能（也就是教助手按什么流程用工具的操作手册）一起下发，每个服务器最多显示一百个技能。个人 Pro、Max 和 Ultra 订阅用户通过登录命令使用已默认开</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep163.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep163.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最重要的一件事，是 Claude Code 正式上线了通过 MCP 服务器直接下发技能的功能，个人订阅用户默认开启；同时，开源 AI 攻击工具 Artex 被大规模滥用，也敲响了智能体安全警钟。下面是过去一天最值得关注的四件 AI 与智能体动向。第一件事，Claude Code 二点一点三五三版本正式开放了 MCP 技能功能。以前连上一个 MCP 服务器，助手只拿到工具，怎么配合着干活还得用户自己写提示词；现在服务器运营方可以直接把配套技能（也就是教助手按什么流程用工具的操作手册）一起下发，每个服务器最多显示一百个技能。个人 Pro、Max 和 Ultra 订阅用户通过登录命令使用已默认开</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep163.mp3" length="2159852" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep163</guid>
+    <pubDate>Sun, 20 Dec 2026 22:35:32 -0000</pubDate>
+    <itunes:duration>00:04:30</itunes:duration>
+    <itunes:episode>163</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月21日｜比特币小幅回落至46440美元，美参议院补齐SEC与CFTC两党委员，朝鲜黑客转移被盗稳定币压缩至29分钟</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep162.html</link>
     <description>【第3季 · 交易入门】一句话结论：周末反弹过后，比特币和以太坊今天早间小幅回落，市场情绪依然停留在极度恐惧；消息面上，美国两大监管机构补齐两党委员班子，链上安全报告也显示黑客洗钱和防守方冻结都在全面提速。先说行情。比特币过去24小时跌了约1.4%，目前约46440美元，24小时最高约47442美元，最低45900美元。以太坊过去24小时跌了约1.1%，目前约1540美元，24小时最高约1585美元，最低约1515美元。以上数据来自Binance，东京时间12月21日早上7点07分抓取。恐贪指数最新一期是13，前一期是12，仍然处于极度恐惧，来自alternative.me。第一件大事：美国参议院周日批准SEC和CF

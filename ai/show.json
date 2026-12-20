@@ -2511,7 +2511,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261221070948.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep162.mp3"
+  },
+  {
+   "n": 163,
+   "title": "AI 早报 12月21日｜Claude Code 正式上线 MCP 技能，开源 AI 工具 Artex 被黑客滥用波及 290 家机构",
+   "file": "ep163.mp3",
+   "bytes": 2159852,
+   "seconds": 269.952,
+   "ts": 1797806132,
+   "guid": "ai-ep163",
+   "summary": "今天最重要的一件事，是 Claude Code 正式上线了通过 MCP 服务器直接下发技能的功能，个人订阅用户默认开启；同时，开源 AI 攻击工具 Artex 被大规模滥用，也敲响了智能体安全警钟。下面是过去一天最值得关注的四件 AI 与智能体动向。第一件事，Claude Code 二点一点三五三版本正式开放了 MCP 技能功能。以前连上一个 MCP 服务器，助手只拿到工具，怎么配合着干活还得用户自己写提示词；现在服务器运营方可以直接把配套技能（也就是教助手按什么流程用工具的操作手册）一起下发，每个服务器最多显示一百个技能。个人 Pro、Max 和 Ultra 订阅用户通过登录命令使用已默认开",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "Claude Code 正式上线 MCP 技能，开源 AI 工具 Artex 被黑客滥用波及 290 家机构",
+   "old_title": "AI 早报 12月21日｜Claude Code 正式上线 MCP 技能，开源 AI 工具 Artex 被黑客滥用波及 290 家机构",
+   "season": 1,
+   "script": "scripts/auto-ai-20261221073220.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep163.mp3"
   }
  ],
- "max_n": 162
+ "max_n": 163
 }
