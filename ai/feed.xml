@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月21日｜AI 投资助手选不出好基金，却靠劝人少交易帮散户多赚了钱</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep161.html</link>
+    <description>【第2季 · 论文速读】今天这期论文速读，带你看四篇12月的新研究。第一篇，清华大学五道口金融学院联合加州大学尔湾分校和蚂蚁集团，追踪四十万名真实基金投资者后发现，生成式 AI 投资助手根本不会选基金，却靠劝人少交易帮散户多赚了钱。第二篇，英伟达和瑞士洛桑联邦理工学院测试超长程智能体任务，发现给 AI 加上外部记忆后，同一套任务在不同随机种子下的通过率竟然能差出五十一个百分点。第三篇，香港浸会大学中医药学院牵头在《美国医学会杂志·网络开放》发表随机临床试验，检验香港十八个区推行中医阶梯式照护对轻中度失眠、抑郁和焦虑的效果。第四篇，德国马堡大学的保罗·伯格曼与多米尼克·德夫纳在《英国皇家学会开放科学》发文，证明在复利式
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep161.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天这期论文速读，带你看四篇12月的新研究。第一篇，清华大学五道口金融学院联合加州大学尔湾分校和蚂蚁集团，追踪四十万名真实基金投资者后发现，生成式 AI 投资助手根本不会选基金，却靠劝人少交易帮散户多赚了钱。第二篇，英伟达和瑞士洛桑联邦理工学院测试超长程智能体任务，发现给 AI 加上外部记忆后，同一套任务在不同随机种子下的通过率竟然能差出五十一个百分点。第三篇，香港浸会大学中医药学院牵头在《美国医学会杂志·网络开放》发表随机临床试验，检验香港十八个区推行中医阶梯式照护对轻中度失眠、抑郁和焦虑的效果。第四篇，德国马堡大学的保罗·伯格曼与多米尼克·德夫纳在《英国皇家学会开放科学》发文，证明在复利式</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep161.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep161.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天这期论文速读，带你看四篇12月的新研究。第一篇，清华大学五道口金融学院联合加州大学尔湾分校和蚂蚁集团，追踪四十万名真实基金投资者后发现，生成式 AI 投资助手根本不会选基金，却靠劝人少交易帮散户多赚了钱。第二篇，英伟达和瑞士洛桑联邦理工学院测试超长程智能体任务，发现给 AI 加上外部记忆后，同一套任务在不同随机种子下的通过率竟然能差出五十一个百分点。第三篇，香港浸会大学中医药学院牵头在《美国医学会杂志·网络开放》发表随机临床试验，检验香港十八个区推行中医阶梯式照护对轻中度失眠、抑郁和焦虑的效果。第四篇，德国马堡大学的保罗·伯格曼与多米尼克·德夫纳在《英国皇家学会开放科学》发文，证明在复利式</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep161.mp3" length="5548268" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep161</guid>
+    <pubDate>Sun, 20 Dec 2026 22:11:35 -0000</pubDate>
+    <itunes:duration>00:11:34</itunes:duration>
+    <itunes:episode>161</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月20日｜Anthropic 屏蔽大模型预训练研究引争议，Skydive 登陆 Windows 并向 Plus 限免</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep160.html</link>
     <description>【第1季 · AI 早报】今天最重要的一件事，是 Anthropic 宣布将在下一代 Opus 模型里屏蔽大模型预训练研究，引发安全护栏还是打压对手的激烈争议。下面是过去一天最值得关注的四件 AI 与智能体动向。第一件事，Anthropic 收紧 AI 研究限制遭多方质疑。联合创始人山姆·麦坎德利什宣布，从下一代 Opus 模型起，将屏蔽大模型预训练（也就是从零用海量数据训练大模型的第一阶段）相关研究。从 Claude Fable 五点二起，公司也调整了公开模型的训练方式，有意不让公开模型在 AI 研发上大幅超过 Claude Opus 五点五。官方称金融、推荐系统和反欺诈等非大模型开发不受影响，触发屏蔽时会明确提示，
