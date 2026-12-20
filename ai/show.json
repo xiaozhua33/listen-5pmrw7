@@ -2495,7 +2495,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261221070805.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep161.mp3"
+  },
+  {
+   "n": 162,
+   "title": "交易入门 12月21日｜比特币小幅回落至46440美元，美参议院补齐SEC与CFTC两党委员，朝鲜黑客转移被盗稳定币压缩至29分钟",
+   "file": "ep162.mp3",
+   "bytes": 2216492,
+   "seconds": 277.032,
+   "ts": 1797804779,
+   "guid": "ai-ep162",
+   "summary": "一句话结论：周末反弹过后，比特币和以太坊今天早间小幅回落，市场情绪依然停留在极度恐惧；消息面上，美国两大监管机构补齐两党委员班子，链上安全报告也显示黑客洗钱和防守方冻结都在全面提速。先说行情。比特币过去24小时跌了约1.4%，目前约46440美元，24小时最高约47442美元，最低45900美元。以太坊过去24小时跌了约1.1%，目前约1540美元，24小时最高约1585美元，最低约1515美元。以上数据来自Binance，东京时间12月21日早上7点07分抓取。恐贪指数最新一期是13，前一期是12，仍然处于极度恐惧，来自alternative.me。第一件大事：美国参议院周日批准SEC和CF",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "比特币小幅回落至46440美元，美参议院补齐SEC与CFTC两党委员，朝鲜黑客转移被盗稳定币压缩至29分钟",
+   "old_title": "交易入门 12月21日｜比特币小幅回落至46440美元，美参议院补齐SEC与CFTC两党委员，朝鲜黑客转移被盗稳定币压缩至29分钟",
+   "season": 3,
+   "script": "scripts/auto-trade-20261221070948.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep162.mp3"
   }
  ],
- "max_n": 161
+ "max_n": 162
 }
