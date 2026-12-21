@@ -2559,7 +2559,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261222071030.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep165.mp3"
+  },
+  {
+   "n": 166,
+   "title": "AI 早报 12月22日｜Anthropic 发布 Claude 5.6，OpenAI 推 GPT-Ada 与网络安全模型",
+   "file": "ep166.mp3",
+   "bytes": 1655468,
+   "seconds": 206.904,
+   "ts": 1797892332,
+   "guid": "ai-ep166",
+   "summary": "今天最重要的一件事，是 Anthropic 和 OpenAI 同日发布重磅模型：Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6，OpenAI 发布前沿模型 GPT-Ada 与网络安全模型 GPT-6.2 Cyber。下面是过去一天最值得关注的五件 AI 与智能体动向。第一件事，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，并更新第二版 Claude 宪法。两款模型定价与 5.5 持平。Opus 5.6 强化视觉、空间感与电脑操作，在编程评测 FrontierCode 2.0 拿到百分之五十七点六，Sonnet 5.6 为",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "Anthropic 发布 Claude 5.6，OpenAI 推 GPT-Ada 与网络安全模型",
+   "old_title": "AI 早报 12月22日｜Anthropic 发布 Claude 5.6，OpenAI 推 GPT-Ada 与网络安全模型",
+   "season": 1,
+   "script": "scripts/auto-ai-20261222072913.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep166.mp3"
   }
  ],
- "max_n": 165
+ "max_n": 166
 }
