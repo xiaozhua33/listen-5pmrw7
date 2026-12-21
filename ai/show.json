@@ -2543,7 +2543,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261222070158.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep164.mp3"
+  },
+  {
+   "n": 165,
+   "title": "交易入门 12月22日｜香港证监会收紧提币风控，比特币ETF上周净流出9亿美元",
+   "file": "ep165.mp3",
+   "bytes": 2271980,
+   "seconds": 283.968,
+   "ts": 1797891210,
+   "guid": "ai-ep165",
+   "summary": "一句话结论：比特币和以太坊今天早间继续回落，市场情绪停留在极度恐惧；消息面上，香港证监会要求持牌加密券商收紧提币风控，而美国现货比特币ETF上周再度大额净流出，拖累比特币走向17年来首次连续两年下跌。先说行情。比特币过去24小时跌了约3.0%，目前约45016美元，24小时最高约46473美元，最低约44468美元。以太坊过去24小时跌了约3.8%，目前约1480美元，24小时最高约1543美元，最低约1458美元。以上数据来自Binance，东京时间12月22日早上7点09分抓取。恐贪指数最新一期是14，前一期是13，仍然处于极度恐惧，来自alternative.me。第一件大事：香港证监会",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "香港证监会收紧提币风控，比特币ETF上周净流出9亿美元",
+   "old_title": "交易入门 12月22日｜香港证监会收紧提币风控，比特币ETF上周净流出9亿美元",
+   "season": 3,
+   "script": "scripts/auto-trade-20261222071030.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep165.mp3"
   }
  ],
- "max_n": 164
+ "max_n": 165
 }
