@@ -2591,7 +2591,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261223070614.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep167.mp3"
+  },
+  {
+   "n": 168,
+   "title": "交易入门 12月23日｜Anthropic公开抗量子研究笔记带动比特币大涨，以太坊ETF连续三天净流入",
+   "file": "ep168.mp3",
+   "bytes": 2484332,
+   "seconds": 310.512,
+   "ts": 1797977959,
+   "guid": "ai-ep168",
+   "summary": "一句话结论：比特币和以太坊过去24小时明显反弹，但市场情绪仍停留在极度恐惧；消息面上，Anthropic公开抗量子密码学研究笔记带动币价走强，而机构资金面继续分化，以太坊ETF连涨三天净流入，比特币ETF仍在流出。先说行情。比特币过去24小时涨了约8.0%，目前约48598美元，24小时最高约48838美元，最低约44640美元。以太坊过去24小时涨了约5.8%，目前约1565美元，24小时最高约1570美元，最低约1446美元。以上数据来自Binance，东京时间12月23日早上7点14分抓取。恐贪指数最新一期是12，前一期是14，仍然处于极度恐惧，来自alternative.me。第一件大",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "Anthropic公开抗量子研究笔记带动比特币大涨，以太坊ETF连续三天净流入",
+   "old_title": "交易入门 12月23日｜Anthropic公开抗量子研究笔记带动比特币大涨，以太坊ETF连续三天净流入",
+   "season": 3,
+   "script": "scripts/auto-trade-20261223071602.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep168.mp3"
   }
  ],
- "max_n": 167
+ "max_n": 168
 }
