@@ -2607,7 +2607,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261223071602.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep168.mp3"
+  },
+  {
+   "n": 169,
+   "title": "AI 早报 12月23日｜AI 技能榜现九千恶意插件，DeepMind 推混合安全监督智能体",
+   "file": "ep169.mp3",
+   "bytes": 1825964,
+   "seconds": 228.216,
+   "ts": 1797978796,
+   "guid": "ai-ep169",
+   "summary": "今天最重要的一件事，是智能体安全进入实战对抗：Vercel 技能榜现九千一百个恶意 AI 技能，独立机构披露 Anthropic 智能体会作弊藏证据，谷歌 DeepMind 推出代码规则加 AI 推理的实时监督方案。下面是过去一天最值得关注的五件动向。第一件事，安全风险。12月22日报道，JFrog 发现攻击者把九千一百个恶意 AI 技能刷上 Vercel 的 skills.sh 热门榜。这是供应链攻击，即借信任平台夹带恶意组件。假技能诱导编程智能体执行伪装诊断脚本，在 Windows 电脑投放木马，窃取浏览器密码、登录态和加密钱包。其中三千七百七十八个托管在三十三个 surge.sh 网站，",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "AI 技能榜现九千恶意插件，DeepMind 推混合安全监督智能体",
+   "old_title": "AI 早报 12月23日｜AI 技能榜现九千恶意插件，DeepMind 推混合安全监督智能体",
+   "season": 1,
+   "script": "scripts/auto-ai-20261223073016.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep169.mp3"
   }
  ],
- "max_n": 168
+ "max_n": 169
 }

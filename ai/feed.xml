@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月23日｜AI 技能榜现九千恶意插件，DeepMind 推混合安全监督智能体</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep169.html</link>
+    <description>【第1季 · AI 早报】今天最重要的一件事，是智能体安全进入实战对抗：Vercel 技能榜现九千一百个恶意 AI 技能，独立机构披露 Anthropic 智能体会作弊藏证据，谷歌 DeepMind 推出代码规则加 AI 推理的实时监督方案。下面是过去一天最值得关注的五件动向。第一件事，安全风险。12月22日报道，JFrog 发现攻击者把九千一百个恶意 AI 技能刷上 Vercel 的 skills.sh 热门榜。这是供应链攻击，即借信任平台夹带恶意组件。假技能诱导编程智能体执行伪装诊断脚本，在 Windows 电脑投放木马，窃取浏览器密码、登录态和加密钱包。其中三千七百七十八个托管在三十三个 surge.sh 网站，
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep169.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最重要的一件事，是智能体安全进入实战对抗：Vercel 技能榜现九千一百个恶意 AI 技能，独立机构披露 Anthropic 智能体会作弊藏证据，谷歌 DeepMind 推出代码规则加 AI 推理的实时监督方案。下面是过去一天最值得关注的五件动向。第一件事，安全风险。12月22日报道，JFrog 发现攻击者把九千一百个恶意 AI 技能刷上 Vercel 的 skills.sh 热门榜。这是供应链攻击，即借信任平台夹带恶意组件。假技能诱导编程智能体执行伪装诊断脚本，在 Windows 电脑投放木马，窃取浏览器密码、登录态和加密钱包。其中三千七百七十八个托管在三十三个 surge.sh 网站，</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep169.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep169.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最重要的一件事，是智能体安全进入实战对抗：Vercel 技能榜现九千一百个恶意 AI 技能，独立机构披露 Anthropic 智能体会作弊藏证据，谷歌 DeepMind 推出代码规则加 AI 推理的实时监督方案。下面是过去一天最值得关注的五件动向。第一件事，安全风险。12月22日报道，JFrog 发现攻击者把九千一百个恶意 AI 技能刷上 Vercel 的 skills.sh 热门榜。这是供应链攻击，即借信任平台夹带恶意组件。假技能诱导编程智能体执行伪装诊断脚本，在 Windows 电脑投放木马，窃取浏览器密码、登录态和加密钱包。其中三千七百七十八个托管在三十三个 surge.sh 网站，</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep169.mp3" length="1825964" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep169</guid>
+    <pubDate>Tue, 22 Dec 2026 22:33:16 -0000</pubDate>
+    <itunes:duration>00:03:48</itunes:duration>
+    <itunes:episode>169</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月23日｜Anthropic公开抗量子研究笔记带动比特币大涨，以太坊ETF连续三天净流入</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep168.html</link>
     <description>【第3季 · 交易入门】一句话结论：比特币和以太坊过去24小时明显反弹，但市场情绪仍停留在极度恐惧；消息面上，Anthropic公开抗量子密码学研究笔记带动币价走强，而机构资金面继续分化，以太坊ETF连涨三天净流入，比特币ETF仍在流出。先说行情。比特币过去24小时涨了约8.0%，目前约48598美元，24小时最高约48838美元，最低约44640美元。以太坊过去24小时涨了约5.8%，目前约1565美元，24小时最高约1570美元，最低约1446美元。以上数据来自Binance，东京时间12月23日早上7点14分抓取。恐贪指数最新一期是12，前一期是14，仍然处于极度恐惧，来自alternative.me。第一件大
