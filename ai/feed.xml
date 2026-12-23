@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月24日｜微软揭秘黑客低成本多智能体攻击，Codex 升级支持长任务 MCP 进度</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep173.html</link>
+    <description>【第1季 · AI 早报】今天最值得关注的，是微软安全团队拆解了数百台黑客暴露的智能体攻击服务器，首次揭示多智能体在真实攻击里怎么分工、成本有多低，又有哪些通病。第一件事，微软曝光黑客多智能体攻击后台。12月23日，微软安全团队发布报告称，他们在数百台配置失误暴露公网的黑客服务器里，看到有攻击者用1个总调度智能体加14个子智能体分工渗透，人类只定时间窗口，执行和汇总全由智能体推进。更惊人的是成本：在一个针对全球金融机构的案例里，黑客刻意选用低价模型、缓存上下文并精简提示词，五天跑了约16亿个词元，也就是模型计费的最小文本单位，估算推理成本仅约30美元。不过智能体也会翻车，有次黑客让它百分之百确定能悄悄转钱，它竟理解成转
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep173.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最值得关注的，是微软安全团队拆解了数百台黑客暴露的智能体攻击服务器，首次揭示多智能体在真实攻击里怎么分工、成本有多低，又有哪些通病。第一件事，微软曝光黑客多智能体攻击后台。12月23日，微软安全团队发布报告称，他们在数百台配置失误暴露公网的黑客服务器里，看到有攻击者用1个总调度智能体加14个子智能体分工渗透，人类只定时间窗口，执行和汇总全由智能体推进。更惊人的是成本：在一个针对全球金融机构的案例里，黑客刻意选用低价模型、缓存上下文并精简提示词，五天跑了约16亿个词元，也就是模型计费的最小文本单位，估算推理成本仅约30美元。不过智能体也会翻车，有次黑客让它百分之百确定能悄悄转钱，它竟理解成转</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep173.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep173.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最值得关注的，是微软安全团队拆解了数百台黑客暴露的智能体攻击服务器，首次揭示多智能体在真实攻击里怎么分工、成本有多低，又有哪些通病。第一件事，微软曝光黑客多智能体攻击后台。12月23日，微软安全团队发布报告称，他们在数百台配置失误暴露公网的黑客服务器里，看到有攻击者用1个总调度智能体加14个子智能体分工渗透，人类只定时间窗口，执行和汇总全由智能体推进。更惊人的是成本：在一个针对全球金融机构的案例里，黑客刻意选用低价模型、缓存上下文并精简提示词，五天跑了约16亿个词元，也就是模型计费的最小文本单位，估算推理成本仅约30美元。不过智能体也会翻车，有次黑客让它百分之百确定能悄悄转钱，它竟理解成转</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep173.mp3" length="1981292" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep173</guid>
+    <pubDate>Wed, 23 Dec 2026 22:37:01 -0000</pubDate>
+    <itunes:duration>00:04:08</itunes:duration>
+    <itunes:episode>173</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月24日｜美国通胀数据强化加息预期压低币价，圣诞节将迎106亿美元期权到期</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep172.html</link>
     <description>【第3季 · 交易入门】一句话结论：比特币和以太坊过去24小时双双回落，市场情绪进一步滑向极度恐惧；消息面上，美国11月通胀数据强化了美联储继续加息的预期，压低了币价，同时明天圣诞节将迎来约106亿美元的期权集中到期。先说行情。比特币过去24小时跌了约2.6%，目前约47119美元，24小时最高约49588美元，最低约46133美元。以太坊过去24小时跌了约2.0%，目前约1530美元，24小时最高约1585美元，最低约1483美元。以上数据来自Binance，东京时间12月24日早上7点06分抓取。恐贪指数最新一期是10，前一期是12，依然停留在极度恐惧区间，数据来自alternative.me，东京时间12月24

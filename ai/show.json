@@ -2671,7 +2671,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261224070902.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep172.mp3"
+  },
+  {
+   "n": 173,
+   "title": "AI 早报 12月24日｜微软揭秘黑客低成本多智能体攻击，Codex 升级支持长任务 MCP 进度",
+   "file": "ep173.mp3",
+   "bytes": 1981292,
+   "seconds": 247.632,
+   "ts": 1798065421,
+   "guid": "ai-ep173",
+   "summary": "今天最值得关注的，是微软安全团队拆解了数百台黑客暴露的智能体攻击服务器，首次揭示多智能体在真实攻击里怎么分工、成本有多低，又有哪些通病。第一件事，微软曝光黑客多智能体攻击后台。12月23日，微软安全团队发布报告称，他们在数百台配置失误暴露公网的黑客服务器里，看到有攻击者用1个总调度智能体加14个子智能体分工渗透，人类只定时间窗口，执行和汇总全由智能体推进。更惊人的是成本：在一个针对全球金融机构的案例里，黑客刻意选用低价模型、缓存上下文并精简提示词，五天跑了约16亿个词元，也就是模型计费的最小文本单位，估算推理成本仅约30美元。不过智能体也会翻车，有次黑客让它百分之百确定能悄悄转钱，它竟理解成转",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "微软揭秘黑客低成本多智能体攻击，Codex 升级支持长任务 MCP 进度",
+   "old_title": "AI 早报 12月24日｜微软揭秘黑客低成本多智能体攻击，Codex 升级支持长任务 MCP 进度",
+   "season": 1,
+   "script": "scripts/auto-ai-20261224073350.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep173.mp3"
   }
  ],
- "max_n": 172
+ "max_n": 173
 }
