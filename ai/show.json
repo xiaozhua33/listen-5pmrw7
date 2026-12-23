@@ -2655,7 +2655,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261224070133.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep171.mp3"
+  },
+  {
+   "n": 172,
+   "title": "交易入门 12月24日｜美国通胀数据强化加息预期压低币价，圣诞节将迎106亿美元期权到期",
+   "file": "ep172.mp3",
+   "bytes": 2159276,
+   "seconds": 269.88,
+   "ts": 1798063956,
+   "guid": "ai-ep172",
+   "summary": "一句话结论：比特币和以太坊过去24小时双双回落，市场情绪进一步滑向极度恐惧；消息面上，美国11月通胀数据强化了美联储继续加息的预期，压低了币价，同时明天圣诞节将迎来约106亿美元的期权集中到期。先说行情。比特币过去24小时跌了约2.6%，目前约47119美元，24小时最高约49588美元，最低约46133美元。以太坊过去24小时跌了约2.0%，目前约1530美元，24小时最高约1585美元，最低约1483美元。以上数据来自Binance，东京时间12月24日早上7点06分抓取。恐贪指数最新一期是10，前一期是12，依然停留在极度恐惧区间，数据来自alternative.me，东京时间12月24",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "美国通胀数据强化加息预期压低币价，圣诞节将迎106亿美元期权到期",
+   "old_title": "交易入门 12月24日｜美国通胀数据强化加息预期压低币价，圣诞节将迎106亿美元期权到期",
+   "season": 3,
+   "script": "scripts/auto-trade-20261224070902.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep172.mp3"
   }
  ],
- "max_n": 171
+ "max_n": 172
 }
