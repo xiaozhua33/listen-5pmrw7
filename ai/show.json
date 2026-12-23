@@ -2623,7 +2623,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261223073016.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep169.mp3"
+  },
+  {
+   "n": 170,
+   "title": "商业模式 05｜三个页面手工接单，和高客单价一件代发独立站",
+   "file": "ep170.mp3",
+   "bytes": 5536940,
+   "seconds": 692.088,
+   "ts": 1798021268,
+   "guid": "ai-ep170",
+   "summary": "12月23日 商业入门：三个页面手工接单，和高客单价一件代发独立站。先说结论。今天讲两个不需要写复杂软件、逻辑很接地气的案例。第一个叫 Domain Polish，作者只做了三个静态网页，接上收款接口，背后全靠纯手工交付，两天收了三百五十美元。第二个叫 TrollingMotors.net，是一家专门卖船用拖钓电机的电商独立站，采用百分之百的一件代发模式，不囤货。站长公开过2013年的账本，全年营收六十二万三千美元出头，毛利约七万三千美元，净利润约六万五千美元，后来还在博客上用降价拍卖的方式公开卖店。这两个案例合在一起看，讲的是做小生意的两堂基础课。第一堂课是，启动前别急着建系统，先用最土的手",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "三个页面手工接单，和高客单价一件代发独立站",
+   "old_title": "商业模式 05｜三个页面手工接单，和高客单价一件代发独立站",
+   "season": 4,
+   "script": "scripts/auto-biz-20261223191635.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep170.mp3"
   }
  ],
- "max_n": 169
+ "max_n": 170
 }

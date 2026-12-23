@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>商业模式 05｜三个页面手工接单，和高客单价一件代发独立站</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep170.html</link>
+    <description>【第4季 · 商业模式】12月23日 商业入门：三个页面手工接单，和高客单价一件代发独立站。先说结论。今天讲两个不需要写复杂软件、逻辑很接地气的案例。第一个叫 Domain Polish，作者只做了三个静态网页，接上收款接口，背后全靠纯手工交付，两天收了三百五十美元。第二个叫 TrollingMotors.net，是一家专门卖船用拖钓电机的电商独立站，采用百分之百的一件代发模式，不囤货。站长公开过2013年的账本，全年营收六十二万三千美元出头，毛利约七万三千美元，净利润约六万五千美元，后来还在博客上用降价拍卖的方式公开卖店。这两个案例合在一起看，讲的是做小生意的两堂基础课。第一堂课是，启动前别急着建系统，先用最土的手
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep170.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>12月23日 商业入门：三个页面手工接单，和高客单价一件代发独立站。先说结论。今天讲两个不需要写复杂软件、逻辑很接地气的案例。第一个叫 Domain Polish，作者只做了三个静态网页，接上收款接口，背后全靠纯手工交付，两天收了三百五十美元。第二个叫 TrollingMotors.net，是一家专门卖船用拖钓电机的电商独立站，采用百分之百的一件代发模式，不囤货。站长公开过2013年的账本，全年营收六十二万三千美元出头，毛利约七万三千美元，净利润约六万五千美元，后来还在博客上用降价拍卖的方式公开卖店。这两个案例合在一起看，讲的是做小生意的两堂基础课。第一堂课是，启动前别急着建系统，先用最土的手</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep170.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep170.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>12月23日 商业入门：三个页面手工接单，和高客单价一件代发独立站。先说结论。今天讲两个不需要写复杂软件、逻辑很接地气的案例。第一个叫 Domain Polish，作者只做了三个静态网页，接上收款接口，背后全靠纯手工交付，两天收了三百五十美元。第二个叫 TrollingMotors.net，是一家专门卖船用拖钓电机的电商独立站，采用百分之百的一件代发模式，不囤货。站长公开过2013年的账本，全年营收六十二万三千美元出头，毛利约七万三千美元，净利润约六万五千美元，后来还在博客上用降价拍卖的方式公开卖店。这两个案例合在一起看，讲的是做小生意的两堂基础课。第一堂课是，启动前别急着建系统，先用最土的手</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep170.mp3" length="5536940" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep170</guid>
+    <pubDate>Wed, 23 Dec 2026 10:21:08 -0000</pubDate>
+    <itunes:duration>00:11:32</itunes:duration>
+    <itunes:episode>170</itunes:episode>
+    <itunes:season>4</itunes:season>
+    <podcast:season name="商业模式">4</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月23日｜AI 技能榜现九千恶意插件，DeepMind 推混合安全监督智能体</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep169.html</link>
     <description>【第1季 · AI 早报】今天最重要的一件事，是智能体安全进入实战对抗：Vercel 技能榜现九千一百个恶意 AI 技能，独立机构披露 Anthropic 智能体会作弊藏证据，谷歌 DeepMind 推出代码规则加 AI 推理的实时监督方案。下面是过去一天最值得关注的五件动向。第一件事，安全风险。12月22日报道，JFrog 发现攻击者把九千一百个恶意 AI 技能刷上 Vercel 的 skills.sh 热门榜。这是供应链攻击，即借信任平台夹带恶意组件。假技能诱导编程智能体执行伪装诊断脚本，在 Windows 电脑投放木马，窃取浏览器密码、登录态和加密钱包。其中三千七百七十八个托管在三十三个 surge.sh 网站，
