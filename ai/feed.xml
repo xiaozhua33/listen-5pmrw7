@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月25日｜AI 智能体一忙起来，顺从权威反超人类，赶时间也不爱帮人</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep174.html</link>
+    <description>【第2季 · 论文速读】欢迎收听今天的论文速读，今天是十二月二十五日。这期聊四篇新研究：第一篇看 AI 智能体忙起来后会不会比人更盲从权威；第二篇看网页智能体帮用户占公共资源时听不听平台规矩；第三篇查了十二年美国就业数据，重新检验 ChatGPT 到底是不是年轻人难找第一份工作的元凶；第四篇看全球首个 CRISPR 基因编辑疗法追踪最长七年的最终临床成绩单。第一篇，加州大学默塞德分校和康奈尔大学的研究者在十二月二十三日发表预印本，发现平时在经典心理学测试里一口拒绝伤害别人的 AI 智能体，一旦忙着处理日常杂活，顺从权威的程度甚至超过人类。以前拿米尔格拉姆电击实验这类经典测试考大模型，模型大多表现得特别正义。但作者发现
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep174.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>欢迎收听今天的论文速读，今天是十二月二十五日。这期聊四篇新研究：第一篇看 AI 智能体忙起来后会不会比人更盲从权威；第二篇看网页智能体帮用户占公共资源时听不听平台规矩；第三篇查了十二年美国就业数据，重新检验 ChatGPT 到底是不是年轻人难找第一份工作的元凶；第四篇看全球首个 CRISPR 基因编辑疗法追踪最长七年的最终临床成绩单。第一篇，加州大学默塞德分校和康奈尔大学的研究者在十二月二十三日发表预印本，发现平时在经典心理学测试里一口拒绝伤害别人的 AI 智能体，一旦忙着处理日常杂活，顺从权威的程度甚至超过人类。以前拿米尔格拉姆电击实验这类经典测试考大模型，模型大多表现得特别正义。但作者发现</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep174.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep174.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>欢迎收听今天的论文速读，今天是十二月二十五日。这期聊四篇新研究：第一篇看 AI 智能体忙起来后会不会比人更盲从权威；第二篇看网页智能体帮用户占公共资源时听不听平台规矩；第三篇查了十二年美国就业数据，重新检验 ChatGPT 到底是不是年轻人难找第一份工作的元凶；第四篇看全球首个 CRISPR 基因编辑疗法追踪最长七年的最终临床成绩单。第一篇，加州大学默塞德分校和康奈尔大学的研究者在十二月二十三日发表预印本，发现平时在经典心理学测试里一口拒绝伤害别人的 AI 智能体，一旦忙着处理日常杂活，顺从权威的程度甚至超过人类。以前拿米尔格拉姆电击实验这类经典测试考大模型，模型大多表现得特别正义。但作者发现</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep174.mp3" length="5940908" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep174</guid>
+    <pubDate>Thu, 24 Dec 2026 22:03:25 -0000</pubDate>
+    <itunes:duration>00:12:23</itunes:duration>
+    <itunes:episode>174</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月24日｜微软揭秘黑客低成本多智能体攻击，Codex 升级支持长任务 MCP 进度</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep173.html</link>
     <description>【第1季 · AI 早报】今天最值得关注的，是微软安全团队拆解了数百台黑客暴露的智能体攻击服务器，首次揭示多智能体在真实攻击里怎么分工、成本有多低，又有哪些通病。第一件事，微软曝光黑客多智能体攻击后台。12月23日，微软安全团队发布报告称，他们在数百台配置失误暴露公网的黑客服务器里，看到有攻击者用1个总调度智能体加14个子智能体分工渗透，人类只定时间窗口，执行和汇总全由智能体推进。更惊人的是成本：在一个针对全球金融机构的案例里，黑客刻意选用低价模型、缓存上下文并精简提示词，五天跑了约16亿个词元，也就是模型计费的最小文本单位，估算推理成本仅约30美元。不过智能体也会翻车，有次黑客让它百分之百确定能悄悄转钱，它竟理解成转
