@@ -2767,7 +2767,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261226071240.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep178.mp3"
+  },
+  {
+   "n": 179,
+   "title": "AI 早报 12月26日｜韩国海关遭AI辅助攻击波及86万人，研究揭示智能体自动审批隐性代价",
+   "file": "ep179.mp3",
+   "bytes": 2155820,
+   "seconds": 269.448,
+   "ts": 1798237911,
+   "guid": "ai-ep179",
+   "summary": "今天最值得关注的，是韩国海关旅客申报网站遭疑似 AI 辅助黑客攻击，约八十六万人信息可能泄露；同时，一项近九万次 Claude Code 任务的研究，揭示了智能体自动审批的隐性代价。以下是过去一天最值得知道的五件 AI 与智能体新动向。第一件事，韩国海关旅客申报网站遭疑似 AI 辅助攻击。12月25日，韩国关税厅通报，面向旅客的线上申报网站在12月22日发现异常访问并阻断，攻击涉及人工智能辅助，约八十六万人近五年的数据可能外泄，涵盖姓名、出生日期、护照号前三位和同行家庭人数，关税厅已通过 KakaoTalk 通知相关人员。同期韩国国家安保室加强年末戒备，重点拦截撞库攻击，也就是黑客拿别处泄露的",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "韩国海关遭AI辅助攻击波及86万人，研究揭示智能体自动审批隐性代价",
+   "old_title": "AI 早报 12月26日｜韩国海关遭AI辅助攻击波及86万人，研究揭示智能体自动审批隐性代价",
+   "season": 1,
+   "script": "scripts/auto-ai-20261226072828.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep179.mp3"
   }
  ],
- "max_n": 178
+ "max_n": 179
 }
