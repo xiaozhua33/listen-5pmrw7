@@ -2751,7 +2751,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261226070104.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep177.mp3"
+  },
+  {
+   "n": 178,
+   "title": "交易入门 12月26日｜比特币圣诞重回5万美元，Coinbase因充值处理漏洞被盗超8000万美元自有资金",
+   "file": "ep178.mp3",
+   "bytes": 2465132,
+   "seconds": 308.112,
+   "ts": 1798236970,
+   "guid": "ai-ep178",
+   "summary": "一句话结论：比特币和以太坊过去24小时继续走强，比特币重回5万美元上方，以太坊站上1600美元，但市场情绪仍处于极度恐惧；消息面上，头部交易所Coinbase在圣诞节当天遭遇充值处理漏洞，公司自有资金被盗约8000万到8600万美元，用户资产未受影响。先说行情。比特币过去24小时涨了约2.9%，目前约50132美元，24小时最高约50705美元，最低约48703美元。以太坊过去24小时涨了约3.1%，目前约1601美元，24小时最高约1626美元，最低约1551美元。以上数据来自Binance，东京时间12月26日早上7点11分抓取。恐贪指数最新一期是15，前一期是13，虽然连续回升，但依然停",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "比特币圣诞重回5万美元，Coinbase因充值处理漏洞被盗超8000万美元自有资金",
+   "old_title": "交易入门 12月26日｜比特币圣诞重回5万美元，Coinbase因充值处理漏洞被盗超8000万美元自有资金",
+   "season": 3,
+   "script": "scripts/auto-trade-20261226071240.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep178.mp3"
   }
  ],
- "max_n": 177
+ "max_n": 178
 }
