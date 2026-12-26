@@ -2815,7 +2815,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261227071346.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep181.mp3"
+  },
+  {
+   "n": 182,
+   "title": "AI 早报 12月27日｜智能体攻击工具ARTEX波及美国医院，Meta智能体Muse把两名用户当成同一人",
+   "file": "ep182.mp3",
+   "bytes": 1671212,
+   "seconds": 208.872,
+   "ts": 1798324586,
+   "guid": "ai-ep182",
+   "summary": "今天最重要的一件事：AI 智能体攻击工具开始真实打进医院和企业服务器，而且补丁发布后一到两天，就可能被自动化程序逆向成攻击工具。以下是过去一天值得知道的五件事。第一件，智能体攻击落地。美国佛罗里达的医疗集团 Orlando Health 12月26日更新说，它认为这次网络攻击已经得到控制。它把攻击归咎于一个叫 ARTEX 的免费黑客工具，这个工具能让 AI 智能体完成入侵的每个阶段。事发后员工改回纸质病历，部分手术被推迟。不过医院没有公布技术证据，也没说数据有没有被拿走。同一时间，打印管理软件 PaperCut 发预告说，有复杂的、由 AI 生成的多步攻击正在针对它的服务器，修复会在12月29",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "智能体攻击工具ARTEX波及美国医院，Meta智能体Muse把两名用户当成同一人",
+   "old_title": "AI 早报 12月27日｜智能体攻击工具ARTEX波及美国医院，Meta智能体Muse把两名用户当成同一人",
+   "season": 1,
+   "script": "scripts/auto-ai-20261227073254.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep182.mp3"
   }
  ],
- "max_n": 181
+ "max_n": 182
 }
