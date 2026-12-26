@@ -2799,7 +2799,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261227065742.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep180.mp3"
+  },
+  {
+   "n": 181,
+   "title": "交易入门 12月27日｜比特币冲上5万美元后回落，Coinbase被盗损失超上季度营业利润",
+   "file": "ep181.mp3",
+   "bytes": 1964588,
+   "seconds": 245.544,
+   "ts": 1798323433,
+   "guid": "ai-ep181",
+   "summary": "一句话结论：圣诞节冲上5万美元的那波上涨没守住，比特币和以太坊过去24小时都小幅回落，市场情绪还是极度恐惧；Coinbase被盗一事有了更细的链上分析，损失估算约8600万美元，超过它上个季度的营业利润。先说行情。比特币过去24小时跌了约1.6%，现在约49262美元，24小时最高约50214美元，最低约48688美元。以太坊过去24小时跌了约1.5%，现在约1576美元，最高约1605美元，最低约1552美元。以上数据来自Binance，东京时间12月27日早上7点12分抓取。恐贪指数最新一期是15，和前一期一样，还在极度恐惧区间，数据来自alternative.me，东京时间12月27日早",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "比特币冲上5万美元后回落，Coinbase被盗损失超上季度营业利润",
+   "old_title": "交易入门 12月27日｜比特币冲上5万美元后回落，Coinbase被盗损失超上季度营业利润",
+   "season": 3,
+   "script": "scripts/auto-trade-20261227071346.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep181.mp3"
   }
  ],
- "max_n": 180
+ "max_n": 181
 }
