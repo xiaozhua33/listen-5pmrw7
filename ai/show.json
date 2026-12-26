@@ -2783,7 +2783,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261226072828.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep179.mp3"
+  },
+  {
+   "n": 180,
+   "title": "论文速读 12月27日｜女性比男性长寿，自己估的寿命却不比男性高，第一次心脏病或中风后男性下调预期、女性几乎不动",
+   "file": "ep180.mp3",
+   "bytes": 6535724,
+   "seconds": 816.936,
+   "ts": 1798322494,
+   "guid": "ai-ep180",
+   "summary": "欢迎收听今天的论文速读，今天是十二月二十七日。这期讲四篇十二月的新研究，主角都不是 AI：第一篇，欧洲五十岁以上的人怎么估计自己能活多久，女性和男性的差别出在哪里；第二篇，美国儿童公共医保资格的扩大，能不能在孩子的 DNA 上留下痕迹；第三篇，血液里的代谢物能不能帮着预测痴呆风险；第四篇，一个人自己炒股，花的那些时间，折成时薪到底值多少钱。先看第一篇。阿姆斯特丹大学的 Nadja van 't Hoff 和南丹麦大学的 Seetha Menon，用欧洲健康、老龄与退休调查的数据，研究了人们对自己寿命的估计。这项调查覆盖二十八个国家，从二零零四年到二零二二年。它问受访者：你活到某个目标年龄的可能",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "女性比男性长寿，自己估的寿命却不比男性高，第一次心脏病或中风后男性下调预期、女性几乎不动",
+   "old_title": "论文速读 12月27日｜女性比男性长寿，自己估的寿命却不比男性高，第一次心脏病或中风后男性下调预期、女性几乎不动",
+   "season": 2,
+   "script": "scripts/auto-paper-20261227065742.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep180.mp3"
   }
  ],
- "max_n": 179
+ "max_n": 180
 }
