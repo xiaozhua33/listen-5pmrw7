@@ -2831,7 +2831,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261227073254.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep182.mp3"
+  },
+  {
+   "n": 183,
+   "title": "论文速读 12月28日｜民宿新法后东京九成多短租房源离开平台，合法经营的代价是潜在年利润的六倍多",
+   "file": "ep183.mp3",
+   "bytes": 5691116,
+   "seconds": 711.36,
+   "ts": 1798409075,
+   "guid": "ai-ep183",
+   "summary": "欢迎收听今天的论文速读，今天是12月28日。今天讲四篇12月的新研究：第一篇，日本民宿新法之后，东京短租房东为了合法经营付出了多大代价；第二篇，求职者用 AI 写申请，美国企业招新人时怎么应对；第三篇，AI 预测实验结果总分很高，为什么碰到新组合就失灵；第四篇，给人们看几个“关键问题”，能不能帮他们更准确地判断论证。先看第一篇。东京大学的 Kaede Hanazawa、Kan Kuno、Suguru Otani，东北大学的 Atsushi Yamagishi，以及 Airbnb 员工 Peter Coles 和 Leilei Shen，用东京的短租房源数据，估算了房东合法经营的代价。论文披露两",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "民宿新法后东京九成多短租房源离开平台，合法经营的代价是潜在年利润的六倍多",
+   "old_title": "论文速读 12月28日｜民宿新法后东京九成多短租房源离开平台，合法经营的代价是潜在年利润的六倍多",
+   "season": 2,
+   "script": "scripts/auto-paper-20261228070006.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep183.mp3"
   }
  ],
- "max_n": 182
+ "max_n": 183
 }
