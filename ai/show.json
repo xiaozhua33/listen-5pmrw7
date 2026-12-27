@@ -2847,7 +2847,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261228070006.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep183.mp3"
+  },
+  {
+   "n": 184,
+   "title": "交易入门 12月28日｜比特币挖矿难度下调近6%全年或首降，Coinbase被盗资金大多已换成以太坊",
+   "file": "ep184.mp3",
+   "bytes": 2174060,
+   "seconds": 271.728,
+   "ts": 1798409893,
+   "guid": "ai-ep184",
+   "summary": "一句话结论：周末比特币和以太坊都小涨了一点，比特币又碰到了5万美元，但市场情绪还是极度恐惧；今天是圣诞假期后美国市场第一个交易日，算是这波反弹的第一次考验。先说行情。比特币过去24小时涨了约1.1%，现在约49831美元，24小时最高约50419美元，最低约48967美元。以太坊过去24小时涨了约1.1%，现在约1592美元，最高约1618美元，最低约1567美元。以上数据来自Binance，东京时间12月28日早上7点13分抓取。恐贪指数最新一期是16，前一期是15，还在极度恐惧区间，数据来自alternative.me，东京时间12月28日早上7点13分抓取。另外，据Asymmetry报道",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "比特币挖矿难度下调近6%全年或首降，Coinbase被盗资金大多已换成以太坊",
+   "old_title": "交易入门 12月28日｜比特币挖矿难度下调近6%全年或首降，Coinbase被盗资金大多已换成以太坊",
+   "season": 3,
+   "script": "scripts/auto-trade-20261228071443.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep184.mp3"
   }
  ],
- "max_n": 183
+ "max_n": 184
 }
