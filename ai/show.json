@@ -2863,7 +2863,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261228071443.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep184.mp3"
+  },
+  {
+   "n": 185,
+   "title": "AI 早报 12月28日｜新加坡点名ARTEX，中国五十多家支付机构遭AI辅助攻击，康奈尔研究称普通报错就能让智能体闯祸",
+   "file": "ep185.mp3",
+   "bytes": 1859948,
+   "seconds": 232.464,
+   "ts": 1798410738,
+   "guid": "ai-ep185",
+   "summary": "今天最重要的一件事：AI 智能体攻击框架在亚洲继续扩散，新加坡官方点名 ARTEX，中国五十多家支付机构相关的银企直连账户也遭到 AI 辅助攻击。以下是今天的五件事。第一件，智能体攻击在亚洲蔓延。新加坡警方和网络安全局12月27日发联合声明，说近期多起数据泄露用到了 ARTEX 等智能体攻击框架，嫌疑人在海外，警方已掌握部分涉案者身份。这类框架专找公开暴露的账号密码和密钥、配置错误的系统和防护不足的 API。同一时间，财新报道，五十多家第三方支付机构相关的银企直连结算账户遭到 AI 辅助攻击。银企直连就是企业财务软件不登网银、直接向银行发付款指令的通道。攻击者利用财务和办公系统的漏洞改写付款代",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "新加坡点名ARTEX，中国五十多家支付机构遭AI辅助攻击，康奈尔研究称普通报错就能让智能体闯祸",
+   "old_title": "AI 早报 12月28日｜新加坡点名ARTEX，中国五十多家支付机构遭AI辅助攻击，康奈尔研究称普通报错就能让智能体闯祸",
+   "season": 1,
+   "script": "scripts/auto-ai-20261228072844.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep185.mp3"
   }
  ],
- "max_n": 184
+ "max_n": 185
 }
