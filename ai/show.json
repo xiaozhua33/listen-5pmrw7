@@ -2895,7 +2895,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261229065804.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep186.mp3"
+  },
+  {
+   "n": 187,
+   "title": "交易入门 12月29日｜美国空袭古巴，比特币跌回5万美元下方；野村出售加密子公司",
+   "file": "ep187.mp3",
+   "bytes": 1822316,
+   "seconds": 227.76,
+   "ts": 1798495897,
+   "guid": "ai-ep187",
+   "summary": "一句话结论：周末冲上5万美元的那点涨幅又吐回去了，比特币和以太坊过去24小时都跌了大约2%，市场情绪比昨天更恐惧。先说行情。比特币过去24小时跌了约2.0%，现在约48688美元，24小时最高约49933美元，最低约47676美元。以太坊过去24小时跌了约1.9%，现在约1558美元，最高约1596美元，最低约1522美元。以上数据来自Binance，东京时间12月29日早上7点06分抓取。恐贪指数最新一期是13，前一期是16，还在极度恐惧区间，而且更低了，数据来自alternative.me，东京时间12月29日早上7点06分抓取。第一件事：美国空袭古巴，比特币跟着往下走。发生了什么？据Th",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "美国空袭古巴，比特币跌回5万美元下方；野村出售加密子公司",
+   "old_title": "交易入门 12月29日｜美国空袭古巴，比特币跌回5万美元下方；野村出售加密子公司",
+   "season": 3,
+   "script": "scripts/auto-trade-20261229070731.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep187.mp3"
   }
  ],
- "max_n": 186
+ "max_n": 187
 }
