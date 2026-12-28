@@ -2911,7 +2911,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261229070731.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep187.mp3"
+  },
+  {
+   "n": 188,
+   "title": "AI 早报 12月29日｜Claude桌面版暗藏设备检查被关停，韩国明确智能体数据责任，Mistral沙箱遭闯入",
+   "file": "ep188.mp3",
+   "bytes": 1896812,
+   "seconds": 237.072,
+   "ts": 1798497162,
+   "guid": "ai-ep188",
+   "summary": "今天最重要的一件事：Claude 桌面版被发现悄悄做大范围设备检查，Anthropic 在质疑声中把它关掉了。以下是今天的五件事。第一件，Claude 桌面版的设备检查。一位中国开发者逆向分析，也就是拆开程序看它实际在做什么，发现 Claude 桌面版里有个没公开说明的模块，叫 Umber Finch。据他的分析，这个模块执行了一百五十三项系统查询，生成包含一百三十六个字段的报告，内容包括设备唯一标识、网络和代理设置、安装的安全软件，还有键盘鼠标的活动次数。研究者说没看到真的记录按键内容。Anthropic 的 Addy Osmani 回应说，这是在部分账号上做的测试，用来抓批量注册账号和转卖",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "Claude桌面版暗藏设备检查被关停，韩国明确智能体数据责任，Mistral沙箱遭闯入",
+   "old_title": "AI 早报 12月29日｜Claude桌面版暗藏设备检查被关停，韩国明确智能体数据责任，Mistral沙箱遭闯入",
+   "season": 1,
+   "script": "scripts/auto-ai-20261229072904.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep188.mp3"
   }
  ],
- "max_n": 187
+ "max_n": 188
 }

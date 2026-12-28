@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月29日｜Claude桌面版暗藏设备检查被关停，韩国明确智能体数据责任，Mistral沙箱遭闯入</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep188.html</link>
+    <description>【第1季 · AI 早报】今天最重要的一件事：Claude 桌面版被发现悄悄做大范围设备检查，Anthropic 在质疑声中把它关掉了。以下是今天的五件事。第一件，Claude 桌面版的设备检查。一位中国开发者逆向分析，也就是拆开程序看它实际在做什么，发现 Claude 桌面版里有个没公开说明的模块，叫 Umber Finch。据他的分析，这个模块执行了一百五十三项系统查询，生成包含一百三十六个字段的报告，内容包括设备唯一标识、网络和代理设置、安装的安全软件，还有键盘鼠标的活动次数。研究者说没看到真的记录按键内容。Anthropic 的 Addy Osmani 回应说，这是在部分账号上做的测试，用来抓批量注册账号和转卖
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep188.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最重要的一件事：Claude 桌面版被发现悄悄做大范围设备检查，Anthropic 在质疑声中把它关掉了。以下是今天的五件事。第一件，Claude 桌面版的设备检查。一位中国开发者逆向分析，也就是拆开程序看它实际在做什么，发现 Claude 桌面版里有个没公开说明的模块，叫 Umber Finch。据他的分析，这个模块执行了一百五十三项系统查询，生成包含一百三十六个字段的报告，内容包括设备唯一标识、网络和代理设置、安装的安全软件，还有键盘鼠标的活动次数。研究者说没看到真的记录按键内容。Anthropic 的 Addy Osmani 回应说，这是在部分账号上做的测试，用来抓批量注册账号和转卖</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep188.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep188.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最重要的一件事：Claude 桌面版被发现悄悄做大范围设备检查，Anthropic 在质疑声中把它关掉了。以下是今天的五件事。第一件，Claude 桌面版的设备检查。一位中国开发者逆向分析，也就是拆开程序看它实际在做什么，发现 Claude 桌面版里有个没公开说明的模块，叫 Umber Finch。据他的分析，这个模块执行了一百五十三项系统查询，生成包含一百三十六个字段的报告，内容包括设备唯一标识、网络和代理设置、安装的安全软件，还有键盘鼠标的活动次数。研究者说没看到真的记录按键内容。Anthropic 的 Addy Osmani 回应说，这是在部分账号上做的测试，用来抓批量注册账号和转卖</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep188.mp3" length="1896812" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep188</guid>
+    <pubDate>Mon, 28 Dec 2026 22:32:42 -0000</pubDate>
+    <itunes:duration>00:03:57</itunes:duration>
+    <itunes:episode>188</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月29日｜美国空袭古巴，比特币跌回5万美元下方；野村出售加密子公司</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep187.html</link>
     <description>【第3季 · 交易入门】一句话结论：周末冲上5万美元的那点涨幅又吐回去了，比特币和以太坊过去24小时都跌了大约2%，市场情绪比昨天更恐惧。先说行情。比特币过去24小时跌了约2.0%，现在约48688美元，24小时最高约49933美元，最低约47676美元。以太坊过去24小时跌了约1.9%，现在约1558美元，最高约1596美元，最低约1522美元。以上数据来自Binance，东京时间12月29日早上7点06分抓取。恐贪指数最新一期是13，前一期是16，还在极度恐惧区间，而且更低了，数据来自alternative.me，东京时间12月29日早上7点06分抓取。第一件事：美国空袭古巴，比特币跟着往下走。发生了什么？据Th
