@@ -2879,7 +2879,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261228072844.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep185.mp3"
+  },
+  {
+   "n": 186,
+   "title": "论文速读 12月29日｜联合国英文发言里，今年约一半被检测出含 AI 文字",
+   "file": "ep186.mp3",
+   "bytes": 5560364,
+   "seconds": 695.016,
+   "ts": 1798495356,
+   "guid": "ai-ep186",
+   "summary": "欢迎收听今天的论文速读，今天是12月29日。今天讲三篇12月下旬的新研究：第一篇，联合国的各国发言里，有多少已经带上了 AI 写的文字；第二篇，五十多万中国成年人的睡眠组合，和后来被医院记录的抑郁、焦虑有什么关系；第三篇，把绿色转型讲成“大家都有好处”，和讲成“有人得有人失”，哪种说法更能打动人。先看第一篇。瑞典哥德堡大学的 Magnus Lundgren 和 Julian Walterskirchen，用两个商用 AI 检测工具，测了联合国各国发言里生成式 AI 的痕迹。Lundgren 做这项研究时，正在东京大学的东京学院做访问研究。外交发言常常要经过国内审批，按理说不太会交给 AI 起草",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "联合国英文发言里，今年约一半被检测出含 AI 文字",
+   "old_title": "论文速读 12月29日｜联合国英文发言里，今年约一半被检测出含 AI 文字",
+   "season": 2,
+   "script": "scripts/auto-paper-20261229065804.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep186.mp3"
   }
  ],
- "max_n": 185
+ "max_n": 186
 }

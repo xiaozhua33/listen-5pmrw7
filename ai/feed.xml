@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 12月29日｜联合国英文发言里，今年约一半被检测出含 AI 文字</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep186.html</link>
+    <description>【第2季 · 论文速读】欢迎收听今天的论文速读，今天是12月29日。今天讲三篇12月下旬的新研究：第一篇，联合国的各国发言里，有多少已经带上了 AI 写的文字；第二篇，五十多万中国成年人的睡眠组合，和后来被医院记录的抑郁、焦虑有什么关系；第三篇，把绿色转型讲成“大家都有好处”，和讲成“有人得有人失”，哪种说法更能打动人。先看第一篇。瑞典哥德堡大学的 Magnus Lundgren 和 Julian Walterskirchen，用两个商用 AI 检测工具，测了联合国各国发言里生成式 AI 的痕迹。Lundgren 做这项研究时，正在东京大学的东京学院做访问研究。外交发言常常要经过国内审批，按理说不太会交给 AI 起草
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep186.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>欢迎收听今天的论文速读，今天是12月29日。今天讲三篇12月下旬的新研究：第一篇，联合国的各国发言里，有多少已经带上了 AI 写的文字；第二篇，五十多万中国成年人的睡眠组合，和后来被医院记录的抑郁、焦虑有什么关系；第三篇，把绿色转型讲成“大家都有好处”，和讲成“有人得有人失”，哪种说法更能打动人。先看第一篇。瑞典哥德堡大学的 Magnus Lundgren 和 Julian Walterskirchen，用两个商用 AI 检测工具，测了联合国各国发言里生成式 AI 的痕迹。Lundgren 做这项研究时，正在东京大学的东京学院做访问研究。外交发言常常要经过国内审批，按理说不太会交给 AI 起草</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep186.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep186.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>欢迎收听今天的论文速读，今天是12月29日。今天讲三篇12月下旬的新研究：第一篇，联合国的各国发言里，有多少已经带上了 AI 写的文字；第二篇，五十多万中国成年人的睡眠组合，和后来被医院记录的抑郁、焦虑有什么关系；第三篇，把绿色转型讲成“大家都有好处”，和讲成“有人得有人失”，哪种说法更能打动人。先看第一篇。瑞典哥德堡大学的 Magnus Lundgren 和 Julian Walterskirchen，用两个商用 AI 检测工具，测了联合国各国发言里生成式 AI 的痕迹。Lundgren 做这项研究时，正在东京大学的东京学院做访问研究。外交发言常常要经过国内审批，按理说不太会交给 AI 起草</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep186.mp3" length="5560364" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep186</guid>
+    <pubDate>Mon, 28 Dec 2026 22:02:36 -0000</pubDate>
+    <itunes:duration>00:11:35</itunes:duration>
+    <itunes:episode>186</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月28日｜新加坡点名ARTEX，中国五十多家支付机构遭AI辅助攻击，康奈尔研究称普通报错就能让智能体闯祸</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep185.html</link>
     <description>【第1季 · AI 早报】今天最重要的一件事：AI 智能体攻击框架在亚洲继续扩散，新加坡官方点名 ARTEX，中国五十多家支付机构相关的银企直连账户也遭到 AI 辅助攻击。以下是今天的五件事。第一件，智能体攻击在亚洲蔓延。新加坡警方和网络安全局12月27日发联合声明，说近期多起数据泄露用到了 ARTEX 等智能体攻击框架，嫌疑人在海外，警方已掌握部分涉案者身份。这类框架专找公开暴露的账号密码和密钥、配置错误的系统和防护不足的 API。同一时间，财新报道，五十多家第三方支付机构相关的银企直连结算账户遭到 AI 辅助攻击。银企直连就是企业财务软件不登网银、直接向银行发付款指令的通道。攻击者利用财务和办公系统的漏洞改写付款代
