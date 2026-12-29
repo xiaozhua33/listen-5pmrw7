@@ -2959,7 +2959,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261230071512.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep190.mp3"
+  },
+  {
+   "n": 191,
+   "title": "AI 早报 12月30日｜字节UI-TARS的MCP服务器漏洞遭利用，Frappe云被AI智能体搜刮密钥，微软称无领导智能体团队更强",
+   "file": "ep191.mp3",
+   "bytes": 1934444,
+   "seconds": 241.776,
+   "ts": 1798583294,
+   "guid": "ai-ep191",
+   "summary": "今天最重要的一件事：字节跳动开源智能体项目 UI-TARS 自带的 MCP 服务器有个满分漏洞，正在被真实利用，而官方修复一直没发到大家安装的软件包里。以下是今天的五件事。第一件，UI-TARS 的 MCP 服务器漏洞。安全公司 Pluto Security 说，这个项目附带的命令和文件 MCP 服务器，用 HTTP 模式启动时，帮助文字写的是只监听本机，代码实际却对整个网络开放，而且没有任何鉴权。能连上它的人，都能让它执行命令、读写文件。漏洞评分是满分十分。字节在7月1日改了 GitHub 上的源码，但一直没把修复发布到 npm，也就是开发者下载安装包的地方。npm 上最新的一点二点四版仍然",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "字节UI-TARS的MCP服务器漏洞遭利用，Frappe云被AI智能体搜刮密钥，微软称无领导智能体团队更强",
+   "old_title": "AI 早报 12月30日｜字节UI-TARS的MCP服务器漏洞遭利用，Frappe云被AI智能体搜刮密钥，微软称无领导智能体团队更强",
+   "season": 1,
+   "script": "scripts/auto-ai-20261230072448.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep191.mp3"
   }
  ],
- "max_n": 190
+ "max_n": 191
 }

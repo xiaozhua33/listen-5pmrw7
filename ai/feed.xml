@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月30日｜字节UI-TARS的MCP服务器漏洞遭利用，Frappe云被AI智能体搜刮密钥，微软称无领导智能体团队更强</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep191.html</link>
+    <description>【第1季 · AI 早报】今天最重要的一件事：字节跳动开源智能体项目 UI-TARS 自带的 MCP 服务器有个满分漏洞，正在被真实利用，而官方修复一直没发到大家安装的软件包里。以下是今天的五件事。第一件，UI-TARS 的 MCP 服务器漏洞。安全公司 Pluto Security 说，这个项目附带的命令和文件 MCP 服务器，用 HTTP 模式启动时，帮助文字写的是只监听本机，代码实际却对整个网络开放，而且没有任何鉴权。能连上它的人，都能让它执行命令、读写文件。漏洞评分是满分十分。字节在7月1日改了 GitHub 上的源码，但一直没把修复发布到 npm，也就是开发者下载安装包的地方。npm 上最新的一点二点四版仍然
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep191.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最重要的一件事：字节跳动开源智能体项目 UI-TARS 自带的 MCP 服务器有个满分漏洞，正在被真实利用，而官方修复一直没发到大家安装的软件包里。以下是今天的五件事。第一件，UI-TARS 的 MCP 服务器漏洞。安全公司 Pluto Security 说，这个项目附带的命令和文件 MCP 服务器，用 HTTP 模式启动时，帮助文字写的是只监听本机，代码实际却对整个网络开放，而且没有任何鉴权。能连上它的人，都能让它执行命令、读写文件。漏洞评分是满分十分。字节在7月1日改了 GitHub 上的源码，但一直没把修复发布到 npm，也就是开发者下载安装包的地方。npm 上最新的一点二点四版仍然</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep191.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep191.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最重要的一件事：字节跳动开源智能体项目 UI-TARS 自带的 MCP 服务器有个满分漏洞，正在被真实利用，而官方修复一直没发到大家安装的软件包里。以下是今天的五件事。第一件，UI-TARS 的 MCP 服务器漏洞。安全公司 Pluto Security 说，这个项目附带的命令和文件 MCP 服务器，用 HTTP 模式启动时，帮助文字写的是只监听本机，代码实际却对整个网络开放，而且没有任何鉴权。能连上它的人，都能让它执行命令、读写文件。漏洞评分是满分十分。字节在7月1日改了 GitHub 上的源码，但一直没把修复发布到 npm，也就是开发者下载安装包的地方。npm 上最新的一点二点四版仍然</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep191.mp3" length="1934444" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep191</guid>
+    <pubDate>Tue, 29 Dec 2026 22:28:14 -0000</pubDate>
+    <itunes:duration>00:04:02</itunes:duration>
+    <itunes:episode>191</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月30日｜Mt. Gox又动了16亿美元比特币，Strategy一周没买</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep190.html</link>
     <description>【第3季 · 交易入门】一句话结论：市场还是偏弱，比特币和以太坊过去24小时都小跌了大约1%，恐贪指数又降了一点，情绪还在极度恐惧。先说行情。比特币过去24小时跌了约1.1%，现在约48180美元，24小时最高约49300美元，最低约47736美元。以太坊过去24小时也跌了约1.1%，现在约1542美元，最高约1588美元，最低约1524美元。以上数据来自Binance，东京时间12月30日早上7点13分抓取。恐贪指数最新一期是12，前一期是13，还在极度恐惧区间，数据来自alternative.me，同一时间抓取。第一件事：倒闭多年的Mt. Gox，又动了一大笔比特币。发生了什么？Mt. Gox是一家2014年被黑
