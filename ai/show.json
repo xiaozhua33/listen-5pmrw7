@@ -2927,7 +2927,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261229072904.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep188.mp3"
+  },
+  {
+   "n": 189,
+   "title": "论文速读 12月30日｜二零二五年估计有近十三万条引用指向不存在的文章",
+   "file": "ep189.mp3",
+   "bytes": 5239532,
+   "seconds": 654.912,
+   "ts": 1798582137,
+   "guid": "ai-ep189",
+   "summary": "今天讲三篇：AI 编造的引用怎样混进了学术论文，美国打工人实际上把多少核心工作交给了 AI，以及校园里的绿化和孩子的过敏症状有什么关系。先说第一篇。美国康奈尔大学、加州大学伯克利分校和加州大学洛杉矶分校的学者，分析了五百五十万篇论文，估计仅二零二五年一年，就有十二万八千一百九十三条引用，指向并不存在的文章。这项研究12月23日发表在《自然》期刊上，作者中还有创建了 arXiv 的 Paul Ginsparg。arXiv 是一个存放预印本的网站，预印本就是还没经过同行评审、先公开的论文。以前关于 AI 编造引用的研究，大多是让 AI 生成参考文献，再数里面有多少错，或者只检查较小的数据集。这次，",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "二零二五年估计有近十三万条引用指向不存在的文章",
+   "old_title": "论文速读 12月30日｜二零二五年估计有近十三万条引用指向不存在的文章",
+   "season": 2,
+   "script": "scripts/auto-paper-20261230070458.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep189.mp3"
   }
  ],
- "max_n": 188
+ "max_n": 189
 }
