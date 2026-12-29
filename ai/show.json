@@ -2943,7 +2943,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261230070458.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep189.mp3"
+  },
+  {
+   "n": 190,
+   "title": "交易入门 12月30日｜Mt. Gox又动了16亿美元比特币，Strategy一周没买",
+   "file": "ep190.mp3",
+   "bytes": 1787948,
+   "seconds": 223.464,
+   "ts": 1798582719,
+   "guid": "ai-ep190",
+   "summary": "一句话结论：市场还是偏弱，比特币和以太坊过去24小时都小跌了大约1%，恐贪指数又降了一点，情绪还在极度恐惧。先说行情。比特币过去24小时跌了约1.1%，现在约48180美元，24小时最高约49300美元，最低约47736美元。以太坊过去24小时也跌了约1.1%，现在约1542美元，最高约1588美元，最低约1524美元。以上数据来自Binance，东京时间12月30日早上7点13分抓取。恐贪指数最新一期是12，前一期是13，还在极度恐惧区间，数据来自alternative.me，同一时间抓取。第一件事：倒闭多年的Mt. Gox，又动了一大笔比特币。发生了什么？Mt. Gox是一家2014年被黑",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "Mt. Gox又动了16亿美元比特币，Strategy一周没买",
+   "old_title": "交易入门 12月30日｜Mt. Gox又动了16亿美元比特币，Strategy一周没买",
+   "season": 3,
+   "script": "scripts/auto-trade-20261230071512.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep190.mp3"
   }
  ],
- "max_n": 189
+ "max_n": 190
 }
