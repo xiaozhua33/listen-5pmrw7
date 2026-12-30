@@ -3007,7 +3007,23 @@
    "season": 2,
    "script": "scripts/auto-paper-20261231070251.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep193.mp3"
+  },
+  {
+   "n": 194,
+   "title": "交易入门 12月31日｜美联储纪要偏向继续加息，法官叫停股票永续合约",
+   "file": "ep194.mp3",
+   "bytes": 1757036,
+   "seconds": 219.6,
+   "ts": 1798668840,
+   "guid": "ai-ep194",
+   "summary": "一句话结论：市场小幅回暖，比特币和以太坊过去24小时都涨了2%左右，但恐贪指数降到10，情绪还是极度恐惧。先说行情。比特币过去24小时涨了约2.0%，现在约49100美元，24小时最高约49250美元，最低约47703美元。以太坊过去24小时涨了约2.2%，现在约1574美元，最高约1598美元，最低约1533美元。以上数据来自Binance，东京时间12月31日早上7点09分抓取。恐贪指数最新一期是10，前一期是12，还在极度恐惧区间，数据来自alternative.me，同一时间抓取。第一件事：美联储公布了12月的会议纪要，几乎所有人都觉得还要继续加息。发生了什么？美联储在美东时间12月3",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "美联储纪要偏向继续加息，法官叫停股票永续合约",
+   "old_title": "交易入门 12月31日｜美联储纪要偏向继续加息，法官叫停股票永续合约",
+   "season": 3,
+   "script": "scripts/auto-trade-20261231071035.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep194.mp3"
   }
  ],
- "max_n": 193
+ "max_n": 194
 }
