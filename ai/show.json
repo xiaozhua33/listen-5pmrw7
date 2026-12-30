@@ -2975,7 +2975,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261230072448.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep191.mp3"
+  },
+  {
+   "n": 192,
+   "title": "商业模式 06｜靠推荐信用卡拿佣金的理财博客，和自由职业者怎么接到第一单",
+   "file": "ep192.mp3",
+   "bytes": 5383724,
+   "seconds": 672.936,
+   "ts": 1798626388,
+   "guid": "ai-ep192",
+   "summary": "12月30日 商业入门：靠推荐信用卡拿佣金的理财博客，和一位自由职业者怎么接到第一单。先说结论。今天讲两个不需要写代码的案例。第一个，是一个讲省钱和提早退休的美国个人理财博客，叫 Mr. Money Mustache，中文可以叫钱胡子先生。他靠读者通过博客里的链接去申请信用卡，从中拿推荐佣金，作者自己公开说，收入一度达到每月大约四千美元。但后来，因为发卡银行要求他改掉网站上的一个词，他宁可放弃这笔钱。第二个，是一位叫 Mihnea 的软件工程师，他做独立的自由职业者，也就是不进公司，而是按合同给企业干活。他自己说，第一个客户找了两年，第二个用了半年，第三个只用了六周。他把找客户之前的准备工作，",
+   "voice": "zh-CN-YunyangNeural",
+   "hook": "靠推荐信用卡拿佣金的理财博客，和自由职业者怎么接到第一单",
+   "old_title": "商业模式 06｜靠推荐信用卡拿佣金的理财博客，和自由职业者怎么接到第一单",
+   "season": 4,
+   "script": "scripts/auto-biz-20261230192159.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep192.mp3"
   }
  ],
- "max_n": 191
+ "max_n": 192
 }

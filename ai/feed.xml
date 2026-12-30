@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>商业模式 06｜靠推荐信用卡拿佣金的理财博客，和自由职业者怎么接到第一单</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep192.html</link>
+    <description>【第4季 · 商业模式】12月30日 商业入门：靠推荐信用卡拿佣金的理财博客，和一位自由职业者怎么接到第一单。先说结论。今天讲两个不需要写代码的案例。第一个，是一个讲省钱和提早退休的美国个人理财博客，叫 Mr. Money Mustache，中文可以叫钱胡子先生。他靠读者通过博客里的链接去申请信用卡，从中拿推荐佣金，作者自己公开说，收入一度达到每月大约四千美元。但后来，因为发卡银行要求他改掉网站上的一个词，他宁可放弃这笔钱。第二个，是一位叫 Mihnea 的软件工程师，他做独立的自由职业者，也就是不进公司，而是按合同给企业干活。他自己说，第一个客户找了两年，第二个用了半年，第三个只用了六周。他把找客户之前的准备工作，
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep192.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>12月30日 商业入门：靠推荐信用卡拿佣金的理财博客，和一位自由职业者怎么接到第一单。先说结论。今天讲两个不需要写代码的案例。第一个，是一个讲省钱和提早退休的美国个人理财博客，叫 Mr. Money Mustache，中文可以叫钱胡子先生。他靠读者通过博客里的链接去申请信用卡，从中拿推荐佣金，作者自己公开说，收入一度达到每月大约四千美元。但后来，因为发卡银行要求他改掉网站上的一个词，他宁可放弃这笔钱。第二个，是一位叫 Mihnea 的软件工程师，他做独立的自由职业者，也就是不进公司，而是按合同给企业干活。他自己说，第一个客户找了两年，第二个用了半年，第三个只用了六周。他把找客户之前的准备工作，</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep192.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep192.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>12月30日 商业入门：靠推荐信用卡拿佣金的理财博客，和一位自由职业者怎么接到第一单。先说结论。今天讲两个不需要写代码的案例。第一个，是一个讲省钱和提早退休的美国个人理财博客，叫 Mr. Money Mustache，中文可以叫钱胡子先生。他靠读者通过博客里的链接去申请信用卡，从中拿推荐佣金，作者自己公开说，收入一度达到每月大约四千美元。但后来，因为发卡银行要求他改掉网站上的一个词，他宁可放弃这笔钱。第二个，是一位叫 Mihnea 的软件工程师，他做独立的自由职业者，也就是不进公司，而是按合同给企业干活。他自己说，第一个客户找了两年，第二个用了半年，第三个只用了六周。他把找客户之前的准备工作，</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep192.mp3" length="5383724" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep192</guid>
+    <pubDate>Wed, 30 Dec 2026 10:26:28 -0000</pubDate>
+    <itunes:duration>00:11:13</itunes:duration>
+    <itunes:episode>192</itunes:episode>
+    <itunes:season>4</itunes:season>
+    <podcast:season name="商业模式">4</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 12月30日｜字节UI-TARS的MCP服务器漏洞遭利用，Frappe云被AI智能体搜刮密钥，微软称无领导智能体团队更强</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep191.html</link>
     <description>【第1季 · AI 早报】今天最重要的一件事：字节跳动开源智能体项目 UI-TARS 自带的 MCP 服务器有个满分漏洞，正在被真实利用，而官方修复一直没发到大家安装的软件包里。以下是今天的五件事。第一件，UI-TARS 的 MCP 服务器漏洞。安全公司 Pluto Security 说，这个项目附带的命令和文件 MCP 服务器，用 HTTP 模式启动时，帮助文字写的是只监听本机，代码实际却对整个网络开放，而且没有任何鉴权。能连上它的人，都能让它执行命令、读写文件。漏洞评分是满分十分。字节在7月1日改了 GitHub 上的源码，但一直没把修复发布到 npm，也就是开发者下载安装包的地方。npm 上最新的一点二点四版仍然
