@@ -3023,7 +3023,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20261231071035.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep194.mp3"
+  },
+  {
+   "n": 195,
+   "title": "AI 早报 12月31日｜Gemini 4代码圣诞夜被盗，企业难收回智能体权限，Gmail MCP服务器曝高危漏洞",
+   "file": "ep195.mp3",
+   "bytes": 1795436,
+   "seconds": 224.4,
+   "ts": 1798669882,
+   "guid": "ai-ep195",
+   "summary": "今天最重要的一件事：谷歌承认，有人在圣诞前后闯进它的一个测试环境，拿走了两款 Gemini 4 模型的代码副本。第一件，Gemini 4 代码被盗。谷歌12月29日发文说，12月24日和25日，攻击者利用一个和员工凭证有关的漏洞，凭证就是员工登录用的身份信息，进入了一个独立的云端测试环境，拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已发布模型的代码副本。谷歌说，没发现模型被篡改，没有客户、用户或训练数据被访问，未发布的模型也没被碰到，现在正和执法部门一起调查。还不清楚的是模型权重有没有一起被拿走。权重是训练出来的参数，比代码值钱得多，谷歌没有说明。我的看",
+   "voice": "zh-CN-XiaoyiNeural",
+   "hook": "Gemini 4代码圣诞夜被盗，企业难收回智能体权限，Gmail MCP服务器曝高危漏洞",
+   "old_title": "AI 早报 12月31日｜Gemini 4代码圣诞夜被盗，企业难收回智能体权限，Gmail MCP服务器曝高危漏洞",
+   "season": 1,
+   "script": "scripts/auto-ai-20261231072735.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep195.mp3"
   }
  ],
- "max_n": 194
+ "max_n": 195
 }

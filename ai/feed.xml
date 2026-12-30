@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 12月31日｜Gemini 4代码圣诞夜被盗，企业难收回智能体权限，Gmail MCP服务器曝高危漏洞</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep195.html</link>
+    <description>【第1季 · AI 早报】今天最重要的一件事：谷歌承认，有人在圣诞前后闯进它的一个测试环境，拿走了两款 Gemini 4 模型的代码副本。第一件，Gemini 4 代码被盗。谷歌12月29日发文说，12月24日和25日，攻击者利用一个和员工凭证有关的漏洞，凭证就是员工登录用的身份信息，进入了一个独立的云端测试环境，拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已发布模型的代码副本。谷歌说，没发现模型被篡改，没有客户、用户或训练数据被访问，未发布的模型也没被碰到，现在正和执法部门一起调查。还不清楚的是模型权重有没有一起被拿走。权重是训练出来的参数，比代码值钱得多，谷歌没有说明。我的看
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep195.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最重要的一件事：谷歌承认，有人在圣诞前后闯进它的一个测试环境，拿走了两款 Gemini 4 模型的代码副本。第一件，Gemini 4 代码被盗。谷歌12月29日发文说，12月24日和25日，攻击者利用一个和员工凭证有关的漏洞，凭证就是员工登录用的身份信息，进入了一个独立的云端测试环境，拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已发布模型的代码副本。谷歌说，没发现模型被篡改，没有客户、用户或训练数据被访问，未发布的模型也没被碰到，现在正和执法部门一起调查。还不清楚的是模型权重有没有一起被拿走。权重是训练出来的参数，比代码值钱得多，谷歌没有说明。我的看</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep195.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep195.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最重要的一件事：谷歌承认，有人在圣诞前后闯进它的一个测试环境，拿走了两款 Gemini 4 模型的代码副本。第一件，Gemini 4 代码被盗。谷歌12月29日发文说，12月24日和25日，攻击者利用一个和员工凭证有关的漏洞，凭证就是员工登录用的身份信息，进入了一个独立的云端测试环境，拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已发布模型的代码副本。谷歌说，没发现模型被篡改，没有客户、用户或训练数据被访问，未发布的模型也没被碰到，现在正和执法部门一起调查。还不清楚的是模型权重有没有一起被拿走。权重是训练出来的参数，比代码值钱得多，谷歌没有说明。我的看</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep195.mp3" length="1795436" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep195</guid>
+    <pubDate>Wed, 30 Dec 2026 22:31:22 -0000</pubDate>
+    <itunes:duration>00:03:44</itunes:duration>
+    <itunes:episode>195</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 12月31日｜美联储纪要偏向继续加息，法官叫停股票永续合约</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep194.html</link>
     <description>【第3季 · 交易入门】一句话结论：市场小幅回暖，比特币和以太坊过去24小时都涨了2%左右，但恐贪指数降到10，情绪还是极度恐惧。先说行情。比特币过去24小时涨了约2.0%，现在约49100美元，24小时最高约49250美元，最低约47703美元。以太坊过去24小时涨了约2.2%，现在约1574美元，最高约1598美元，最低约1533美元。以上数据来自Binance，东京时间12月31日早上7点09分抓取。恐贪指数最新一期是10，前一期是12，还在极度恐惧区间，数据来自alternative.me，同一时间抓取。第一件事：美联储公布了12月的会议纪要，几乎所有人都觉得还要继续加息。发生了什么？美联储在美东时间12月3
