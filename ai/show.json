@@ -3039,7 +3039,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20261231072735.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2026-12/ep195.mp3"
+  },
+  {
+   "n": 196,
+   "title": "论文速读 1月1日｜同一个 AI，被当成人类专家时更容易让人改变想法",
+   "file": "ep196.mp3",
+   "bytes": 4794476,
+   "seconds": 599.28,
+   "ts": 1798755029,
+   "guid": "ai-ep196",
+   "summary": "今天讲三篇新论文：以为对方是人类专家时，AI 为什么更容易改变人的想法；抽血检查能否帮医生判断阿尔茨海默病；以及人们怎么回答 AI 智能体提出的选择题。第一篇。美国康奈尔大学的 Natasha Goel 和同事研究发现，同一个 AI 去纠正错误看法，如果别人以为它是人类专家，效果会更好。论文12月22日发表在《美国国家科学院院刊·交叉》，经过了同行评审。以前有人希望用 AI 大规模核查事实，理由之一是 AI 不像人类那样带着党派色彩。作者想知道，说服人的到底是 AI 讲的内容，还是听的人怎么看这个说话者。实验在二零二四年9月进行，最终分析了一千七百三十名美国公民。他们都至少相信一个错误或缺乏证",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "同一个 AI，被当成人类专家时更容易让人改变想法",
+   "old_title": "论文速读 1月1日｜同一个 AI，被当成人类专家时更容易让人改变想法",
+   "season": 2,
+   "script": "scripts/auto-paper-20270101070626.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep196.mp3"
   }
  ],
- "max_n": 195
+ "max_n": 196
 }
