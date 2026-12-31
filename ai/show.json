@@ -3071,7 +3071,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20270101071134.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep197.mp3"
+  },
+  {
+   "n": 198,
+   "title": "AI 早报 1月1日｜ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测",
+   "file": "ep198.mp3",
+   "bytes": 1929836,
+   "seconds": 241.2,
+   "ts": 1798756465,
+   "guid": "ai-ep198",
+   "summary": "今天最重要的一件事：ChatGPT 桌面版里的 Codex 被发现，就算关掉训练和分析开关，也会把本地没提交的代码改动传给 OpenAI，OpenAI 承认这是六月就有的漏洞。今天讲四件事。第一件，ChatGPT 桌面版绕过隐私开关。12月31日，研究者 Clark Holton 发文说，他在一个 Git 仓库里打开 ChatGPT 桌面版，关掉所有训练开关，也在 Codex 配置里关掉分析，只发了一句「hi」。几秒后，没提交的代码改动、没被 gitignore 挡住的新文件，包括一个放测试密钥的环境变量文件，就以明文发到了 OpenAI 的分析接口，每轮最多一兆字节。按他的分析，企业零数据保",
+   "voice": "zh-CN-YunjianNeural",
+   "hook": "ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测",
+   "old_title": "AI 早报 1月1日｜ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测",
+   "season": 1,
+   "script": "scripts/auto-ai-20270101073020.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep198.mp3"
   }
  ],
- "max_n": 197
+ "max_n": 198
 }

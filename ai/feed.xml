@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>AI 早报 1月1日｜ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep198.html</link>
+    <description>【第1季 · AI 早报】今天最重要的一件事：ChatGPT 桌面版里的 Codex 被发现，就算关掉训练和分析开关，也会把本地没提交的代码改动传给 OpenAI，OpenAI 承认这是六月就有的漏洞。今天讲四件事。第一件，ChatGPT 桌面版绕过隐私开关。12月31日，研究者 Clark Holton 发文说，他在一个 Git 仓库里打开 ChatGPT 桌面版，关掉所有训练开关，也在 Codex 配置里关掉分析，只发了一句「hi」。几秒后，没提交的代码改动、没被 gitignore 挡住的新文件，包括一个放测试密钥的环境变量文件，就以明文发到了 OpenAI 的分析接口，每轮最多一兆字节。按他的分析，企业零数据保
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep198.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天最重要的一件事：ChatGPT 桌面版里的 Codex 被发现，就算关掉训练和分析开关，也会把本地没提交的代码改动传给 OpenAI，OpenAI 承认这是六月就有的漏洞。今天讲四件事。第一件，ChatGPT 桌面版绕过隐私开关。12月31日，研究者 Clark Holton 发文说，他在一个 Git 仓库里打开 ChatGPT 桌面版，关掉所有训练开关，也在 Codex 配置里关掉分析，只发了一句「hi」。几秒后，没提交的代码改动、没被 gitignore 挡住的新文件，包括一个放测试密钥的环境变量文件，就以明文发到了 OpenAI 的分析接口，每轮最多一兆字节。按他的分析，企业零数据保</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep198.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep198.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天最重要的一件事：ChatGPT 桌面版里的 Codex 被发现，就算关掉训练和分析开关，也会把本地没提交的代码改动传给 OpenAI，OpenAI 承认这是六月就有的漏洞。今天讲四件事。第一件，ChatGPT 桌面版绕过隐私开关。12月31日，研究者 Clark Holton 发文说，他在一个 Git 仓库里打开 ChatGPT 桌面版，关掉所有训练开关，也在 Codex 配置里关掉分析，只发了一句「hi」。几秒后，没提交的代码改动、没被 gitignore 挡住的新文件，包括一个放测试密钥的环境变量文件，就以明文发到了 OpenAI 的分析接口，每轮最多一兆字节。按他的分析，企业零数据保</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep198.mp3" length="1929836" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep198</guid>
+    <pubDate>Thu, 31 Dec 2026 22:34:25 -0000</pubDate>
+    <itunes:duration>00:04:01</itunes:duration>
+    <itunes:episode>198</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <podcast:season name="AI 早报">1</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>交易入门 1月1日｜比特币抗量子方案找到共同点，Coinbase公布圣诞被盗细节</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep197.html</link>
     <description>【第3季 · 交易入门】一句话结论：新年第一天市场小幅上涨，比特币一度冲过5万美元又回落，恐贪指数从10回到19，但还在极度恐惧区间。先说行情。比特币过去24小时涨了约0.9%，现在约49581美元，24小时最高约51691美元，最低约48874美元。以太坊过去24小时涨了约1.9%，现在约1604美元，最高约1660美元，最低约1575美元。以上数据来自Binance，东京时间1月1日早上7点09分抓取。恐贪指数最新一期是19，前一期是10，还在极度恐惧区间，数据来自alternative.me，同一时间抓取。第一件事：比特币抗量子升级的两派方案，找到了一个关键共同点。发生了什么？据雅虎财经美东时间12月31日的报

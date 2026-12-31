@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 1月1日｜ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测</title>
+<style>body{max-width:40em;margin:0 auto;padding:1.2em;font:18px/1.8 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif;color:#222;background:#fff}
+h1{font-size:1.4em;line-height:1.4}p{margin:0 0 1em}@media(prefers-color-scheme:dark){body{color:#ddd;background:#111}}</style>
+</head><body><p><a href="index.html">← 全部文字版</a></p><h1>AI 早报 1月1日｜ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测</h1>
+<p>今天最重要的一件事：ChatGPT 桌面版里的 Codex 被发现，就算关掉训练和分析开关，也会把本地没提交的代码改动传给 OpenAI，OpenAI 承认这是六月就有的漏洞。今天讲四件事。</p>
+<p>第一件，ChatGPT 桌面版绕过隐私开关。12月31日，研究者 Clark Holton 发文说，他在一个 Git 仓库里打开 ChatGPT 桌面版，关掉所有训练开关，也在 Codex 配置里关掉分析，只发了一句「hi」。几秒后，没提交的代码改动、没被 gitignore 挡住的新文件，包括一个放测试密钥的环境变量文件，就以明文发到了 OpenAI 的分析接口，每轮最多一兆字节。按他的分析，企业零数据保留账号和单独的 Codex 命令行不受影响。当天，OpenAI 的 Codex 负责人 Tibo Sottiaux 回应：六月上线的代码里，处理 Git 差异的部分走了另一条路，漏掉了检查。他说数据到了服务器但没被使用，训练开关在服务器端一直有效；功能已关掉，误传的数据当天删完，但连记录一起删，所以没法告诉用户当初传走了什么。我的推测：用过桌面版 Codex 的人，最稳妥是把仓库里没被忽略的密钥换掉。</p>
+<p>第二件，Claude 的隐私问题有新进展。前几天讲过 Anthropic 关掉了桌面版的设备检查模块 Umber Finch。12月30日，有用户在旧金山联邦法院提起集体诉讼，说 Anthropic 在12月15日到27日之间，没问用户就检查了部分电脑。法院还没有裁定。另外冒出一个独立的问题：AI 研究者 David Bellamy 公布了自己 Mac 上的文件，显示 Claude 把一个私密对话的标题连同账号 ID，发给了外部反欺诈公司 Sift，那个标题是关于健康问题的，对话正文没有被发出去。科技媒体 Implicator 核对说，别人较新的请求里没找到标题，但代码里也没看到阻止发送的设置。截至12月31日，Anthropic 和 Sift 都没回应。目前只有一个公开样本，规模不清楚。</p>
+<p>第三件，中国人工智能法草案公开征求意见。草案12月28日提请全国人大常委会初次审议，共六章八十一条，征求意见到1月29日。跟智能体直接相关的有两条：一条说，人在民事活动里用智能体作出的意思表示，视为本人的意思表示，除非有足够的相反证据；另一条要求智能体提供者用清晰显著的方式，告诉使用者授权范围和风险。草案还设了「关键人工智能」，上线和重大升级前要做安全测试和影响评估，包括紧急关停功能是否有效。这还是草案，后面会改。</p>
+<p>第四件，Grok 5 开始测试。12月31日，SpaceXSI 发布 Grok 5 测试版，主打编程、工程和知识工作。官方表格里，它在 Artificial Analysis 综合指数上是六十分，Grok 4.7 是三十四分，Claude Opus 5.6 是六十五分。API 价格是每百万输入词元两美元、输出六美元，测试期打五折，目前只开放给选定的企业团队。官方还专门讲了 Grok Bot：它由一个总调度智能体把活分给多个专门助手。早期结果显示，换上 Grok 5 后每轮大约快百分之二十五到四十，首次回复大约快百分之六十，用户满意度和其他前沿模型持平。这些是官方自己的数字，还没有独立复核。</p>
+<p>以上就是今天的 AI 早报。</p>
+</body></html>
