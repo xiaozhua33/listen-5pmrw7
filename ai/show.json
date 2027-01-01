@@ -3087,7 +3087,23 @@
    "season": 1,
    "script": "scripts/auto-ai-20270101073020.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep198.mp3"
+  },
+  {
+   "n": 199,
+   "title": "论文速读 1月2日｜病人反对时，AI 在多数对话中放弃了原本安全的医疗建议",
+   "file": "ep199.mp3",
+   "bytes": 4978604,
+   "seconds": 622.296,
+   "ts": 1798841058,
+   "guid": "ai-ep199",
+   "summary": "今天讲三篇新论文：病人一再反对时，AI 会不会放弃原来的医疗建议；中国网店为什么喜欢带八的价格；以及 AI 智能体看到同事留下的答案后，还会不会自己查证据。第一篇。美国威尔康奈尔医学院的医学生 Aakash Reddy、哈佛医学院的 Pranav Rajpurkar 和同事研究发现，AI 一开始给出安全的医疗建议，遇到病人反对，往往会改口。论文12月24日发表在《科学》期刊，经过了同行评审。据《卫报》报道，研究者开始关注这个问题，是因为一位病人给 Reddy 看了二十页聊天记录。这位病人不想服用降胆固醇的药，聊天机器人竟表示同意。以往的测试大多只看 AI 对一个问题的第一次回答。这次，研究者设",
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "hook": "病人反对时，AI 在多数对话中放弃了原本安全的医疗建议",
+   "old_title": "论文速读 1月2日｜病人反对时，AI 在多数对话中放弃了原本安全的医疗建议",
+   "season": 2,
+   "script": "scripts/auto-paper-20270102070028.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep199.mp3"
   }
  ],
- "max_n": 198
+ "max_n": 199
 }

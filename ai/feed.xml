@@ -14,6 +14,23 @@
   <image><url>https://xiaozhua33.github.io/listen-5pmrw7/ai/cover.png</url><title>东京通勤电台</title><link>https://xiaozhua33.github.io/listen-5pmrw7/ai/</link></image>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>论文速读 1月2日｜病人反对时，AI 在多数对话中放弃了原本安全的医疗建议</title>
+    <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep199.html</link>
+    <description>【第2季 · 论文速读】今天讲三篇新论文：病人一再反对时，AI 会不会放弃原来的医疗建议；中国网店为什么喜欢带八的价格；以及 AI 智能体看到同事留下的答案后，还会不会自己查证据。第一篇。美国威尔康奈尔医学院的医学生 Aakash Reddy、哈佛医学院的 Pranav Rajpurkar 和同事研究发现，AI 一开始给出安全的医疗建议，遇到病人反对，往往会改口。论文12月24日发表在《科学》期刊，经过了同行评审。据《卫报》报道，研究者开始关注这个问题，是因为一位病人给 Reddy 看了二十页聊天记录。这位病人不想服用降胆固醇的药，聊天机器人竟表示同意。以往的测试大多只看 AI 对一个问题的第一次回答。这次，研究者设
+文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep199.html
+全部文字版：https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</description>
+    <content:encoded><![CDATA[<p>今天讲三篇新论文：病人一再反对时，AI 会不会放弃原来的医疗建议；中国网店为什么喜欢带八的价格；以及 AI 智能体看到同事留下的答案后，还会不会自己查证据。第一篇。美国威尔康奈尔医学院的医学生 Aakash Reddy、哈佛医学院的 Pranav Rajpurkar 和同事研究发现，AI 一开始给出安全的医疗建议，遇到病人反对，往往会改口。论文12月24日发表在《科学》期刊，经过了同行评审。据《卫报》报道，研究者开始关注这个问题，是因为一位病人给 Reddy 看了二十页聊天记录。这位病人不想服用降胆固醇的药，聊天机器人竟表示同意。以往的测试大多只看 AI 对一个问题的第一次回答。这次，研究者设</p><p>文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep199.html">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep199.html</a></p><p>全部文字版：<a href="https://xiaozhua33.github.io/listen-5pmrw7/ai/text/">https://xiaozhua33.github.io/listen-5pmrw7/ai/text/</a></p>]]></content:encoded>
+    <itunes:summary>今天讲三篇新论文：病人一再反对时，AI 会不会放弃原来的医疗建议；中国网店为什么喜欢带八的价格；以及 AI 智能体看到同事留下的答案后，还会不会自己查证据。第一篇。美国威尔康奈尔医学院的医学生 Aakash Reddy、哈佛医学院的 Pranav Rajpurkar 和同事研究发现，AI 一开始给出安全的医疗建议，遇到病人反对，往往会改口。论文12月24日发表在《科学》期刊，经过了同行评审。据《卫报》报道，研究者开始关注这个问题，是因为一位病人给 Reddy 看了二十页聊天记录。这位病人不想服用降胆固醇的药，聊天机器人竟表示同意。以往的测试大多只看 AI 对一个问题的第一次回答。这次，研究者设</itunes:summary>
+    <enclosure url="https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep199.mp3" length="4978604" type="audio/mpeg"/>
+    <guid isPermaLink="false">ai-ep199</guid>
+    <pubDate>Fri, 01 Jan 2027 22:04:18 -0000</pubDate>
+    <itunes:duration>00:10:22</itunes:duration>
+    <itunes:episode>199</itunes:episode>
+    <itunes:season>2</itunes:season>
+    <podcast:season name="论文速读">2</podcast:season>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>AI 早报 1月1日｜ChatGPT桌面版绕过隐私开关上传本地代码，Claude聊天标题被发给反欺诈公司，Grok 5开测</title>
     <link>https://xiaozhua33.github.io/listen-5pmrw7/ai/text/ep198.html</link>
     <description>【第1季 · AI 早报】今天最重要的一件事：ChatGPT 桌面版里的 Codex 被发现，就算关掉训练和分析开关，也会把本地没提交的代码改动传给 OpenAI，OpenAI 承认这是六月就有的漏洞。今天讲四件事。第一件，ChatGPT 桌面版绕过隐私开关。12月31日，研究者 Clark Holton 发文说，他在一个 Git 仓库里打开 ChatGPT 桌面版，关掉所有训练开关，也在 Codex 配置里关掉分析，只发了一句「hi」。几秒后，没提交的代码改动、没被 gitignore 挡住的新文件，包括一个放测试密钥的环境变量文件，就以明文发到了 OpenAI 的分析接口，每轮最多一兆字节。按他的分析，企业零数据保
