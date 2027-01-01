@@ -3119,7 +3119,23 @@
    "season": 3,
    "script": "scripts/auto-trade-20270102071707.md",
    "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep200.mp3"
+  },
+  {
+   "n": 201,
+   "title": "AI 早报 1月2日｜Claude对话标题两年半发给Sift、Anthropic道歉，Encore木马改写AGENTS.md，纽约AI安全法生效",
+   "file": "ep201.mp3",
+   "bytes": 2066540,
+   "seconds": 258.288,
+   "ts": 1798842577,
+   "guid": "ai-ep201",
+   "summary": "今天最重要的一件事：Anthropic 承认，Claude 的对话标题被发给外部反欺诈公司 Sift 长达两年半，技术负责人公开道歉。今天讲四件事。第一件，Claude 隐私事件有了官方说法。1月1日，Anthropic 技术负责人 Rahul Patil 为两起隐私事件道歉，也为沟通太慢道歉。官方确认：从2024年6月到2026年12月，网页版和桌面版 Claude 的对话标题，所有套餐都有，被发给了反欺诈供应商 Sift，有些情况下还有手机的位置数据。完整对话没发出去，但标题可能原样引用提示词。另一起是桌面版的设备检查测试，官方说只在12月15日到27日进行，覆盖不到百分之十的个人账号，数",
+   "voice": "zh-CN-YunxiNeural",
+   "hook": "Claude对话标题两年半发给Sift、Anthropic道歉，Encore木马改写AGENTS.md，纽约AI安全法生效",
+   "old_title": "AI 早报 1月2日｜Claude对话标题两年半发给Sift、Anthropic道歉，Encore木马改写AGENTS.md，纽约AI安全法生效",
+   "season": 1,
+   "script": "scripts/auto-ai-20270102072604.md",
+   "audio_url": "https://github.com/xiaozhua33/listen-5pmrw7/releases/download/audio-2027-01/ep201.mp3"
   }
  ],
- "max_n": 200
+ "max_n": 201
 }

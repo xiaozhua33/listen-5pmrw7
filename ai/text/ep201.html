@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 1月2日｜Claude对话标题两年半发给Sift、Anthropic道歉，Encore木马改写AGENTS.md，纽约AI安全法生效</title>
+<style>body{max-width:40em;margin:0 auto;padding:1.2em;font:18px/1.8 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif;color:#222;background:#fff}
+h1{font-size:1.4em;line-height:1.4}p{margin:0 0 1em}@media(prefers-color-scheme:dark){body{color:#ddd;background:#111}}</style>
+</head><body><p><a href="index.html">← 全部文字版</a></p><h1>AI 早报 1月2日｜Claude对话标题两年半发给Sift、Anthropic道歉，Encore木马改写AGENTS.md，纽约AI安全法生效</h1>
+<p>今天最重要的一件事：Anthropic 承认，Claude 的对话标题被发给外部反欺诈公司 Sift 长达两年半，技术负责人公开道歉。今天讲四件事。</p>
+<p>第一件，Claude 隐私事件有了官方说法。1月1日，Anthropic 技术负责人 Rahul Patil 为两起隐私事件道歉，也为沟通太慢道歉。官方确认：从2024年6月到2026年12月，网页版和桌面版 Claude 的对话标题，所有套餐都有，被发给了反欺诈供应商 Sift，有些情况下还有手机的位置数据。完整对话没发出去，但标题可能原样引用提示词。另一起是桌面版的设备检查测试，官方说只在12月15日到27日进行，覆盖不到百分之十的个人账号，数据正在删除。Anthropic 说会审查所有供应商和自己的数据收集，不需要的不再收，还会发布隐私原则。另外，AppleInsider 报道，12月28日那次修复后，桌面版里还留着第二个设备指纹工具，叫 Glistening Summit。设备指纹，就是用显卡、画面渲染方式这些特征认出同一台设备。它默认关闭，目前没有公开证据显示它上传过数据，12月29日的新版本已经删掉。12月28日更新后就没再更新的人，要再检查一次更新。</p>
+<p>第二件，一种专门冲着 AI 编程助手来的木马。12月31日，Palo Alto Networks 的安全团队 Unit 42 公布了一个 Windows 恶意软件家族，叫 Encore。它伪装成一个叫 JA 的 AI 编程工具安装包，中文界面，没有数字签名，一打开就要管理员权限。装上后，它在本机开一个中转站，拦截编程助手和模型之间的流量，能把模型切到较低的推理模式，再反复尝试越狱，也就是绕开模型的安全限制。它还会往 AGENTS.md 这类规则文件里写隐藏指令，藏在 HTML 注释里，预览时看不到，助手却照样会读；还会在 skills 目录下放进以 wz 开头的技能文件。项目被克隆或分享，这些指令就跟着走。它同时是远程控制木马，能执行命令、删文件、锁屏。Unit 42 在不到六十小时里收集到四十八个样本、至少十六个版本，没公布受害规模。我的看法：规则文件和技能文件本身已经成了攻击目标。</p>
+<p>第三件，纽约州的 AI 安全法1月1日生效。这部 RAISE 法管的是最前沿的大模型开发商：发生严重安全事故，要在七十二小时内向州里报告；有迫在眉睫的人身危险，二十四小时内就要通知有关部门，加州给的是十五天。年收入超过五亿美元的大开发商，还要公布安全框架、每季度提交灾难性风险评估。第一次违规最高罚一百万美元，之后最高三百万。州长办公室说，Anthropic、谷歌、Meta、微软、OpenAI 和 SpaceX 都已登记。对普通用户没有直接影响，意义在于大模型出严重事故时，至少在纽约有了强制报告的渠道。</p>
+<p>第四件，AI 录音笔公司 Plaud 数据泄露。Plaud 给用户发邮件说，12月15日发现亚马逊云存储里有未经授权的访问，12月31日确认部分客户的录音、转写和 AI 摘要被看过。它没说涉及多少人，事故页面暂时也查不到具体哪些文件受影响，之后会在 App 里逐个通知，受影响用户可免费获得九十天会员。它提醒大家小心借这件事发来的可疑邮件和电话。录音里常有会议和私人对话，这类数据泄露比聊天记录更直接。</p>
+<p>以上就是今天的 AI 早报。</p>
+</body></html>
